@@ -88,7 +88,15 @@ export function GeometricBackground() {
             <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.03] via-transparent to-primary/[0.03] blur-3xl opacity-50" />
             
             {mounted && (
-                <div className="absolute inset-0 overflow-hidden">
+                <div className="absolute inset-0 overflow-hidden pointer-events-none select-none">
+                    {/* Massive Realistic Saturn Planet */}
+                    <div className="absolute -top-[10%] -right-[25%] md:-top-[20%] md:-right-[10%] w-[130vw] md:w-[65vw] aspect-square max-w-[1100px] min-w-[450px] opacity-[0.25] mix-blend-screen pointer-events-none select-none will-change-transform transform-gpu">
+                        <img 
+                            src="/saturn.png" 
+                            alt="Massive Saturn Planet" 
+                            className="w-full h-full object-contain filter drop-shadow-[0_0_100px_rgba(255,59,59,0.1)]"
+                        />
+                    </div>
                     <ElegantShape
                         delay={0.3}
                         width={600}

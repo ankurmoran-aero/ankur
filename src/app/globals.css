@@ -74,30 +74,7 @@
   text-shadow: 0 0 10px rgba(255, 59, 59, 0.4);
 }
 
-.css-smiley {
-  @apply relative inline-flex items-center justify-center rounded-full border-2 border-primary bg-primary/5;
-  width: 1.2em;
-  height: 1.2em;
-  vertical-align: middle;
-}
-
-.css-smiley::before, .css-smiley::after {
-  content: '';
-  @apply absolute bg-primary rounded-full;
-  width: 12%;
-  height: 12%;
-  top: 35%;
-}
-
-.css-smiley::before { left: 25%; }
-.css-smiley::after { right: 25%; }
-
-.smiley-mouth {
-  @apply absolute border-b-2 border-primary rounded-full;
-  width: 50%;
-  height: 20%;
-  bottom: 25%;
-}
+/* Smiley styles removed to support premium layout status indicators */
 
 /* Performance fix for mobile lag */
 * {

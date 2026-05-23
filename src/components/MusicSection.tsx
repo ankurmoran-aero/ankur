@@ -25,11 +25,15 @@ export function MusicSection() {
       <div className="max-w-6xl mx-auto space-y-24">
         <div className="text-center space-y-6 animate-in fade-in slide-in-from-bottom-10 duration-1000">
           <div className="text-primary font-code text-xs tracking-[0.5em] uppercase">My Music Journey</div>
-          <h2 className="text-6xl md:text-8xl font-display font-bold tracking-tighter uppercase flex items-center justify-center gap-8">
+          <h2 className="text-6xl md:text-8xl font-display font-bold tracking-tighter uppercase flex items-center justify-center gap-4 md:gap-8">
             Vocals
-            <span className="css-smiley w-[0.8em] h-[0.8em]">
-              <span className="smiley-mouth"></span>
-            </span>
+            <div className="flex gap-1 md:gap-1.5 items-end h-8 md:h-16 px-2">
+              <span className="w-1 md:w-1.5 h-4 md:h-8 bg-primary rounded-full animate-bounce [animation-duration:1.2s]" />
+              <span className="w-1 md:w-1.5 h-7 md:h-14 bg-primary rounded-full animate-bounce [animation-duration:0.8s]" />
+              <span className="w-1 md:w-1.5 h-5 md:h-10 bg-primary/80 rounded-full animate-bounce [animation-duration:1.4s]" />
+              <span className="w-1 md:w-1.5 h-8 md:h-16 bg-primary rounded-full animate-bounce [animation-duration:1.0s]" />
+              <span className="w-1 md:w-1.5 h-4 md:h-7 bg-primary/70 rounded-full animate-bounce [animation-duration:0.9s]" />
+            </div>
           </h2>
         </div>
 

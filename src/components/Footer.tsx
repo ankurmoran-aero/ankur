@@ -11,8 +11,9 @@ export function Footer() {
           <div className="text-center md:text-left space-y-2">
             <div className="text-xl md:text-2xl font-headline font-bold text-primary tracking-tighter flex items-center justify-center md:justify-start gap-3">
               ANKUR MORAN
-              <span className="css-smiley w-5 h-5 md:w-6 md:h-6 border-px">
-                <span className="smiley-mouth"></span>
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
             </div>
             <p className="text-xs md:text-sm text-muted-foreground font-body font-light max-w-xs mx-auto md:mx-0">
