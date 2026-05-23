@@ -78,9 +78,17 @@ function ElegantShape({
 
 export function GeometricBackground() {
     const [mounted, setMounted] = useState(false);
+    const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
 
     useEffect(() => {
         setMounted(true);
+        const handleMouseMove = (e: MouseEvent) => {
+            const x = (e.clientX - window.innerWidth / 2) * 0.015;
+            const y = (e.clientY - window.innerHeight / 2) * 0.015;
+            setMousePos({ x, y });
+        };
+        window.addEventListener("mousemove", handleMouseMove, { passive: true });
+        return () => window.removeEventListener("mousemove", handleMouseMove);
     }, []);
 
     return (
@@ -89,14 +97,26 @@ export function GeometricBackground() {
             
             {mounted && (
                 <div className="absolute inset-0 overflow-hidden pointer-events-none select-none">
-                    {/* Massive Realistic Saturn Planet */}
-                    <div className="absolute -top-[10%] -right-[25%] md:-top-[20%] md:-right-[10%] w-[130vw] md:w-[65vw] aspect-square max-w-[1100px] min-w-[450px] opacity-[0.25] mix-blend-screen pointer-events-none select-none will-change-transform transform-gpu">
+                    {/* Massive Parallax Saturn Planet */}
+                    <motion.div 
+                        animate={{
+                            x: mousePos.x,
+                            y: mousePos.y,
+                        }}
+                        transition={{
+                            type: "spring",
+                            stiffness: 30,
+                            damping: 20,
+                            mass: 0.8
+                        }}
+                        className="absolute -top-[5%] -right-[20%] md:-top-[15%] md:-right-[5%] w-[120vw] md:w-[60vw] aspect-square max-w-[1000px] min-w-[400px] opacity-[0.16] mix-blend-screen pointer-events-none select-none will-change-transform transform-gpu"
+                    >
                         <img 
                             src="/saturn.png" 
                             alt="Massive Saturn Planet" 
-                            className="w-full h-full object-contain filter drop-shadow-[0_0_100px_rgba(255,59,59,0.1)]"
+                            className="w-full h-full object-contain filter drop-shadow-[0_0_80px_rgba(255,59,59,0.08)]"
                         />
-                    </div>
+                    </motion.div>
                     <ElegantShape
                         delay={0.3}
                         width={600}
