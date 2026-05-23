@@ -3,7 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Card } from '@/components/ui/card';
-import { Zap, Briefcase, TrendingUp, Lightbulb, ShieldCheck, Home, Flame, Terminal } from 'lucide-react';
+import { Zap, Briefcase, TrendingUp, Lightbulb, ShieldCheck, Home, Flame, Terminal, MessageSquare } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 
@@ -115,14 +115,14 @@ export default function ManifestoPage() {
             <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
           </div>
           
-          <Link href="/" className="group">
-            <Button size="lg" className="h-24 px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-8 group">
+          <Link href="/connect" className="group">
+            <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-4 md:gap-8 group">
               <div className="text-left">
-                <p className="text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Node 00</p>
-                <p className="text-4xl font-display font-bold tracking-tighter uppercase">Empire Core</p>
+                <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Node 05</p>
+                <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase">Connect</p>
               </div>
-              <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-                <Home className="w-6 h-6 group-hover:rotate-12 transition-transform" />
+              <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
+                <MessageSquare className="w-4 h-4 md:w-6 md:h-6 group-hover:rotate-12 transition-transform" />
               </div>
             </Button>
           </Link>

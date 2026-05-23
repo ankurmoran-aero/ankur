@@ -110,13 +110,13 @@ export function AboutSection() {
           </div>
           
           <Link href="/ai" className="group">
-            <Button size="lg" className="h-20 md:h-24 px-10 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-6 md:gap-8 group">
+            <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-4 md:gap-8 group">
               <div className="text-left">
-                <p className="text-[8px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Next Section</p>
-                <p className="text-2xl md:text-4xl font-display font-bold tracking-tighter uppercase">AI Lab</p>
+                <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Next Section</p>
+                <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase">AI Lab</p>
               </div>
-              <div className="w-10 h-10 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-                <ArrowRight className="w-5 h-5 md:w-6 md:h-6 group-hover:translate-x-1 transition-transform" />
+              <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
+                <ArrowRight className="w-4 h-4 md:w-6 md:h-6 group-hover:translate-x-1 transition-transform" />
               </div>
             </Button>
           </Link>

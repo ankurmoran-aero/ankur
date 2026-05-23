@@ -7,12 +7,14 @@ export function StarBackground() {
   const [stars, setStars] = useState<{ id: number; left: string; top: string; size: string; duration: string }[]>([]);
 
   useEffect(() => {
-    const generatedStars = Array.from({ length: 150 }).map((_, i) => ({
+    const isMobile = window.innerWidth < 768;
+    const count = isMobile ? 50 : 150;
+    const generatedStars = Array.from({ length: count }).map((_, i) => ({
       id: i,
       left: `${Math.random() * 100}%`,
       top: `${Math.random() * 100}%`,
-      size: `${Math.random() * 3}px`,
-      duration: `${3 + Math.random() * 7}s`,
+      size: `${Math.random() * 2 + 0.5}px`,
+      duration: `${4 + Math.random() * 8}s`,
     }));
     setStars(generatedStars);
   }, []);

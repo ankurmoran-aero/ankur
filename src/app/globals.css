@@ -114,3 +114,19 @@
 .custom-scrollbar::-webkit-scrollbar-thumb {
   @apply bg-primary/20 rounded-full;
 }
+
+/* Star Background Styles and Twinkle Effect */
+.star {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: twinkle var(--duration, 6s) infinite ease-in-out;
+  transform: translateZ(0);
+  will-change: opacity;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 1; }
+}

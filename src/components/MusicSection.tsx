@@ -116,13 +116,13 @@ export function MusicSection() {
           </div>
           
           <Link href="/manifesto" className="group">
-            <Button size="lg" className="h-24 px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-8 group">
+            <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-4 md:gap-8 group">
               <div className="text-left">
-                <p className="text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Final Section</p>
-                <p className="text-4xl font-display font-bold tracking-tighter uppercase">Manifesto</p>
+                <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Node 04</p>
+                <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase">Manifesto</p>
               </div>
-              <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-                <Flame className="w-6 h-6 group-hover:rotate-12 transition-transform" />
+              <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
+                <Flame className="w-4 h-4 md:w-6 md:h-6 group-hover:rotate-12 transition-transform" />
               </div>
             </Button>
           </Link>

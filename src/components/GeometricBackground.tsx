@@ -20,6 +20,14 @@ function ElegantShape({
     rotate?: number;
     gradient?: string;
 }) {
+    const [isMobile, setIsMobile] = useState(false);
+    useEffect(() => {
+        setIsMobile(window.innerWidth < 768);
+    }, []);
+
+    const finalWidth = isMobile ? Math.min(width * 0.5, 250) : width;
+    const finalHeight = isMobile ? Math.min(height * 0.5, 70) : height;
+
     return (
         <motion.div
             initial={{
@@ -37,7 +45,7 @@ function ElegantShape({
                 delay,
                 ease: [0.23, 0.86, 0.39, 0.96],
             }}
-            className={cn("absolute", className)}
+            className={cn("absolute will-change-transform transform-gpu", className)}
         >
             <motion.div
                 animate={{
@@ -49,18 +57,18 @@ function ElegantShape({
                     ease: "easeInOut",
                 }}
                 style={{
-                    width,
-                    height,
+                    width: finalWidth,
+                    height: finalHeight,
                 }}
-                className="relative"
+                className="relative will-change-transform transform-gpu"
             >
                 <div
                     className={cn(
                         "absolute inset-0 rounded-full",
                         "bg-gradient-to-r to-transparent",
                         gradient,
-                        "backdrop-blur-[1px] border-2 border-primary/[0.1]",
-                        "shadow-[0_8px_32px_0_rgba(255,59,59,0.05)]"
+                        "md:backdrop-blur-[1px] backdrop-blur-none border-2 border-primary/[0.1]",
+                        "md:shadow-[0_8px_32px_0_rgba(255,59,59,0.05)] shadow-none"
                     )}
                 />
             </motion.div>

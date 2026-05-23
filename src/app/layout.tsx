@@ -2,6 +2,7 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { GeometricBackground } from '@/components/GeometricBackground';
+import { StarBackground } from '@/components/StarBackground';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 
@@ -24,6 +25,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased selection:bg-primary selection:text-primary-foreground min-h-screen">
         <GeometricBackground />
+        <StarBackground />
         <Navigation />
         <main className="relative z-10 min-h-screen pt-20">
           {children}
