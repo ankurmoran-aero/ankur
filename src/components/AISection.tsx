@@ -30,7 +30,7 @@ export function AISection() {
       icon: Cloud,
       desc: "Multi-agent layer orchestration using LLMs to manage Docker environments and perform deep security malware audits.",
       features: ["Multi-Agent Ops", "Docker Automation", "Malware Analysis", "Security Auditing"],
-      image: "https://picsum.photos/seed/brahmoscloud/800/600",
+      image: "/banner.jpg",
       github: "https://github.com/ankurmoran96-openai/brahmoscloud"
     },
     {
@@ -39,7 +39,7 @@ export function AISection() {
       icon: Github,
       desc: "Autonomous repository architect that uses LLMs to analyze code via PAT token and automatically self-heals bugs.",
       features: ["PAT Authentication", "Auto-Fixing Bugs", "Neural Analysis", "Self-Healing Code"],
-      image: "https://picsum.photos/seed/githubbot/800/600",
+      image: "/banner.jpg",
       github: "https://github.com/ankurmoran96-openai/GitPushBot"
     },
     {
@@ -48,7 +48,7 @@ export function AISection() {
       icon: Terminal,
       desc: "A mobile-first autonomous agent built for Termux that handles logic and file operations directly via CLI.",
       features: ["Writes Code", "Fixes Errors", "Plans Tasks", "Mobile Linux"],
-      image: "https://picsum.photos/seed/brahmoscli/800/600",
+      image: "/banner.jpg",
       github: "https://github.com/ankurmoran96-openai/brahmos"
     },
     {
@@ -57,7 +57,7 @@ export function AISection() {
       icon: Bot,
       desc: "Humorous Gen Z chatbot with real-time web search capabilities for deeply relevant and funny interactions.",
       features: ["Humor Mode", "Web Search", "Gen Z Slang", "Context Awareness"],
-      image: "https://picsum.photos/seed/anikah/800/600",
+      image: "/banner.jpg",
       github: "https://github.com/ankurmoran96-openai/Anikah"
     },
     {
@@ -66,7 +66,7 @@ export function AISection() {
       icon: MessageSquare,
       desc: "Advanced Telegram manager featuring real-time web search, mini-games, and group management with neural logic.",
       features: ["Real-time Search", "Mini Games", "Group Management", "Neural Chat"],
-      image: "https://picsum.photos/seed/daisy/800/600"
+      image: "/banner.jpg"
     },
     {
       title: "Minecraft AI Player",
