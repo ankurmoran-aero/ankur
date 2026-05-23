@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Card } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Zap, Briefcase, TrendingUp, Lightbulb, ShieldCheck, Home, Flame, Terminal, MessageSquare } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -35,7 +35,7 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <Card className="glass-card bg-white/[0.02] border-white/5 p-12 md:p-20 space-y-8">
+          <GlowCard className="bg-white/[0.02] border-white/5 p-12 md:p-20 space-y-8">
             <div className="flex items-center gap-4 text-primary">
               <Zap className="w-8 h-8" />
               <h3 className="text-3xl md:text-4xl font-headline font-bold uppercase">The Experience Pillar</h3>
@@ -48,7 +48,7 @@ export default function ManifestoPage() {
                 My strategy is simple: Applied Experience + Formal Diploma. I am not waiting for a degree to start my career; I am using what I've built to command my own path in the industry.
               </p>
             </div>
-          </Card>
+          </GlowCard>
         </motion.div>
 
         <motion.div
@@ -57,7 +57,7 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <Card className="glass-card bg-primary/[0.03] border-primary/20 p-12 md:p-20 space-y-12">
+          <GlowCard className="bg-primary/[0.03] border-primary/20 p-12 md:p-20 space-y-12">
             <div className="flex items-center gap-6 text-primary">
               <Briefcase className="w-10 h-10" />
               <h3 className="text-4xl md:text-5xl font-headline font-bold uppercase tracking-tight">Polytechnic Strategy</h3>
@@ -85,7 +85,7 @@ export default function ManifestoPage() {
                  </p>
               </div>
             </div>
-          </Card>
+          </GlowCard>
         </motion.div>
 
         <motion.div

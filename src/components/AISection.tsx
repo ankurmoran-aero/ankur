@@ -4,7 +4,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { Card } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Badge } from '@/components/ui/badge';
 import { 
   Terminal, 
@@ -116,7 +116,7 @@ export function AISection() {
               viewport={{ once: true, amount: 0.1 }} 
               variants={fadeUp}
             >
-              <Card className="glass-card overflow-hidden border-white/5 bg-white/[0.02] flex flex-col lg:flex-row min-h-[300px] md:min-h-[500px] group transition-all duration-500">
+              <GlowCard className="overflow-hidden border-white/5 bg-white/[0.02] flex flex-col lg:flex-row min-h-[300px] md:min-h-[500px] group transition-all duration-500">
                 <div className="lg:w-1/2 relative overflow-hidden bg-black/40 h-[200px] lg:h-auto">
                   {project.image ? (
                     <Image 
@@ -173,7 +173,7 @@ export function AISection() {
                     </div>
                   )}
                 </div>
-              </Card>
+              </GlowCard>
             </motion.div>
           ))}
         </div>

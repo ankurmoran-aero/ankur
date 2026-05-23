@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { Card } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Rocket, Brain, Cpu, Fingerprint, GraduationCap, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -62,7 +62,7 @@ export function AboutSection() {
               viewport={{ once: true }}
               variants={fadeUp}
             >
-              <Card className="glass-card bg-white/[0.02] p-6 md:p-8 space-y-6 group">
+              <GlowCard className="bg-white/[0.02] p-6 md:p-8 space-y-6 group">
                 <div className="w-12 h-12 md:w-14 md:h-14 bg-primary/10 border border-primary/20 rounded-xl flex items-center justify-center text-primary transition-all group-hover:bg-primary group-hover:text-background">
                   <GraduationCap className="w-6 h-6 md:w-8 md:h-8" />
                 </div>
@@ -72,7 +72,7 @@ export function AboutSection() {
                     By the time I finish my diploma, I will have 4+ years of GitHub builds. Experience isn't just time—it's what you build with the tools you have.
                   </p>
                 </div>
-              </Card>
+              </GlowCard>
             </motion.div>
 
             <motion.div 
@@ -81,7 +81,7 @@ export function AboutSection() {
               viewport={{ once: true }}
               variants={fadeUp}
             >
-              <Card className="glass-card bg-white/[0.02] p-6 md:p-8 space-y-6 group">
+              <GlowCard className="bg-white/[0.02] p-6 md:p-8 space-y-6 group">
                 <div className="w-12 h-12 md:w-14 md:h-14 bg-primary/10 border border-primary/20 rounded-xl flex items-center justify-center text-primary transition-all group-hover:bg-primary group-hover:text-background">
                   <Cpu className="w-6 h-6 md:w-8 md:h-8" />
                 </div>
@@ -91,7 +91,7 @@ export function AboutSection() {
                     I mastered complex AI systems on a mobile device. This level of resourcefulness is my greatest asset in the engineering world.
                   </p>
                 </div>
-              </Card>
+              </GlowCard>
             </motion.div>
           </div>
         </div>

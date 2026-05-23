@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { Card, CardContent } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Music, Mic2, Star, Loader2, Flame, ChevronRight } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import Link from 'next/link';
@@ -34,7 +34,7 @@ export function MusicSection() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          <Card className="lg:col-span-2 glass-card border-white/5 bg-white/[0.02] p-12 space-y-12 relative overflow-hidden group">
+          <GlowCard className="lg:col-span-2 border-white/5 bg-white/[0.02] p-12 space-y-12 relative overflow-hidden group">
             <div className="absolute top-0 right-0 p-12 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
               <Mic2 className="w-96 h-96 text-primary" />
             </div>
@@ -85,9 +85,9 @@ export function MusicSection() {
                  </div>
               </div>
             </div>
-          </Card>
+          </GlowCard>
 
-          <Card className="glass-card bg-white/[0.02] border-white/5 p-12 space-y-8 flex flex-col">
+          <GlowCard className="bg-white/[0.02] border-white/5 p-12 space-y-8 flex flex-col">
             <h4 className="text-2xl font-headline font-bold uppercase flex items-center gap-4 tracking-tight border-b border-white/5 pb-6">
               <Star className="w-6 h-6 text-primary fill-primary" />
               Influences
@@ -105,7 +105,7 @@ export function MusicSection() {
                 </div>
               ))}
             </div>
-          </Card>
+          </GlowCard>
         </div>
 
         <div className="pt-24 flex flex-col items-center space-y-12">

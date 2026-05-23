@@ -3,7 +3,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Card } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Button } from '@/components/ui/button';
 import { 
   Github, 
@@ -122,7 +122,7 @@ export default function ConnectPage() {
             }}
           >
             <a href={method.href} target="_blank" rel="noopener noreferrer" className="block h-full group">
-              <Card className={`h-full glass-card border-white/5 bg-gradient-to-br ${method.color} p-5 md:p-8 space-y-4 md:space-y-6 hover:border-primary/40 transition-all duration-500`}>
+              <GlowCard className={`h-full border-white/5 bg-gradient-to-br ${method.color} p-5 md:p-8 space-y-4 md:space-y-6 hover:border-primary/40 transition-all duration-500`}>
                 <div className="flex justify-between items-start">
                   <div className="w-10 h-10 md:w-12 md:h-12 bg-black/40 border border-white/10 rounded-xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
                     <method.icon className="w-5 h-5 md:w-6 md:h-6" />
@@ -136,7 +136,7 @@ export default function ConnectPage() {
                     {method.desc}
                   </p>
                 </div>
-              </Card>
+              </GlowCard>
             </a>
           </motion.div>
         ))}
