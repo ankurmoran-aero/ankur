@@ -2,123 +2,190 @@
 
 import React from 'react';
 import { GlowCard } from '@/components/ui/glow-card';
-import { Rocket, Brain, Cpu, Fingerprint, GraduationCap, ArrowRight } from 'lucide-react';
+import { Rocket, Brain, Cpu, Fingerprint, GraduationCap, ArrowRight, Zap, Shield, Globe } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 
-export function AboutSection() {
-  const fadeUp = {
-    hidden: { opacity: 0, y: 30 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
-  };
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } }
+};
 
+const stagger = {
+  visible: { transition: { staggerChildren: 0.12 } }
+};
+
+const cards = [
+  {
+    icon: GraduationCap,
+    title: "Applied Experience",
+    desc: "By the time I finish my diploma, I'll have 4+ years of GitHub builds. Experience isn't just time — it's what you build with the tools you have.",
+    tag: "Education",
+  },
+  {
+    icon: Cpu,
+    title: "Mobile Mastery",
+    desc: "I engineered entire cloud PaaS systems on an Oppo A3 5G phone. Resourcefulness is my greatest asset in the engineering world.",
+    tag: "Engineering",
+  },
+  {
+    icon: Brain,
+    title: "AI Architecture",
+    desc: "Multi-agent LLM pipelines, Docker SDK orchestration, and shadow API reverse engineering. Building the cognitive layer.",
+    tag: "AI/ML",
+  },
+];
+
+export function AboutSection() {
   return (
-    <section className="py-16 md:py-24 px-6 relative overflow-hidden min-h-screen flex items-center">
-      <div className="max-w-6xl mx-auto w-full space-y-16 md:space-y-24">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <motion.div 
+    <section className="py-14 sm:py-20 lg:py-28 px-4 sm:px-6 lg:px-8 relative overflow-hidden min-h-screen flex items-center">
+      <div className="max-w-6xl mx-auto w-full space-y-14 sm:space-y-20 lg:space-y-28">
+
+        {/* ── Header block ── */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-start">
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            variants={fadeUp}
-            className="space-y-8 md:space-y-12"
+            variants={stagger}
+            className="space-y-8"
           >
-            <div className="space-y-6">
-              <div className="inline-flex items-center gap-3 px-3 py-1 rounded-sm border border-primary/20 bg-primary/5 text-primary text-[10px] font-code uppercase tracking-[0.5em]">
-                <Fingerprint className="w-4 h-4" />
+            <motion.div variants={fadeUp} className="space-y-5">
+              <div className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg border border-primary/20 bg-primary/5 text-primary text-[10px] font-code uppercase tracking-[0.4em]">
+                <Fingerprint className="w-3.5 h-3.5" />
                 Profile Node
               </div>
-              <h2 className="text-5xl md:text-8xl font-display font-bold leading-tight tracking-tighter uppercase">
-                Ankur <br /><span className="text-primary/60">Moran.</span>
-              </h2>
-              <div className="space-y-6">
-                <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-light border-l-2 border-primary/20 pl-6 md:pl-8 italic">
-                  "Born June 9, 2011. Currently in Class 10. I am building the future of AI orchestration from a mobile device."
-                </p>
-                <p className="text-muted-foreground font-light leading-relaxed">
-                  My strategy is unique: While pursuing my <strong className="text-primary">Diploma in Polytechnic</strong>, I am leveraging years of self-taught AI experience to command high-value roles in applied engineering.
-                </p>
-              </div>
-            </div>
 
-            <div className="flex gap-8 md:gap-12">
+              <h2 className="text-4xl sm:text-6xl lg:text-7xl xl:text-8xl font-display font-bold leading-none tracking-tighter uppercase">
+                Ankur{" "}
+                <span className="text-primary/50 block sm:inline">Moran.</span>
+              </h2>
+
+              <blockquote className="text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed font-light border-l-2 border-primary/25 pl-5 italic">
+                "Born June 9, 2011. Class 10. Building the future of AI orchestration — from a mobile device."
+              </blockquote>
+
+              <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed">
+                My strategy is unique: While pursuing my{" "}
+                <strong className="text-foreground/90 font-semibold">Diploma in Polytechnic</strong>
+                , I'm leveraging years of self-taught AI architecture experience to command high-value roles in applied engineering.
+              </p>
+            </motion.div>
+
+            {/* ── Inline stats ── */}
+            <motion.div variants={fadeUp} className="flex items-center gap-6 sm:gap-10">
               <div className="space-y-1">
-                <p className="text-[10px] font-code uppercase text-primary/60 tracking-widest">Status</p>
-                <p className="text-xl md:text-2xl font-display font-bold uppercase">Class 10</p>
+                <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Current</p>
+                <p className="text-xl sm:text-2xl font-display font-bold uppercase">Class 10</p>
               </div>
-              <div className="w-px h-12 bg-white/10" />
+              <div className="w-px h-10 bg-white/10" />
               <div className="space-y-1">
-                <p className="text-[10px] font-code uppercase text-primary/60 tracking-widest">Next Node</p>
-                <p className="text-xl md:text-2xl font-display font-bold uppercase text-primary">Diploma</p>
+                <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Next Node</p>
+                <p className="text-xl sm:text-2xl font-display font-bold uppercase text-primary">Diploma</p>
               </div>
-            </div>
+              <div className="w-px h-10 bg-white/10" />
+              <div className="space-y-1">
+                <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Location</p>
+                <p className="text-xl sm:text-2xl font-display font-bold uppercase">Assam</p>
+              </div>
+            </motion.div>
+
+            {/* ── Trait pills ── */}
+            <motion.div variants={fadeUp} className="flex flex-wrap gap-2">
+              {["Grit", "First-Principles", "High-Frequency Logic", "Architect Mindset"].map((t) => (
+                <span key={t} className="tag-badge">{t}</span>
+              ))}
+            </motion.div>
           </motion.div>
 
-          <div className="grid gap-6">
-            <motion.div 
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={fadeUp}
-            >
-              <GlowCard className="bg-white/[0.02] p-6 md:p-8 space-y-6 group">
-                <div className="w-12 h-12 md:w-14 md:h-14 bg-primary/10 border border-primary/20 rounded-xl flex items-center justify-center text-primary transition-all group-hover:bg-primary group-hover:text-background">
-                  <GraduationCap className="w-6 h-6 md:w-8 md:h-8" />
-                </div>
-                <div className="space-y-2">
-                  <h3 className="text-2xl md:text-3xl font-headline font-bold uppercase tracking-tight">Applied Experience</h3>
-                  <p className="text-sm md:text-base text-muted-foreground font-light leading-relaxed">
-                    By the time I finish my diploma, I will have 4+ years of GitHub builds. Experience isn't just time—it's what you build with the tools you have.
-                  </p>
-                </div>
-              </GlowCard>
-            </motion.div>
-
-            <motion.div 
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={fadeUp}
-            >
-              <GlowCard className="bg-white/[0.02] p-6 md:p-8 space-y-6 group">
-                <div className="w-12 h-12 md:w-14 md:h-14 bg-primary/10 border border-primary/20 rounded-xl flex items-center justify-center text-primary transition-all group-hover:bg-primary group-hover:text-background">
-                  <Cpu className="w-6 h-6 md:w-8 md:h-8" />
-                </div>
-                <div className="space-y-2">
-                  <h3 className="text-2xl md:text-3xl font-headline font-bold uppercase tracking-tight">Mobile Mastery</h3>
-                  <p className="text-sm md:text-base text-muted-foreground font-light leading-relaxed">
-                    I mastered complex AI systems on a mobile device. This level of resourcefulness is my greatest asset in the engineering world.
-                  </p>
-                </div>
-              </GlowCard>
-            </motion.div>
-          </div>
+          {/* ── Cards column ── */}
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={stagger}
+            className="grid gap-4 sm:gap-5"
+          >
+            {cards.map((c, i) => (
+              <motion.div key={i} variants={fadeUp}>
+                <GlowCard className="bg-white/[0.02] p-5 sm:p-6 space-y-4 group rounded-xl">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="w-11 h-11 bg-primary/10 border border-primary/20 rounded-xl flex items-center justify-center text-primary transition-all group-hover:bg-primary group-hover:text-white flex-shrink-0">
+                      <c.icon className="w-5 h-5" />
+                    </div>
+                    <span className="text-[8px] font-code uppercase tracking-widest text-primary/50 border border-primary/15 rounded-md px-2 py-1 mt-1">
+                      {c.tag}
+                    </span>
+                  </div>
+                  <div className="space-y-1.5">
+                    <h3 className="text-lg sm:text-xl font-headline font-bold uppercase tracking-tight">{c.title}</h3>
+                    <p className="text-sm text-muted-foreground font-light leading-relaxed">{c.desc}</p>
+                  </div>
+                </GlowCard>
+              </motion.div>
+            ))}
+          </motion.div>
         </div>
 
-        <motion.div 
-          initial="hidden" 
-          whileInView="visible" 
-          viewport={{ once: true }} 
-          variants={fadeUp}
-          className="pt-12 md:pt-24 flex flex-col items-center space-y-8 md:space-y-12"
+        {/* ── Highlights row ── */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={stagger}
+          className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 border-t border-white/5 pt-10 sm:pt-14"
         >
-          <div className="w-full flex items-center gap-8">
-            <div className="h-px flex-1 bg-gradient-to-r from-transparent to-primary/20" />
-            <span className="text-[10px] font-code text-primary tracking-[0.6em] uppercase">See My AI Projects</span>
-            <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
+          {[
+            { icon: Zap, title: "Self-Taught", desc: "Zero formal training. 100% first-principles thinking from age 13." },
+            { icon: Shield, title: "Resilient Systems", desc: "Multi-layer failover architecture: always-on, self-healing infra." },
+            { icon: Globe, title: "Global Ambition", desc: "Targeting Staff Architect at OpenAI or DeepMind by age 18." },
+          ].map((h, i) => (
+            <motion.div
+              key={i}
+              variants={fadeUp}
+              className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-primary/15 transition-all group"
+            >
+              <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all flex-shrink-0 mt-0.5">
+                <h.icon className="w-5 h-5" />
+              </div>
+              <div>
+                <h4 className="text-sm font-headline font-bold uppercase tracking-tight mb-1">{h.title}</h4>
+                <p className="text-xs sm:text-sm text-muted-foreground font-light leading-relaxed">{h.desc}</p>
+              </div>
+            </motion.div>
+          ))}
+        </motion.div>
+
+        {/* ── CTA ── */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="flex flex-col items-center gap-6"
+        >
+          <div className="section-divider w-full max-w-xl">
+            <span className="text-[9px] font-code text-primary tracking-[0.5em] uppercase whitespace-nowrap px-4">
+              See My AI Projects
+            </span>
           </div>
-          
+
           <Link href="/ai" className="group">
-            <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-4 md:gap-8 group">
-              <div className="text-left">
-                <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Next Section</p>
-                <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase">AI Lab</p>
-              </div>
-              <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-                <ArrowRight className="w-4 h-4 md:w-6 md:h-6 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Button>
+            <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
+              <Button
+                size="lg"
+                className="h-14 sm:h-16 px-8 sm:px-12 btn-primary-gradient rounded-2xl flex items-center gap-4 border-0 text-white"
+              >
+                <div className="text-left">
+                  <p className="text-[9px] font-code tracking-[0.3em] opacity-80 mb-0.5 uppercase">Next Section</p>
+                  <p className="text-lg sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">AI Lab</p>
+                </div>
+                <div className="w-9 h-9 bg-white/15 rounded-xl flex items-center justify-center group-hover:bg-white/25 transition-all">
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
+                </div>
+              </Button>
+            </motion.div>
           </Link>
         </motion.div>
       </div>
