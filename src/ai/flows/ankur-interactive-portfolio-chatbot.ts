@@ -296,11 +296,13 @@ RESPONSE RULES
 export async function ankurInteractivePortfolioChatbot(
   input: AnkurInteractivePortfolioChatbotInput
 ): Promise<AnkurInteractivePortfolioChatbotOutput> {
-  const response = await fetch('https://api.gptnix.com/v1/chat/completions', {
+  const apiKey = process.env.GPTNIX_API_KEY || 'sk-av-v1-noq_Ig2pG6epdhC880sybnd4Sb_j2zs4ZiZUj5tDK05HqhLgy7GcwwGrnyloFufcEuf7_8jMcQRP2RsWIwXBk4Gwmdw2IU5jvKPWRQ58cO7sUlZSsfWBKAj';
+
+  const response = await fetch('https://api.gptnix.online/v1/chat/completions', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      'Authorization': `Bearer ${process.env.GPTNIX_API_KEY || 'gptnik-free'}`,
+      'Authorization': `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
       model: 'zenith/gpt-5.2',
