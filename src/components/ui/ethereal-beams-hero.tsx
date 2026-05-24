@@ -89,7 +89,12 @@ ${code}`)
 }
 
 const CanvasWrapper: FC<{ children: ReactNode }> = ({ children }) => (
-  <Canvas dpr={[1, 2]} frameloop="always" className="w-full h-full relative">
+  <Canvas
+    dpr={[1, Math.min(1.5, typeof window !== 'undefined' ? window.devicePixelRatio : 1)]}
+    frameloop="always"
+    gl={{ antialias: false, powerPreference: 'high-performance', alpha: false }}
+    className="w-full h-full relative"
+  >
     {children}
   </Canvas>
 )
@@ -282,7 +287,9 @@ const MergedPlanes = forwardRef<
   )
 
   useFrame((_, delta) => {
-    mesh.current.material.uniforms.time.value += 0.1 * delta
+    // Cap delta so fast frames don't over-advance the shader
+    const clampedDelta = Math.min(delta, 0.05)
+    mesh.current.material.uniforms.time.value += 0.1 * clampedDelta
   })
 
   return <mesh ref={mesh} geometry={geometry} material={material} />
@@ -453,25 +460,38 @@ const LocalButton = ({ variant = "default", size = "sm", className = "", childre
 
 export default function EtherealBeamsHero() {
   const [mounted, setMounted] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
+
   useEffect(() => {
     setMounted(true);
+    setIsMobile(window.innerWidth < 768 || /Mobi|Android/i.test(navigator.userAgent));
   }, []);
 
   return (
     <div className="relative h-[calc(100vh-4rem)] min-h-[600px] w-full overflow-hidden bg-black flex items-center">
-      {/* Beams Background */}
-      <div className="absolute inset-0 z-0 opacity-40">
-        {mounted && (
-          <Beams
-            beamWidth={2.5}
-            beamHeight={18}
-            beamNumber={15}
-            lightColor="#ff3b3b"
-            speed={2.5}
-            noiseIntensity={2}
-            scale={0.15}
-            rotation={43}
-          />
+      {/* Beams Background — WebGL on desktop, CSS gradient on mobile */}
+      <div className="absolute inset-0 z-0">
+        {mounted && !isMobile && (
+          <div className="absolute inset-0 opacity-40">
+            <Beams
+              beamWidth={2.5}
+              beamHeight={18}
+              beamNumber={12}
+              lightColor="#ff3b3b"
+              speed={2}
+              noiseIntensity={1.6}
+              scale={0.15}
+              rotation={43}
+            />
+          </div>
+        )}
+        {/* Mobile: lightweight CSS-only background (zero GPU cost) */}
+        {isMobile && (
+          <div className="absolute inset-0 opacity-60">
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(255,59,59,0.25)_0%,transparent_70%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_80%_80%,rgba(255,59,59,0.12)_0%,transparent_60%)]" />
+            <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,59,59,0.05)_0%,transparent_50%,rgba(255,59,59,0.08)_100%)]" />
+          </div>
         )}
       </div>
 
