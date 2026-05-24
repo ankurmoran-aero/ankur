@@ -1,11 +1,10 @@
 "use client";
 
 import type React from "react"
-import { forwardRef, useImperativeHandle, useEffect, useRef, useMemo, type FC, type ReactNode } from "react"
+import { forwardRef, useImperativeHandle, useEffect, useState, useRef, useMemo, type FC, type ReactNode } from "react"
 import * as THREE from "three"
 import { Canvas, useFrame } from "@react-three/fiber"
 import { PerspectiveCamera } from "@react-three/drei"
-import { degToRad } from "three/src/math/MathUtils.js"
 import { ArrowRight, Cpu, Star, Shield } from "lucide-react"
 import Link from "next/link"
 
@@ -386,7 +385,7 @@ const Beams: FC<BeamsProps> = ({
         },
         material: { fog: true },
         uniforms: {
-          diffuse: new THREE.Color(...hexToNormalizedRGB("#000000")),
+          diffuse: new THREE.Color(...hexToNormalizedRGB("#120202")),
           time: { shared: true, mixed: true, linked: true, value: 0 },
           roughness: 0.3,
           metalness: 0.3,
@@ -401,7 +400,7 @@ const Beams: FC<BeamsProps> = ({
 
   return (
     <CanvasWrapper>
-      <group rotation={[0, 0, degToRad(rotation)]}>
+      <group rotation={[0, 0, THREE.MathUtils.degToRad(rotation)]}>
         <PlaneNoise ref={meshRef} material={beamMaterial} count={beamNumber} width={beamWidth} height={beamHeight} />
         <DirLight color={lightColor} position={[0, 3, 10]} />
       </group>
@@ -453,20 +452,27 @@ const LocalButton = ({ variant = "default", size = "sm", className = "", childre
 // ============================================================================
 
 export default function EtherealBeamsHero() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   return (
-    <div className="relative min-h-[calc(100vh-4rem)] w-full overflow-hidden bg-black flex items-center">
+    <div className="relative h-[calc(100vh-4rem)] min-h-[600px] w-full overflow-hidden bg-black flex items-center">
       {/* Beams Background */}
       <div className="absolute inset-0 z-0 opacity-40">
-        <Beams
-          beamWidth={2.5}
-          beamHeight={18}
-          beamNumber={15}
-          lightColor="#ff3b3b"
-          speed={2.5}
-          noiseIntensity={2}
-          scale={0.15}
-          rotation={43}
-        />
+        {mounted && (
+          <Beams
+            beamWidth={2.5}
+            beamHeight={18}
+            beamNumber={15}
+            lightColor="#ff3b3b"
+            speed={2.5}
+            noiseIntensity={2}
+            scale={0.15}
+            rotation={43}
+          />
+        )}
       </div>
 
       {/* Hero Content */}

@@ -20,7 +20,8 @@ import {
   Play,
   RefreshCw,
   Cpu,
-  CornerDownRight
+  CornerDownRight,
+  X
 } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -40,6 +41,7 @@ interface Project {
 
 export function AISection() {
   const [activeTerminalIdx, setActiveTerminalIdx] = useState<number | null>(null);
+  const [terminalTrigger, setTerminalTrigger] = useState(0);
   const [terminalLogs, setTerminalLogs] = useState<string[]>([]);
   const [isTyping, setIsTyping] = useState(false);
 
@@ -173,6 +175,7 @@ export function AISection() {
     setActiveTerminalIdx(idx);
     setTerminalLogs([]);
     setIsTyping(true);
+    setTerminalTrigger(prev => prev + 1);
   };
 
   useEffect(() => {
@@ -193,7 +196,7 @@ export function AISection() {
     }, 450);
 
     return () => clearInterval(interval);
-  }, [activeTerminalIdx]);
+  }, [activeTerminalIdx, terminalTrigger]);
 
   const fadeUp = {
     hidden: { opacity: 0, y: 20 },
@@ -247,13 +250,22 @@ export function AISection() {
                               <span className="w-2 h-2 rounded-full bg-primary animate-pulse inline-block" />
                               Simulated Node Console
                             </span>
-                            <button 
-                              onClick={() => handleRunTerminal(idx)}
-                              className="hover:text-white flex items-center gap-1 bg-white/5 px-2 py-0.5 rounded border border-white/10"
-                            >
-                              <RefreshCw className={cn("w-3 h-3", isTyping && "animate-spin")} />
-                              Re-run
-                            </button>
+                            <div className="flex items-center gap-2">
+                              <button 
+                                onClick={() => handleRunTerminal(idx)}
+                                className="hover:text-white flex items-center gap-1 bg-white/5 px-2 py-0.5 rounded border border-white/10 transition-colors"
+                              >
+                                <RefreshCw className={cn("w-3 h-3", isTyping && "animate-spin")} />
+                                Re-run
+                              </button>
+                              <button 
+                                onClick={() => setActiveTerminalIdx(null)}
+                                className="hover:text-primary flex items-center gap-1 bg-white/5 px-1.5 py-0.5 rounded border border-white/10 transition-colors text-muted-foreground"
+                                title="Close Console"
+                              >
+                                <X className="w-3 h-3" />
+                              </button>
+                            </div>
                           </div>
                           {terminalLogs.map((log, lIdx) => (
                             <motion.div
