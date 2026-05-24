@@ -4,6 +4,7 @@ import { GeometricBackground } from '@/components/GeometricBackground';
 import { StarBackground } from '@/components/StarBackground';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
+import { FloatingChatbot } from '@/components/FloatingChatbot';
 
 export const metadata: Metadata = {
   title: "Ankur Moran | AI Architect & Builder",
@@ -40,6 +41,7 @@ export default function RootLayout({
         <GeometricBackground />
         <StarBackground />
         <Navigation />
+        <FloatingChatbot />
 
         {/* Extra top padding on mobile for bottom nav */}
         <main
