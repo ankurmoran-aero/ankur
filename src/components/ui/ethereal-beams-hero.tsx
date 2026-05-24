@@ -90,7 +90,7 @@ ${code}`)
 
 const CanvasWrapper: FC<{ children: ReactNode }> = ({ children }) => (
   <Canvas
-    dpr={[1, Math.min(1.5, typeof window !== 'undefined' ? window.devicePixelRatio : 1)]}
+    dpr={[1, 1]}
     frameloop="always"
     gl={{ antialias: false, powerPreference: 'high-performance', alpha: false }}
     className="w-full h-full relative"
@@ -282,7 +282,7 @@ const MergedPlanes = forwardRef<
   useImperativeHandle(ref, () => mesh.current)
 
   const geometry = useMemo(
-    () => createStackedPlanesBufferGeometry(count, width, height, 0, 100),
+    () => createStackedPlanesBufferGeometry(count, width, height, 0, 40),
     [count, width, height],
   )
 
@@ -488,9 +488,18 @@ export default function EtherealBeamsHero() {
         {/* Mobile: lightweight CSS-only background (zero GPU cost) */}
         {isMobile && (
           <div className="absolute inset-0 opacity-60">
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(255,59,59,0.25)_0%,transparent_70%)]" />
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_80%_80%,rgba(255,59,59,0.12)_0%,transparent_60%)]" />
-            <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,59,59,0.05)_0%,transparent_50%,rgba(255,59,59,0.08)_100%)]" />
+            <div 
+              className="absolute inset-0" 
+              style={{ backgroundImage: 'radial-gradient(ellipse 80% 60% at 50% -10%, rgba(255,59,59,0.25) 0%, transparent 70%)' }} 
+            />
+            <div 
+              className="absolute inset-0" 
+              style={{ backgroundImage: 'radial-gradient(ellipse 60% 80% at 80% 80%, rgba(255,59,59,0.12) 0%, transparent 60%)' }} 
+            />
+            <div 
+              className="absolute inset-0" 
+              style={{ backgroundImage: 'linear-gradient(135deg, rgba(255,59,59,0.05) 0%, transparent 50%, rgba(255,59,59,0.08) 100%)' }} 
+            />
           </div>
         )}
       </div>
