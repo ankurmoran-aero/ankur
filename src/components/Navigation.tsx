@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import { Menu, Cpu, Music, User, Flame, ChevronRight, MessageSquare, X } from 'lucide-react';
+import { Menu, Cpu, Music, User, Flame, ChevronRight, MessageSquare, X, Fingerprint } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -17,6 +17,7 @@ import {
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
+  { name: 'Profile', href: '/profile', icon: Fingerprint, desc: 'Core Node' },
   { name: 'About', href: '/about', icon: User, desc: 'My Story' },
   { name: 'AI Lab', href: '/ai', icon: Cpu, desc: 'Projects' },
   { name: 'Music', href: '/music', icon: Music, desc: 'Vocals' },
