@@ -53,7 +53,7 @@ export function AISection() {
       desc: "Multi-agent layer orchestration using LLMs to manage Docker environments and perform deep security malware audits.",
       features: ["Multi-Agent Ops", "Docker Automation", "Malware Analysis", "Security Auditing"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/aerocitycloud",
+      github: "https://github.com/ankurmoran-aero/aerocitycloud",
       command: "aerocity-cloud --deploy",
       simulatedLogs: [
         "[system] Handshaking with Docker daemon...",
@@ -73,7 +73,7 @@ export function AISection() {
       desc: "Autonomous repository architect that uses LLMs to analyze code via PAT token and automatically self-heals bugs.",
       features: ["PAT Authentication", "Auto-Fixing Bugs", "Neural Analysis", "Self-Healing Code"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/GitPushBot",
+      github: "https://github.com/ankurmoran-aero/GitPushBot",
       command: "gitpushbot --sync",
       simulatedLogs: [
         "[bot] Fetching Telegram state queue...",
@@ -92,7 +92,7 @@ export function AISection() {
       desc: "A mobile-first autonomous agent built for Termux that handles logic and file operations directly via CLI.",
       features: ["Writes Code", "Fixes Errors", "Plans Tasks", "Mobile Linux"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/aerocity",
+      github: "https://github.com/ankurmoran-aero/aerocity",
       command: "aerocity --agent --goal 'add validation'",
       simulatedLogs: [
         "[cli] Spawning local Termux agent cycle...",
@@ -111,7 +111,7 @@ export function AISection() {
       desc: "Humorous Gen Z chatbot with real-time web search capabilities for deeply relevant and funny interactions.",
       features: ["Humor Mode", "Web Search", "Gen Z Slang", "Context Awareness"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/Anikah",
+      github: "https://github.com/ankurmoran-aero/Anikah",
       command: "anikah --chat 'why oppo?'",
       simulatedLogs: [
         "[anikah] Synthesis node activated.",

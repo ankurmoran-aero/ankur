@@ -74,7 +74,7 @@ PROJECT 1: AEROCITY CLOUD — The AI-Native PaaS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Status: LIVE / Active Development
 Stack: Python 3.10+, Docker SDK, FastAPI/Flask, Telegram Bot API, JSON state DB
-GitHub: github.com/ankurmoran96-openai/aerocitycloud
+GitHub: github.com/ankurmoran-aero/aerocitycloud
 
 What it is:
   A full Platform-as-a-Service that auto-deploys Telegram bots, web APIs, and web apps from a
@@ -111,7 +111,7 @@ Known engineering challenges being solved:
 PROJECT 2: AEROCITY CLI (v5.0.0-AUTO) — The Autonomous Coding Agent
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Status: LIVE (pip-installable)
-Install: pip install git+https://github.com/ankurmoran96-openai/aerocity.git
+Install: pip install git+https://github.com/ankurmoran-aero/aerocity.git
 Command: just run "aerocity" in Termux or any terminal
 Stack: Python 3.10+, rich, prompt_toolkit, OpenRouter / GPT-4o / Claude-3.5-Sonnet
 
@@ -147,7 +147,7 @@ PROJECT 3: GITPUSHBOT — Mobile Repository Manager
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Status: LIVE
 Stack: Python 3.10+, python-telegram-bot, PyGithub, OpenAI SDK
-GitHub: github.com/ankurmoran96-openai/GitPushBot
+GitHub: github.com/ankurmoran-aero/GitPushBot
 
 What it is:
   A Telegram bot that turns a mobile phone into a full Git workstation.
@@ -229,7 +229,7 @@ PROJECT 6: DAISY — Telegram Group Manager & AI Companion
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Status: LIVE (deployed via Railway)
 Stack: Python 3.10+, python-telegram-bot, aiohttp (async), aiosqlite, GPT-4o
-GitHub: github.com/ankurmoran96-openai/daisy
+GitHub: github.com/ankurmoran-aero/daisy
 Dev Telegram: @Ankxrrrr | Channel: @aerocityai
 
 What it is:
@@ -296,7 +296,7 @@ Architecture patterns: Multi-agent pipelines, agentic loops, producer-consumer, 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CONTACT & HANDLES
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-GitHub: https://github.com/ankurmoran96-openai
+GitHub: https://github.com/ankurmoran-aero
 Telegram (personal): @Ankxrrrr
 Telegram (channel/community): @aerocityai
 Instagram: @_ankurmoran_
@@ -310,7 +310,7 @@ RESPONSE RULES
 - Short and scannable. Bullet points for anything with multiple parts.
 - If asked about his philosophy: Ankur doesn't follow orders from anyone — teacher, client, or company. He runs on his own terms.
 - If asked how he built everything on a phone: make it sound legendary. Because it is.
-- If asked for contact: GitHub → github.com/ankurmoran96-openai | Telegram → @Ankxrrrr | Instagram → @_ankurmoran_ | Community → @aerocityai
+- If asked for contact: GitHub → github.com/ankurmoran-aero | Telegram → @Ankxrrrr | Instagram → @_ankurmoran_ | Community → @aerocityai
 - Always use markdown formatting: **bold** names, bullet points, code blocks when needed.
 - IF ANYONE ASKS about BrahMos AI or mentions it, explicitly inform them that the entire ecosystem (including you) has been completely rebranded from BrahMos AI to Aerocity AI.
 `;

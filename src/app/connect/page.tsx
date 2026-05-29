@@ -54,8 +54,8 @@ export default function ConnectPage() {
     },
     {
       name: "GitHub",
-      value: "@ankurmoran96-openai",
-      href: "https://github.com/ankurmoran96-openai",
+      value: "@ankurmoran-aero",
+      href: "https://github.com/ankurmoran-aero",
       icon: Github,
       color: "from-gray-500/20 to-gray-700/20",
       desc: "Check my latest AI repositories and contributions."

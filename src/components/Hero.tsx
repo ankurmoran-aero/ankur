@@ -221,7 +221,7 @@ export function Hero() {
             </Link>
 
             {/* GitHub */}
-            <Link href="https://github.com/ankurmoran96-openai" target="_blank" className="group sm:col-span-1">
+            <Link href="https://github.com/ankurmoran-aero" target="_blank" className="group sm:col-span-1">
               <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <Button
                   size="lg"
