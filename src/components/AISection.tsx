@@ -47,14 +47,14 @@ export function AISection() {
 
   const projects: Project[] = [
     {
-      title: "BrahMos Cloud PaaS",
+      title: "Aerocity Cloud PaaS",
       badge: "CLOUD ORCHESTRATOR",
       icon: Cloud,
       desc: "Multi-agent layer orchestration using LLMs to manage Docker environments and perform deep security malware audits.",
       features: ["Multi-Agent Ops", "Docker Automation", "Malware Analysis", "Security Auditing"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/brahmoscloud",
-      command: "brahmos-cloud --deploy",
+      github: "https://github.com/ankurmoran96-openai/aerocitycloud",
+      command: "aerocity-cloud --deploy",
       simulatedLogs: [
         "[system] Handshaking with Docker daemon...",
         "[system] Watchdog active. CPU: 21% | RAM: 42%.",
@@ -63,11 +63,11 @@ export function AISection() {
         "[sandbox] Creating secure container wrapper...",
         "[sandbox] Network and volume constraints configured.",
         "[malware] Running static audit... 0 vulnerabilities.",
-        "[success] BrahMos deployment live: https://node_9002.brahmos.dev"
+        "[success] Aerocity deployment live: https://node_9002.aerocity.dev"
       ]
     },
     {
-      title: "BrahMos GitHub Manager",
+      title: "Aerocity GitHub Manager",
       badge: "SELF-HEALING AI",
       icon: Github,
       desc: "Autonomous repository architect that uses LLMs to analyze code via PAT token and automatically self-heals bugs.",
@@ -86,14 +86,14 @@ export function AISection() {
       ]
     },
     {
-      title: "BrahMos CLI",
+      title: "Aerocity CLI",
       badge: "AUTONOMOUS CODING AGENT",
       icon: Terminal,
       desc: "A mobile-first autonomous agent built for Termux that handles logic and file operations directly via CLI.",
       features: ["Writes Code", "Fixes Errors", "Plans Tasks", "Mobile Linux"],
       image: "/banner.jpg",
-      github: "https://github.com/ankurmoran96-openai/brahmos",
-      command: "brahmos --agent --goal 'add validation'",
+      github: "https://github.com/ankurmoran96-openai/aerocity",
+      command: "aerocity --agent --goal 'add validation'",
       simulatedLogs: [
         "[cli] Spawning local Termux agent cycle...",
         "[cli] Detected environment: Android/arm64 Linux.",
@@ -143,11 +143,11 @@ export function AISection() {
       icon: Code,
       desc: "Intelligent bot that joins servers and interacts with real players using human-like behaviors and chat logic.",
       features: ["Real Chat", "Server Access", "Smart Behavior"],
-      command: "minecraft-bot --join server.brahmos.dev",
+      command: "minecraft-bot --join server.aerocity.dev",
       simulatedLogs: [
-        "[bot] Resolving DNS for server.brahmos.dev...",
+        "[bot] Resolving DNS for server.aerocity.dev...",
         "[bot] Handshaking... Connected. Handled ping.",
-        "[server] BrahMosBot_ joined the game.",
+        "[server] AerocityBot_ joined the game.",
         "[chat] Player 'Ankur': 'bot, what is your purpose?'",
         "[chat] Bot: 'I am here to harvest blocks and build structures, human.'",
         "[path] Calculated path to coordinate: X: 120, Y: 64, Z: -42 [Done]"
@@ -215,7 +215,7 @@ export function AISection() {
         >
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-[10px] font-code uppercase tracking-[0.4em]">
             <Sparkles className="w-3 h-3" />
-            BrahMos AI Ecosystem
+            Aerocity AI Ecosystem
           </div>
           <h2 className="text-4xl md:text-8xl font-display font-bold tracking-tighter uppercase leading-none">AI <span className="text-primary/60">Lab</span></h2>
           <p className="text-muted-foreground font-code text-[8px] md:text-xs tracking-[0.4em] uppercase">V4.6_TACTICAL_DEPLOYMENT</p>

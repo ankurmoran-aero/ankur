@@ -97,7 +97,7 @@ export function Footer() {
           <div className="flex flex-wrap justify-center sm:justify-start items-center gap-x-4 gap-y-2 text-[9px] sm:text-[10px] font-code uppercase tracking-wider text-muted-foreground/50">
             <span className="flex items-center gap-1.5">
               <Cpu className="w-3 h-3 text-primary/40" />
-              BrahMos Cloud PaaS
+              Aerocity Cloud PaaS
             </span>
             <span className="hidden sm:block text-primary/20">·</span>
             <span>Class 10 → Polytechnic</span>

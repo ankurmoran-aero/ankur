@@ -123,7 +123,7 @@ export function FloatingChatbot() {
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<{ role: 'user' | 'bot'; text: string }[]>([
-    { role: 'bot', text: "Hey! I'm **AEON** — Ankur's AI assistant.\n\nI know everything about his projects, architecture, and vision. Ask me anything about **Ankur Moran** or the **BrahMos ecosystem**!" }
+    { role: 'bot', text: "Hey! I'm **AEON** — Ankur's AI assistant.\n\nI know everything about his projects, architecture, and vision. Ask me anything about **Ankur Moran** or the **Aerocity ecosystem**!" }
   ]);
   const [loading, setLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);

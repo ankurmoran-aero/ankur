@@ -511,7 +511,7 @@ export default function EtherealBeamsHero() {
             {/* Badge */}
             <div className="mb-6 md:mb-8 inline-flex items-center gap-2 rounded-full bg-white/5 backdrop-blur-xl border border-white/10 px-4 py-2 text-[10px] md:text-sm font-code uppercase tracking-wider text-primary">
               <Star className="h-4 w-4 text-primary fill-primary animate-pulse" />
-              SYSTEM PORTAL ONLINE // BRAHMOS AI
+              SYSTEM PORTAL ONLINE // AEROCITY AI
             </div>
 
             {/* Main Heading */}

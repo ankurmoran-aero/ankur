@@ -70,7 +70,7 @@ export function Hero() {
   return (
     <section className="w-full flex flex-col items-center relative overflow-hidden bg-transparent">
       <HeroGeometric
-        badge="Founder of BrahMos AI | V4.5"
+        badge="Founder of Aerocity AI | V4.5"
         title1="ANKUR"
         title2="MORAN"
       />
@@ -177,7 +177,7 @@ export function Hero() {
               <BrainCircuit className="absolute -bottom-4 -right-4 w-24 h-24 sm:w-32 sm:h-32 text-primary/5 group-hover:text-primary/10 transition-all duration-700" />
               <div className="flex items-center gap-2 mb-3">
                 <Rocket className="w-4 h-4 text-primary" />
-                <h4 className="text-sm sm:text-base font-headline font-bold uppercase text-primary leading-none">BrahMos AI Mission</h4>
+                <h4 className="text-sm sm:text-base font-headline font-bold uppercase text-primary leading-none">Aerocity AI Mission</h4>
               </div>
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed italic">
                 Architecting the future of neural orchestration through autonomous agents and relentless mobile innovation.

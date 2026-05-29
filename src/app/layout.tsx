@@ -8,8 +8,8 @@ import { FloatingChatbot } from '@/components/FloatingChatbot';
 
 export const metadata: Metadata = {
   title: "Ankur Moran | AI Architect & Builder",
-  description: "Portfolio of Ankur Moran — AI Infrastructure Architect, founder of BrahMos AI. Building autonomous intelligence systems from Assam, India.",
-  keywords: ["Ankur Moran", "AI Architect", "BrahMos AI", "AI Engineering", "Portfolio", "India"],
+  description: "Portfolio of Ankur Moran — AI Infrastructure Architect, founder of Aerocity AI. Building autonomous intelligence systems from Assam, India.",
+  keywords: ["Ankur Moran", "AI Architect", "Aerocity AI", "AI Engineering", "Portfolio", "India"],
   authors: [{ name: "Ankur Moran" }],
   openGraph: {
     title: "Ankur Moran | AI Architect",

@@ -21,12 +21,12 @@ import Link from 'next/link';
 export default function ConnectPage() {
   const contactMethods = [
     {
-      name: "BrahMos AI TG",
-      value: "@BrahMosAI",
-      href: "https://t.me/BrahMosAI",
+      name: "Aerocity AI TG",
+      value: "@AerocityAI",
+      href: "https://t.me/AerocityAI",
       icon: Zap,
       color: "from-primary/20 to-primary/40",
-      desc: "Official BrahMos AI ecosystem updates and deployment logs."
+      desc: "Official Aerocity AI ecosystem updates and deployment logs."
     },
     {
       name: "Portfolio Channel",

@@ -72,7 +72,7 @@ function HeroGeometric({
                         animate="visible"
                     >
                         <p className="text-xs sm:text-base md:text-xl text-white/40 mb-6 leading-relaxed font-light tracking-wide max-w-2xl mx-auto px-4 italic">
-                            Founding the BrahMos AI ecosystem through autonomous agents, cloud orchestration, and relentless mobile innovation.
+                            Founding the Aerocity AI ecosystem through autonomous agents, cloud orchestration, and relentless mobile innovation.
                         </p>
                     </motion.div>
                 </div>

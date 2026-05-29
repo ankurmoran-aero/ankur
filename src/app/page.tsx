@@ -25,7 +25,7 @@ const sections = [
     icon: BrainCircuit,
     code: 'NODE_02',
     label: 'AI Lab',
-    desc: 'BrahMos Cloud, Anikah, Daisy — the full autonomous intelligence stack.',
+    desc: 'Aerocity Cloud, Anikah, Daisy — the full autonomous intelligence stack.',
     accent: 'from-orange-500/15 to-transparent',
     border: 'hover:border-orange-500/40',
   },
@@ -90,9 +90,9 @@ export default function Home() {
       <div className="relative z-10 w-full border-y border-white/5 bg-black/40 backdrop-blur-xl py-4 overflow-hidden">
         <div className="flex gap-12 items-center animate-scroll-x whitespace-nowrap select-none px-8">
           {[
-            '◈ BRAHMOS AI ECOSYSTEM', '◈ AUTONOMOUS AGENTS', '◈ MULTI-AGENT ORCHESTRATION',
+            '◈ AEROCITY AI ECOSYSTEM', '◈ AUTONOMOUS AGENTS', '◈ MULTI-AGENT ORCHESTRATION',
             '◈ DOCKER PaaS', '◈ MOBILE-NATIVE ENGINEERING', '◈ CLASS 10 // ASSAM, INDIA',
-            '◈ BRAHMOS AI ECOSYSTEM', '◈ AUTONOMOUS AGENTS', '◈ MULTI-AGENT ORCHESTRATION',
+            '◈ AEROCITY AI ECOSYSTEM', '◈ AUTONOMOUS AGENTS', '◈ MULTI-AGENT ORCHESTRATION',
             '◈ DOCKER PaaS', '◈ MOBILE-NATIVE ENGINEERING', '◈ CLASS 10 // ASSAM, INDIA',
           ].map((t, i) => (
             <span key={i} className="text-[9px] md:text-[11px] font-code tracking-[0.3em] text-primary/60 uppercase">
@@ -112,7 +112,7 @@ export default function Home() {
       >
         <motion.div variants={fadeUp} className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/8 px-4 py-1.5 text-[10px] font-code uppercase tracking-widest text-primary">
           <Zap className="w-3 h-3 animate-pulse" />
-          SYSTEM ARCHITECTURE // BRAHMOS MISSION
+          SYSTEM ARCHITECTURE // AEROCITY MISSION
         </motion.div>
         <motion.h2 variants={fadeUp} className="text-4xl md:text-6xl lg:text-7xl font-display font-bold tracking-tighter uppercase leading-[0.92] text-white mb-6">
           Building the future<br />
@@ -122,7 +122,7 @@ export default function Home() {
         </motion.h2>
         <motion.p variants={fadeUp} className="max-w-2xl text-muted-foreground text-base md:text-lg leading-relaxed font-light">
           Ankur Moran is a 14-year-old AI Infrastructure Architect from Assam, India. 
-          He engineered BrahMos Cloud — a full PaaS with self-healing agents, Docker orchestration, and multi-LLM pipelines — 
+          He engineered Aerocity Cloud — a full PaaS with self-healing agents, Docker orchestration, and multi-LLM pipelines — 
           entirely from a mobile phone running Termux. No excuses. No shortcuts. Pure architecture.
         </motion.p>
       </motion.section>
