@@ -16,21 +16,21 @@ export function MusicSection() {
       <div className="max-w-6xl mx-auto space-y-24">
         <div className="text-center space-y-6 animate-in fade-in slide-in-from-bottom-10 duration-1000">
           <div className="text-primary font-code text-xs tracking-[0.5em] uppercase">My Music Journey</div>
-          <h2 className="text-6xl md:text-8xl font-display font-bold tracking-tighter uppercase flex items-center justify-center gap-4 md:gap-8">
+          <h2 className="text-5xl md:text-8xl font-display font-bold tracking-tighter uppercase flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
             Vocals
-            <div className="flex gap-1 md:gap-1.5 items-end h-8 md:h-16 px-2">
-              <span className="w-1 md:w-1.5 h-4 md:h-8 bg-primary rounded-full animate-bounce [animation-duration:1.2s]" />
-              <span className="w-1 md:w-1.5 h-7 md:h-14 bg-primary rounded-full animate-bounce [animation-duration:0.8s]" />
-              <span className="w-1 md:w-1.5 h-5 md:h-10 bg-primary/80 rounded-full animate-bounce [animation-duration:1.4s]" />
-              <span className="w-1 md:w-1.5 h-8 md:h-16 bg-primary rounded-full animate-bounce [animation-duration:1.0s]" />
-              <span className="w-1 md:w-1.5 h-4 md:h-7 bg-primary/70 rounded-full animate-bounce [animation-duration:0.9s]" />
+            <div className="flex gap-1 md:gap-1.5 items-end h-8 md:h-16 px-2 opacity-80">
+              <span className="w-1 md:w-1.5 h-4 md:h-8 bg-primary rounded-full animate-pulse [animation-duration:1.2s]" />
+              <span className="w-1 md:w-1.5 h-7 md:h-14 bg-primary rounded-full animate-pulse [animation-duration:0.8s]" />
+              <span className="w-1 md:w-1.5 h-5 md:h-10 bg-primary/80 rounded-full animate-pulse [animation-duration:1.4s]" />
+              <span className="w-1 md:w-1.5 h-8 md:h-16 bg-primary rounded-full animate-pulse [animation-duration:1.0s]" />
+              <span className="w-1 md:w-1.5 h-4 md:h-7 bg-primary/70 rounded-full animate-pulse [animation-duration:0.9s]" />
             </div>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          <GlowCard className="lg:col-span-2 border-rose-500/20 bg-gradient-to-br from-rose-500/10 via-orange-500/5 to-transparent backdrop-blur-xl p-12 space-y-12 relative overflow-hidden group">
-            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
+          <GlowCard className="lg:col-span-2 border-rose-500/20 bg-gradient-to-br from-rose-500/10 via-orange-500/5 to-transparent p-8 md:p-12 space-y-8 md:space-y-12 relative overflow-hidden group">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity hidden md:block">
               <Mic2 className="w-96 h-96 text-rose-400" />
             </div>
             
@@ -69,21 +69,21 @@ export function MusicSection() {
                   className="object-cover group-hover:scale-110 transition-transform duration-1000"
                   data-ai-hint="microphone music"
                  />
-                 <div className="absolute inset-0 bg-primary/10 mix-blend-overlay" />
-                 <div className="absolute bottom-4 left-4 right-4 bg-black/60 backdrop-blur-md p-4 rounded-xl border border-white/5 flex justify-between items-center">
+                 <div className="absolute inset-0 bg-primary/10" />
+                 <div className="absolute bottom-4 left-4 right-4 bg-black/80 p-3 md:p-4 rounded-xl border border-white/5 flex justify-between items-center">
                     <span className="text-[10px] font-code text-primary uppercase tracking-[0.2em]">Practicing now...</span>
                     <div className="flex gap-1 items-end h-4">
-                      <div className="w-1 h-2 bg-primary animate-bounce" />
-                      <div className="w-1 h-4 bg-primary animate-bounce delay-75" />
-                      <div className="w-1 h-3 bg-primary animate-bounce delay-150" />
+                      <div className="w-1 h-2 bg-primary animate-pulse" />
+                      <div className="w-1 h-4 bg-primary animate-pulse delay-75" />
+                      <div className="w-1 h-3 bg-primary animate-pulse delay-150" />
                     </div>
                  </div>
               </div>
             </div>
           </GlowCard>
 
-          <GlowCard className="bg-gradient-to-bl from-amber-500/10 via-yellow-500/5 to-transparent border-amber-500/20 backdrop-blur-xl p-12 space-y-8 flex flex-col relative overflow-hidden group">
-            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
+          <GlowCard className="bg-gradient-to-bl from-amber-500/10 via-yellow-500/5 to-transparent border-amber-500/20 p-8 md:p-12 space-y-8 flex flex-col relative overflow-hidden group">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity hidden md:block">
               <Star className="w-96 h-96 text-amber-400" />
             </div>
             <h4 className="text-2xl font-headline font-bold uppercase flex items-center gap-4 tracking-tight border-b border-amber-500/20 pb-6 relative z-10 text-white">

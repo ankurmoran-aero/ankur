@@ -25,7 +25,7 @@ export default function ManifestoPage() {
         className="text-center space-y-6"
       >
         <h1 className="text-primary font-code font-bold text-xs tracking-[0.6em] uppercase">Architectural Roadmap</h1>
-        <h2 className="text-6xl md:text-9xl font-display font-bold tracking-tighter uppercase">Manifesto</h2>
+        <h2 className="text-5xl md:text-9xl font-display font-bold tracking-tighter uppercase">Manifesto</h2>
       </motion.div>
 
       <div className="space-y-40">
@@ -35,8 +35,8 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <GlowCard className="bg-gradient-to-br from-indigo-500/10 via-purple-500/5 to-transparent border-indigo-500/20 p-12 md:p-20 space-y-8 backdrop-blur-xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none">
+          <GlowCard className="bg-gradient-to-br from-indigo-500/10 via-purple-500/5 to-transparent border-indigo-500/20 p-8 md:p-20 space-y-8 relative overflow-hidden">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none hidden md:block">
               <Zap className="w-96 h-96 text-indigo-400" />
             </div>
             <div className="flex items-center gap-6 relative z-10">
@@ -62,8 +62,8 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <GlowCard className="bg-gradient-to-br from-emerald-500/10 via-teal-500/5 to-transparent border-emerald-500/20 p-12 md:p-20 space-y-12 backdrop-blur-xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none">
+          <GlowCard className="bg-gradient-to-br from-emerald-500/10 via-teal-500/5 to-transparent border-emerald-500/20 p-8 md:p-20 space-y-12 relative overflow-hidden">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none hidden md:block">
               <Briefcase className="w-96 h-96 text-emerald-400" />
             </div>
             <div className="flex items-center gap-6 relative z-10">
@@ -77,7 +77,7 @@ export default function ManifestoPage() {
                 <p>
                   My next node is a <strong className="text-primary">Diploma in Polytechnic</strong>. This will provide the technical certification I need to bridge my self-taught AI expertise with industry standards.
                 </p>
-                <div className="p-8 rounded-2xl bg-black/40 border border-emerald-500/20 flex items-start gap-8 backdrop-blur-md hover:border-emerald-500/40 transition-colors">
+                <div className="p-6 md:p-8 rounded-2xl bg-black/40 border border-emerald-500/20 flex flex-col md:flex-row items-start gap-6 md:gap-8 hover:border-emerald-500/40 transition-colors">
                   <TrendingUp className="w-10 h-10 text-emerald-400 mt-1 shrink-0" />
                   <div>
                     <p className="font-bold text-emerald-400 uppercase text-xs tracking-widest mb-2">The Applied Directive</p>
@@ -87,7 +87,7 @@ export default function ManifestoPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-emerald-500/5 p-12 rounded-3xl border border-emerald-500/10 relative overflow-hidden group hover:bg-emerald-500/10 transition-colors">
+              <div className="bg-emerald-500/5 p-8 md:p-12 rounded-3xl border border-emerald-500/10 relative overflow-hidden group hover:bg-emerald-500/10 transition-colors">
                  <Terminal className="absolute -top-10 -right-10 w-40 h-40 text-emerald-500/10 group-hover:text-emerald-500/20 transition-all group-hover:scale-110 group-hover:rotate-12" />
                  <h4 className="text-2xl font-headline font-bold uppercase mb-4 text-emerald-400 relative z-10">Built on Mobile</h4>
                  <p className="text-muted-foreground leading-relaxed relative z-10">
