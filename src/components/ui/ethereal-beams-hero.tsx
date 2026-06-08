@@ -471,34 +471,17 @@ export default function EtherealBeamsHero() {
     <div className="relative h-[calc(100vh-4rem)] min-h-[600px] w-full overflow-hidden bg-black flex items-center">
       {/* Beams Background — WebGL on desktop, CSS gradient on mobile */}
       <div className="absolute inset-0 z-0">
-        {mounted && !isMobile && (
+        {mounted && (
           <div className="absolute inset-0 opacity-40">
             <Beams
-              beamWidth={2.5}
-              beamHeight={18}
-              beamNumber={12}
+              beamWidth={isMobile ? 1.5 : 2.5}
+              beamHeight={isMobile ? 10 : 18}
+              beamNumber={isMobile ? 4 : 12}
               lightColor="#ff3b3b"
-              speed={2}
-              noiseIntensity={1.6}
-              scale={0.15}
+              speed={isMobile ? 1 : 2}
+              noiseIntensity={isMobile ? 0.8 : 1.6}
+              scale={isMobile ? 0.08 : 0.15}
               rotation={43}
-            />
-          </div>
-        )}
-        {/* Mobile: lightweight CSS-only background (zero GPU cost) */}
-        {isMobile && (
-          <div className="absolute inset-0 opacity-60">
-            <div 
-              className="absolute inset-0" 
-              style={{ backgroundImage: 'radial-gradient(ellipse 80% 60% at 50% -10%, rgba(255,59,59,0.25) 0%, transparent 70%)' }} 
-            />
-            <div 
-              className="absolute inset-0" 
-              style={{ backgroundImage: 'radial-gradient(ellipse 60% 80% at 80% 80%, rgba(255,59,59,0.12) 0%, transparent 60%)' }} 
-            />
-            <div 
-              className="absolute inset-0" 
-              style={{ backgroundImage: 'linear-gradient(135deg, rgba(255,59,59,0.05) 0%, transparent 50%, rgba(255,59,59,0.08) 100%)' }} 
             />
           </div>
         )}
