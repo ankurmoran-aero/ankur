@@ -9,16 +9,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
 export function MusicSection() {
-  const rahmanImg = PlaceHolderImages.find(img => img.id === 'ar-rahman');
-  const weekndImg = PlaceHolderImages.find(img => img.id === 'the-weeknd');
   const vocalImg = PlaceHolderImages.find(img => img.id === 'vocal-practice');
-
-  const influences = [
-    { name: 'A.R. Rahman', genre: 'Contemporary', img: rahmanImg?.imageUrl },
-    { name: 'The Weeknd', genre: 'Synth-Pop', img: weekndImg?.imageUrl },
-    { name: 'Arctic Monkeys', genre: 'Indie Rock', img: 'https://picsum.photos/seed/arctic/400/400' },
-    { name: 'Justin Bieber', genre: 'Pop', img: 'https://picsum.photos/seed/jb/400/400' }
-  ];
 
   return (
     <section className="py-24 px-6 relative overflow-hidden">
@@ -56,11 +47,11 @@ export function MusicSection() {
             <div className="grid md:grid-cols-2 gap-12 relative z-10">
               <div className="space-y-8">
                 <p className="text-xl text-muted-foreground leading-relaxed font-light italic border-l-2 border-primary/20 pl-8">
-                  "I have been practicing my vocals consistently for 3 months. It is a life-long journey to get better and express myself through sound."
+                  "I have been practicing my vocals consistently for 6+ months. My focus is not only limited to Hindi, English, and Assamese, but extends to Tamil and a little bit of an American lilt as well. It is a life-long journey to get better and express myself through sound."
                 </p>
                 <div className="flex gap-12">
                   <div className="space-y-1">
-                    <p className="text-4xl font-display font-bold text-primary">3M</p>
+                    <p className="text-4xl font-display font-bold text-primary">6M+</p>
                     <p className="text-[10px] font-code uppercase tracking-widest text-muted-foreground">Practice Time</p>
                   </div>
                   <div className="space-y-1">
@@ -94,17 +85,17 @@ export function MusicSection() {
           <GlowCard className="bg-white/[0.02] border-white/5 p-12 space-y-8 flex flex-col">
             <h4 className="text-2xl font-headline font-bold uppercase flex items-center gap-4 tracking-tight border-b border-white/5 pb-6">
               <Star className="w-6 h-6 text-primary fill-primary" />
-              Influences
+              Repertoire
             </h4>
             <div className="space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-4">
-              {influences.map((artist, i) => (
+              {['Hindi', 'English', 'Assamese', 'Tamil', 'American Lilt'].map((style, i) => (
                 <div key={i} className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-transparent hover:border-primary/20 transition-all group">
-                  <div className="w-14 h-14 rounded-lg overflow-hidden border border-white/5 relative shrink-0">
-                    <Image src={artist.img || ''} alt={artist.name} fill className="object-cover grayscale group-hover:grayscale-0 transition-all" data-ai-hint="music artist" />
+                  <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                    <Music className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
                   </div>
                   <div className="min-w-0">
-                    <h5 className="font-bold text-sm font-headline tracking-tight">{artist.name}</h5>
-                    <p className="text-[10px] text-primary/60 font-code uppercase mt-1">{artist.genre}</p>
+                    <h5 className="font-bold text-sm font-headline tracking-tight">{style}</h5>
+                    <p className="text-[10px] text-primary/60 font-code uppercase mt-1">Vocal Style</p>
                   </div>
                 </div>
               ))}
