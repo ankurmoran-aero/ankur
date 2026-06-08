@@ -76,7 +76,6 @@
 .glass-card {
   @apply bg-card/40 border border-white/5 transition-all duration-300;
   box-shadow: 0 8px 32px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);
-  will-change: transform, opacity;
 }
 
 .glass-card:hover {
@@ -96,7 +95,6 @@
   pointer-events: none;
   z-index: 50;
   animation: scanline 10s linear infinite;
-  will-change: transform;
 }
 
 @keyframes scanline {
@@ -141,7 +139,6 @@ button, a, [role="button"] {
   pointer-events: none;
   animation: twinkle var(--duration, 6s) infinite ease-in-out;
   transform: translateZ(0);
-  will-change: opacity;
 }
 
 @keyframes twinkle {

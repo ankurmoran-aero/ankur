@@ -30,14 +30,14 @@ function ElegantShape({
             initial={{ opacity: 0, y: -100, rotate: rotate - 10 }}
             animate={{ opacity: 1, y: 0, rotate }}
             transition={{ duration: isMobile ? 1 : 2, delay, ease: [0.23, 0.86, 0.39, 0.96] }}
-            className={cn("absolute will-change-transform transform-gpu", className)}
+            className={cn("absolute", className)}
         >
             {/* Only float on desktop */}
             <motion.div
                 animate={isMobile ? {} : { y: [0, 12, 0] }}
                 transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
                 style={{ width: finalWidth, height: finalHeight }}
-                className="relative will-change-transform transform-gpu"
+                className="relative"
             >
                 <div
                     className={cn(
@@ -100,7 +100,7 @@ export function GeometricBackground() {
                     <motion.div
                         animate={isMobile ? {} : { x: mousePos.x, y: mousePos.y }}
                         transition={isMobile ? {} : { type: "spring", stiffness: 25, damping: 22, mass: 0.9 }}
-                        className="absolute -top-[5%] -right-[20%] md:-top-[15%] md:-right-[5%] w-[120vw] md:w-[60vw] aspect-square max-w-[1000px] min-w-[300px] opacity-[0.13] mix-blend-screen pointer-events-none select-none will-change-transform transform-gpu"
+                        className="absolute -top-[5%] -right-[20%] md:-top-[15%] md:-right-[5%] w-[120vw] md:w-[60vw] aspect-square max-w-[1000px] min-w-[300px] opacity-[0.13] pointer-events-none select-none"
                     >
                         <img
                             src="/saturn.png"
