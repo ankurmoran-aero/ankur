@@ -29,14 +29,14 @@ export function MusicSection() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          <GlowCard className="lg:col-span-2 border-white/5 bg-white/[0.02] p-12 space-y-12 relative overflow-hidden group">
-            <div className="absolute top-0 right-0 p-12 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
-              <Mic2 className="w-96 h-96 text-primary" />
+          <GlowCard className="lg:col-span-2 border-rose-500/20 bg-gradient-to-br from-rose-500/10 via-orange-500/5 to-transparent backdrop-blur-xl p-12 space-y-12 relative overflow-hidden group">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
+              <Mic2 className="w-96 h-96 text-rose-400" />
             </div>
             
             <div className="flex items-center gap-6 relative z-10">
-              <div className="w-20 h-20 bg-primary/10 border border-primary/20 rounded-2xl flex items-center justify-center">
-                <Loader2 className="w-10 h-10 text-primary animate-spin" />
+              <div className="w-20 h-20 bg-rose-500/10 border border-rose-500/20 rounded-2xl flex items-center justify-center">
+                <Loader2 className="w-10 h-10 text-rose-400 animate-spin" />
               </div>
               <div className="space-y-1">
                 <h4 className="text-4xl font-headline font-bold uppercase">Practice Log</h4>
@@ -46,17 +46,17 @@ export function MusicSection() {
 
             <div className="grid md:grid-cols-2 gap-12 relative z-10">
               <div className="space-y-8">
-                <p className="text-xl text-muted-foreground leading-relaxed font-light italic border-l-2 border-primary/20 pl-8">
+                <p className="text-xl text-muted-foreground leading-relaxed font-light italic border-l-2 border-rose-500/30 pl-8">
                   "I have been practicing my vocals consistently for 6+ months. My focus is not only limited to Hindi, English, and Assamese, but extends to Tamil and a little bit of an American lilt as well. It is a life-long journey to get better and express myself through sound."
                 </p>
                 <div className="flex gap-12">
                   <div className="space-y-1">
-                    <p className="text-4xl font-display font-bold text-primary">6M+</p>
-                    <p className="text-[10px] font-code uppercase tracking-widest text-muted-foreground">Practice Time</p>
+                    <p className="text-4xl font-display font-bold text-rose-400">6M+</p>
+                    <p className="text-[10px] font-code uppercase tracking-widest text-rose-400/60">Practice Time</p>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-4xl font-display font-bold text-primary">∞</p>
-                    <p className="text-[10px] font-code uppercase tracking-widest text-muted-foreground">My Goal</p>
+                    <p className="text-4xl font-display font-bold text-orange-400">∞</p>
+                    <p className="text-[10px] font-code uppercase tracking-widest text-orange-400/60">My Goal</p>
                   </div>
                 </div>
               </div>
@@ -82,20 +82,23 @@ export function MusicSection() {
             </div>
           </GlowCard>
 
-          <GlowCard className="bg-white/[0.02] border-white/5 p-12 space-y-8 flex flex-col">
-            <h4 className="text-2xl font-headline font-bold uppercase flex items-center gap-4 tracking-tight border-b border-white/5 pb-6">
-              <Star className="w-6 h-6 text-primary fill-primary" />
+          <GlowCard className="bg-gradient-to-bl from-amber-500/10 via-yellow-500/5 to-transparent border-amber-500/20 backdrop-blur-xl p-12 space-y-8 flex flex-col relative overflow-hidden group">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none group-hover:opacity-[0.06] transition-opacity">
+              <Star className="w-96 h-96 text-amber-400" />
+            </div>
+            <h4 className="text-2xl font-headline font-bold uppercase flex items-center gap-4 tracking-tight border-b border-amber-500/20 pb-6 relative z-10 text-white">
+              <Star className="w-6 h-6 text-amber-400 fill-amber-400" />
               Repertoire
             </h4>
-            <div className="space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-4">
+            <div className="space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-4 relative z-10">
               {['Hindi', 'English', 'Assamese', 'Tamil', 'American Lilt'].map((style, i) => (
-                <div key={i} className="flex items-center gap-4 p-4 rounded-xl bg-white/5 border border-transparent hover:border-primary/20 transition-all group">
-                  <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
-                    <Music className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
+                <div key={i} className="flex items-center gap-4 p-4 rounded-xl bg-amber-500/5 border border-amber-500/10 hover:border-amber-500/30 hover:bg-amber-500/10 transition-all group/item">
+                  <div className="w-14 h-14 rounded-lg bg-amber-500/10 flex items-center justify-center border border-amber-500/20 shrink-0">
+                    <Music className="w-6 h-6 text-amber-400 group-hover/item:scale-110 transition-transform" />
                   </div>
                   <div className="min-w-0">
-                    <h5 className="font-bold text-sm font-headline tracking-tight">{style}</h5>
-                    <p className="text-[10px] text-primary/60 font-code uppercase mt-1">Vocal Style</p>
+                    <h5 className="font-bold text-sm font-headline tracking-tight text-white">{style}</h5>
+                    <p className="text-[10px] text-amber-400/60 font-code uppercase mt-1">Vocal Style</p>
                   </div>
                 </div>
               ))}

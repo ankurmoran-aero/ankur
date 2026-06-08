@@ -9,7 +9,6 @@ interface GlowCardProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export function GlowCard({ children, className, ...props }: GlowCardProps) {
   const cardRef = useRef<HTMLDivElement>(null);
-  const [coords, setCoords] = useState({ x: 0, y: 0 });
   const [isHovered, setIsHovered] = useState(false);
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -17,7 +16,8 @@ export function GlowCard({ children, className, ...props }: GlowCardProps) {
     const rect = cardRef.current.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    setCoords({ x, y });
+    cardRef.current.style.setProperty('--mouse-x', `${x}px`);
+    cardRef.current.style.setProperty('--mouse-y', `${y}px`);
   };
 
   return (
@@ -30,12 +30,6 @@ export function GlowCard({ children, className, ...props }: GlowCardProps) {
         "relative overflow-hidden glass-card",
         className
       )}
-      style={{
-        // @ts-ignore
-        "--mouse-x": `${coords.x}px`,
-        // @ts-ignore
-        "--mouse-y": `${coords.y}px`,
-      }}
       {...props}
     >
       {/* Dynamic radial glow background */}
@@ -56,7 +50,7 @@ export function GlowCard({ children, className, ...props }: GlowCardProps) {
       {/* Border glow overlay */}
       <div
         className={cn(
-          "absolute inset-0 pointer-events-none transition-opacity duration-500 opacity-0 rounded-[inherit] -z-10",
+          "absolute inset-0 pointer-events-none transition-opacity duration-500 opacity-0 rounded-[inherit] -z-10 hidden md:block",
           isHovered && "opacity-100"
         )}
         style={{
@@ -76,3 +70,4 @@ export function GlowCard({ children, className, ...props }: GlowCardProps) {
     </div>
   );
 }
+

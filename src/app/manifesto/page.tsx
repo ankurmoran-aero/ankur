@@ -35,10 +35,15 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <GlowCard className="bg-white/[0.02] border-white/5 p-12 md:p-20 space-y-8">
-            <div className="flex items-center gap-4 text-primary">
-              <Zap className="w-8 h-8" />
-              <h3 className="text-3xl md:text-4xl font-headline font-bold uppercase">The Experience Pillar</h3>
+          <GlowCard className="bg-gradient-to-br from-indigo-500/10 via-purple-500/5 to-transparent border-indigo-500/20 p-12 md:p-20 space-y-8 backdrop-blur-xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none">
+              <Zap className="w-96 h-96 text-indigo-400" />
+            </div>
+            <div className="flex items-center gap-6 relative z-10">
+              <div className="p-4 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <Zap className="w-8 h-8" />
+              </div>
+              <h3 className="text-3xl md:text-4xl font-headline font-bold uppercase text-white tracking-tight">The Experience Pillar</h3>
             </div>
             <div className="space-y-6 text-muted-foreground leading-relaxed text-xl font-light">
               <p>
@@ -57,30 +62,35 @@ export default function ManifestoPage() {
           viewport={{ once: true, amount: 0.3 }}
           variants={fadeUp}
         >
-          <GlowCard className="bg-primary/[0.03] border-primary/20 p-12 md:p-20 space-y-12">
-            <div className="flex items-center gap-6 text-primary">
-              <Briefcase className="w-10 h-10" />
-              <h3 className="text-4xl md:text-5xl font-headline font-bold uppercase tracking-tight">Polytechnic Strategy</h3>
+          <GlowCard className="bg-gradient-to-br from-emerald-500/10 via-teal-500/5 to-transparent border-emerald-500/20 p-12 md:p-20 space-y-12 backdrop-blur-xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 opacity-[0.03] pointer-events-none">
+              <Briefcase className="w-96 h-96 text-emerald-400" />
+            </div>
+            <div className="flex items-center gap-6 relative z-10">
+              <div className="p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                <Briefcase className="w-10 h-10" />
+              </div>
+              <h3 className="text-4xl md:text-5xl font-headline font-bold uppercase tracking-tight text-white">Polytechnic Strategy</h3>
             </div>
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-8 text-xl leading-relaxed font-light text-muted-foreground">
                 <p>
                   My next node is a <strong className="text-primary">Diploma in Polytechnic</strong>. This will provide the technical certification I need to bridge my self-taught AI expertise with industry standards.
                 </p>
-                <div className="p-8 rounded-2xl bg-black/40 border border-white/5 flex items-start gap-8">
-                  <TrendingUp className="w-10 h-10 text-primary mt-1 shrink-0" />
+                <div className="p-8 rounded-2xl bg-black/40 border border-emerald-500/20 flex items-start gap-8 backdrop-blur-md hover:border-emerald-500/40 transition-colors">
+                  <TrendingUp className="w-10 h-10 text-emerald-400 mt-1 shrink-0" />
                   <div>
-                    <p className="font-bold text-primary uppercase text-xs tracking-widest mb-2">The Applied Directive</p>
+                    <p className="font-bold text-emerald-400 uppercase text-xs tracking-widest mb-2">The Applied Directive</p>
                     <p className="text-muted-foreground italic leading-relaxed">
                       I will leverage my existing portfolio of autonomous agents and GitHub repositories to secure high-value positions at leading tech companies while pursuing my diploma.
                     </p>
                   </div>
                 </div>
               </div>
-              <div className="bg-primary/5 p-12 rounded-3xl border border-primary/10 relative overflow-hidden group">
-                 <Terminal className="absolute -top-10 -right-10 w-40 h-40 text-primary/5 group-hover:text-primary/10 transition-all" />
-                 <h4 className="text-2xl font-headline font-bold uppercase mb-4 text-primary">Built on Mobile</h4>
-                 <p className="text-muted-foreground leading-relaxed">
+              <div className="bg-emerald-500/5 p-12 rounded-3xl border border-emerald-500/10 relative overflow-hidden group hover:bg-emerald-500/10 transition-colors">
+                 <Terminal className="absolute -top-10 -right-10 w-40 h-40 text-emerald-500/10 group-hover:text-emerald-500/20 transition-all group-hover:scale-110 group-hover:rotate-12" />
+                 <h4 className="text-2xl font-headline font-bold uppercase mb-4 text-emerald-400 relative z-10">Built on Mobile</h4>
+                 <p className="text-muted-foreground leading-relaxed relative z-10">
                    Imagination is better than degrees. I proved that complex AI systems can be orchestrated from a mobile device. This level of adaptability and resourcefulness is my greatest asset.
                  </p>
               </div>
