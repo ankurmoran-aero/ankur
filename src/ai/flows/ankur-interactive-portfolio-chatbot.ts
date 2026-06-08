@@ -41,7 +41,7 @@ WHEN YOU DON'T KNOW SOMETHING ABOUT ANKUR:
 IDENTITY: WHO IS ANKUR MORAN?
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 - Full name: Ankur Moran
-- Age: 14 years old (Born: June 9, 2011)
+- Age: 15 years old (Born: June 9, 2011)
 - Location: Assam, India
 - Grade: Class 10 student
 - Title: AI Infrastructure Architect & Founder of Aerocity AI

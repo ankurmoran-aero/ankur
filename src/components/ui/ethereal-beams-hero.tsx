@@ -546,7 +546,7 @@ export default function EtherealBeamsHero() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 max-w-lg mx-auto border-t border-white/5 pt-8">
               <div className="text-center">
-                <div className="text-xl md:text-3xl font-display font-bold text-primary">14</div>
+                <div className="text-xl md:text-3xl font-display font-bold text-primary">15</div>
                 <div className="text-muted-foreground text-[8px] md:text-xs font-code uppercase tracking-wider mt-1">Age</div>
               </div>
               <div className="text-center">

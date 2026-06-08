@@ -42,7 +42,7 @@ export default function ManifestoPage() {
             </div>
             <div className="space-y-6 text-muted-foreground leading-relaxed text-xl font-light">
               <p>
-                By the time I finish Class 10, my working experience and GitHub profile will reflect years of building real-world AI projects. While the traditional path is slow, I have been building from my phone since age 14.
+                By the time I finish Class 10, my working experience and GitHub profile will reflect years of building real-world AI projects. While the traditional path is slow, I have been building from my phone since age 15.
               </p>
               <p>
                 My strategy is simple: Applied Experience + Formal Diploma. I am not waiting for a degree to start my career; I am using what I've built to command my own path in the industry.

@@ -34,7 +34,7 @@ const stagger = {
 
 export function Hero() {
   const profileInfo = [
-    { icon: Calendar, label: "Age", value: "14" },
+    { icon: Calendar, label: "Age", value: "15" },
     { icon: GraduationCap, label: "Grade", value: "Class 10" },
     { icon: MapPin, label: "Location", value: "Assam, India" },
     { icon: User, label: "Status", value: "Active" },
@@ -63,7 +63,7 @@ export function Hero() {
   const stats = [
     { value: "4+", label: "Years Building" },
     { value: "3+", label: "Live Projects" },
-    { value: "14", label: "Age" },
+    { value: "15", label: "Age" },
     { value: "∞", label: "Ambition" },
   ];
 

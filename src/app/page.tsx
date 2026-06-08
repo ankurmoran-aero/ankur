@@ -121,7 +121,7 @@ export default function Home() {
           </span>
         </motion.h2>
         <motion.p variants={fadeUp} className="max-w-2xl text-muted-foreground text-base md:text-lg leading-relaxed font-light">
-          Ankur Moran is a 14-year-old AI Infrastructure Architect from Assam, India. 
+          Ankur Moran is a 15-year-old AI Infrastructure Architect from Assam, India. 
           He engineered Aerocity Cloud — a full PaaS with self-healing agents, Docker orchestration, and multi-LLM pipelines — 
           entirely from a mobile phone running Termux. No excuses. No shortcuts. Pure architecture.
         </motion.p>
