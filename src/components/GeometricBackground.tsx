@@ -36,7 +36,7 @@ function ElegantShape({
             <motion.div
                 animate={isMobile ? {} : { y: [0, 12, 0] }}
                 transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
-                style={{ width: finalWidth, height: finalHeight }}
+                style={{ width: finalWidth, height: finalHeight, willChange: isMobile ? 'auto' : 'transform' }}
                 className="relative"
             >
                 <div
@@ -90,7 +90,7 @@ export function GeometricBackground() {
     }, [handleMouseMove]);
 
     return (
-        <div className="fixed inset-0 -z-20 overflow-hidden bg-[#0E0E12]">
+        <div className="fixed inset-0 -z-20 overflow-hidden bg-[#0E0E12]" style={{ contain: 'layout style' }}>
             {/* Subtle ambient gradient — pure CSS, zero cost */}
             <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.03] via-transparent to-primary/[0.02] opacity-60 pointer-events-none" />
 

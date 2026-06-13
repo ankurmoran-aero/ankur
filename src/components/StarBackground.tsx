@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useEffect, useState } from 'react';
@@ -10,15 +9,18 @@ export function StarBackground() {
 
   useEffect(() => {
     const isMobile = window.innerWidth < 768 || /Mobi|Android/i.test(navigator.userAgent);
-    // Much fewer stars — 40 mobile, 80 desktop (was 50 / 150)
-    const count = isMobile ? 40 : 80;
+    // Reduced counts: 30 mobile, 55 desktop — enough for aesthetics, low GPU cost
+    const count = isMobile ? 30 : 55;
+    // Pre-group delays so stars animate in staggered batches, not all at once
     const generated = Array.from({ length: count }).map((_, i) => ({
       id: i,
       left: `${Math.random() * 100}%`,
       top: `${Math.random() * 100}%`,
-      size: `${Math.random() * 1.5 + 0.5}px`,
-      duration: `${5 + Math.random() * 7}s`,
-      delay: `${Math.random() * 6}s`,
+      size: `${Math.random() * 1.2 + 0.4}px`,
+      // Longer base duration = less CPU cycles per second
+      duration: `${7 + Math.random() * 8}s`,
+      // Spread delays across full duration so no burst of simultaneous paints
+      delay: `${(i / count) * 10 + Math.random() * 2}s`,
     }));
     setStars(generated);
   }, []);
@@ -34,8 +36,8 @@ export function StarBackground() {
             top: star.top,
             width: star.size,
             height: star.size,
-            // GPU-composited: only opacity changes — zero layout/paint cost
-            willChange: 'opacity',
+            // Only apply will-change to first 20 stars to avoid GPU memory bloat
+            willChange: star.id < 20 ? 'opacity' : 'auto',
             // @ts-ignore
             '--duration': star.duration,
             animationDelay: star.delay,
