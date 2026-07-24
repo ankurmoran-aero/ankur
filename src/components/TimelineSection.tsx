@@ -40,7 +40,7 @@ const timelineData = [
   },
   {
     id: 4,
-    title: "Polytechnic",
+    title: "Arts & AI Residency",
     date: "Future",
     content: "Strategic Diploma. Anchoring 4+ years of built-on-phone experience with formal certification.",
     category: "Certification",
