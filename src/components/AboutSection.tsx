@@ -68,7 +68,7 @@ export function AboutSection() {
 
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed">
                 My strategy is unique: While pursuing my{" "}
-                <strong className="text-foreground/90 font-semibold">Diploma in Polytechnic</strong>
+                <strong className="text-foreground/90 font-semibold">Arts Stream & AI Residency Strategy</strong>
                 , I'm leveraging years of self-taught AI architecture experience to command high-value roles in applied engineering.
               </p>
             </motion.div>
