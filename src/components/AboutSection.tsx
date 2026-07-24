@@ -25,14 +25,14 @@ const cards = [
   },
   {
     icon: Cpu,
-    title: "Mobile Mastery",
-    desc: "I engineered entire cloud PaaS systems on an Oppo A3 5G phone. Resourcefulness is my greatest asset in the engineering world.",
+    title: "Mobile Linux Environment",
+    desc: "Developing backend tools and running Docker container scripts using Termux Linux on a mobile device.",
     tag: "Engineering",
   },
   {
     icon: Brain,
-    title: "AI Architecture",
-    desc: "Multi-agent LLM pipelines, Docker SDK orchestration, and shadow API reverse engineering. Building the cognitive layer.",
+    title: "Backend & API Tooling",
+    desc: "Writing Python and TypeScript automation scripts, API integrations, and Telegram bots.",
     tag: "AI/ML",
   },
 ];
@@ -54,7 +54,7 @@ export function AboutSection() {
             <motion.div variants={fadeUp} className="space-y-5">
               <div className="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-lg border border-primary/20 bg-primary/5 text-primary text-[10px] font-code uppercase tracking-[0.4em]">
                 <Fingerprint className="w-3.5 h-3.5" />
-                Profile Node
+                About Me
               </div>
 
               <h2 className="text-4xl sm:text-6xl lg:text-7xl xl:text-8xl font-display font-bold leading-none tracking-tighter uppercase">
@@ -63,7 +63,7 @@ export function AboutSection() {
               </h2>
 
               <blockquote className="text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed font-light border-l-2 border-primary/25 pl-5 italic">
-                "Born June 9, 2011. Class 10. Building the future of AI orchestration — from a mobile device."
+                "15-year-old developer from Assam, India (Class 10). Passionate about open-source software and backend systems."
               </blockquote>
 
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed">
@@ -81,7 +81,7 @@ export function AboutSection() {
               </div>
               <div className="w-px h-10 bg-white/10" />
               <div className="space-y-1">
-                <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Next Node</p>
+                <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Educational Plan</p>
                 <p className="text-xl sm:text-2xl font-display font-bold uppercase text-primary">Arts Track</p>
               </div>
               <div className="w-px h-10 bg-white/10" />
@@ -93,7 +93,7 @@ export function AboutSection() {
 
             {/* ── Trait pills ── */}
             <motion.div variants={fadeUp} className="flex flex-wrap gap-2">
-              {["Grit", "First-Principles", "High-Frequency Logic", "Architect Mindset"].map((t) => (
+              {["Python", "TypeScript", "Docker", "Linux", "Open Source"].map((t) => (
                 <span key={t} className="tag-badge">{t}</span>
               ))}
             </motion.div>
@@ -138,8 +138,8 @@ export function AboutSection() {
         >
           {[
             { icon: Zap, title: "Self-Taught", desc: "Zero formal training. 100% first-principles thinking from age 13." },
-            { icon: Shield, title: "Resilient Systems", desc: "Multi-layer failover architecture: always-on, self-healing infra." },
-            { icon: Globe, title: "Global Ambition", desc: "Targeting Staff Architect at OpenAI or DeepMind by age 18." },
+            { icon: Shield, title: "Backend Automation", desc: "Building reliable Telegram bots and server utilities." },
+            { icon: Globe, title: "Future Goals", desc: "Gaining 3 years of building experience by age 18 and qualifying for OpenAI or Google Research programs." },
           ].map((h, i) => (
             <motion.div
               key={i}
