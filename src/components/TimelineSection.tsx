@@ -18,7 +18,7 @@ const timelineData = [
   },
   {
     id: 2,
-    title: "Neural Lab",
+    title: "Current Projects",
     date: "Class 9",
     content: "Mastered Termux agents and Daisy AI basics. Proven AI builds from a mobile phone.",
     category: "Development",
@@ -31,7 +31,7 @@ const timelineData = [
     id: 3,
     title: "Class 10",
     date: "2025",
-    content: "Current Node. GitHub Repo Architect and Daisy V2. Performance-optimized infrastructure.",
+    content: "Current Node. Building open-source tools, Telegram management bots, and CLI utilities.",
     category: "Deployment",
     icon: Cpu,
     relatedIds: [2, 4],
@@ -72,7 +72,7 @@ export function TimelineSection() {
         transition={{ duration: 0.8 }}
         className="text-center mb-12 px-6"
       >
-        <h3 className="text-[10px] font-code text-primary uppercase tracking-[0.6em] mb-4">Tactical Roadmap</h3>
+        <h3 className="text-[10px] font-code text-primary uppercase tracking-[0.6em] mb-4">Development Timeline</h3>
         <h2 className="text-4xl md:text-6xl font-display font-bold uppercase tracking-tighter">
           Career <span className="text-primary/60">Node</span>
         </h2>
