@@ -20,6 +20,7 @@ import {
   RefreshCw,
   Cpu,
   CornerDownRight,
+  Flame,
   X
 } from 'lucide-react';
 import Link from 'next/link';
@@ -407,19 +408,35 @@ export function AISection() {
             <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
           </div>
           
-          <Link href="/connect" className="group">
-            <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-              <Button size="lg" className="h-12 sm:h-16 md:h-20 px-6 sm:px-12 bg-primary/10 hover:bg-primary text-white hover:text-black border border-primary/30 rounded-full transition-all flex items-center gap-4 md:gap-8 group shadow-lg">
-                <div className="text-left">
-                  <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 05</p>
-                  <p className="text-base sm:text-xl md:text-3xl font-display font-bold tracking-tighter uppercase leading-none">Connect</p>
-                </div>
-                <div className="w-8 h-8 sm:w-12 sm:h-12 bg-primary/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-primary">
-                  <MessageSquare className="w-4 h-4 sm:w-6 sm:h-6 group-hover:rotate-12 transition-transform" />
-                </div>
-              </Button>
-            </motion.div>
-          </Link>
+          <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto justify-center">
+            <Link href="/manifesto" className="w-full sm:w-auto group">
+              <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                <Button size="lg" className="w-full sm:w-auto h-12 sm:h-16 px-6 sm:px-10 bg-amber-500/10 hover:bg-amber-500 text-white hover:text-black border border-amber-500/30 rounded-full transition-all flex items-center justify-between sm:justify-center gap-4 sm:gap-6 shadow-lg">
+                  <div className="text-left">
+                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 04</p>
+                    <p className="text-base sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">Manifesto</p>
+                  </div>
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 bg-amber-500/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-amber-400">
+                    <Flame className="w-4 h-4 sm:w-5 sm:h-5 group-hover:rotate-12 transition-transform" />
+                  </div>
+                </Button>
+              </motion.div>
+            </Link>
+
+            <Link href="/connect" className="w-full sm:w-auto group">
+              <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+                <Button size="lg" className="w-full sm:w-auto h-12 sm:h-16 px-6 sm:px-10 bg-primary/10 hover:bg-primary text-white hover:text-black border border-primary/30 rounded-full transition-all flex items-center justify-between sm:justify-center gap-4 sm:gap-6 shadow-lg">
+                  <div className="text-left">
+                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 05</p>
+                    <p className="text-base sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">Connect</p>
+                  </div>
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 bg-primary/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-primary">
+                    <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 group-hover:rotate-12 transition-transform" />
+                  </div>
+                </Button>
+              </motion.div>
+            </Link>
+          </div>
         </motion.div>
       </div>
     </section>
