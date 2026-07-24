@@ -407,15 +407,15 @@ export function AISection() {
             <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
           </div>
           
-          <Link href="/music" className="group">
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all flex items-center gap-4 md:gap-8 group shadow-lg">
+          <Link href="/connect" className="group">
+            <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
+              <Button size="lg" className="h-12 sm:h-16 md:h-20 px-6 sm:px-12 bg-primary/10 hover:bg-primary text-white hover:text-black border border-primary/30 rounded-full transition-all flex items-center gap-4 md:gap-8 group shadow-lg">
                 <div className="text-left">
-                  <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Node 03</p>
-                  <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase leading-none">Music</p>
+                  <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 05</p>
+                  <p className="text-base sm:text-xl md:text-3xl font-display font-bold tracking-tighter uppercase leading-none">Connect</p>
                 </div>
-                <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-                  <Music className="w-4 h-4 md:w-6 md:h-6 group-hover:rotate-12 transition-transform" />
+                <div className="w-8 h-8 sm:w-12 sm:h-12 bg-primary/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-primary">
+                  <MessageSquare className="w-4 h-4 sm:w-6 sm:h-6 group-hover:rotate-12 transition-transform" />
                 </div>
               </Button>
             </motion.div>
