@@ -474,13 +474,13 @@ export default function EtherealBeamsHero() {
         {mounted && (
           <div className="absolute inset-0 opacity-40">
             <Beams
-              beamWidth={isMobile ? 1.5 : 2.5}
-              beamHeight={isMobile ? 10 : 18}
-              beamNumber={isMobile ? 4 : 12}
+              beamWidth={isMobile ? 1.8 : 2.5}
+              beamHeight={isMobile ? 14 : 18}
+              beamNumber={isMobile ? 8 : 12}
               lightColor="#ff3b3b"
-              speed={isMobile ? 1 : 2}
-              noiseIntensity={isMobile ? 0.8 : 1.6}
-              scale={isMobile ? 0.08 : 0.15}
+              speed={isMobile ? 1.2 : 2}
+              noiseIntensity={isMobile ? 1.2 : 1.6}
+              scale={isMobile ? 0.11 : 0.15}
               rotation={43}
             />
           </div>
