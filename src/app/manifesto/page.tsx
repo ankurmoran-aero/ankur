@@ -29,7 +29,7 @@ export default function ManifestoPage() {
           Manifesto
         </h1>
         <p className="text-muted-foreground text-xs md:text-base max-w-xl mx-auto font-light">
-          A clear plan focused on building software experience and qualifying for AI research roles.
+          A focused plan centered on building software experience and qualifying for AI research programs.
         </p>
       </motion.div>
 
@@ -55,7 +55,7 @@ export default function ManifestoPage() {
                 I started building software tools at age 15 and currently have <strong>1 year of active development experience</strong>. 
               </p>
               <p>
-                By age 18 (after finishing 12th Arts), I will have <strong>3 full years of hands-on experience</strong> shipping software projects. By age 25, that accumulates to <strong>10+ years</strong> of production engineering experience. More years of actual shipped code directly increases practical capability and employment opportunities.
+                By age 18 (after finishing 12th Arts), I will have <strong>3 full years of hands-on experience</strong> shipping software projects. By age 25, that accumulates to <strong>10+ years</strong> of production engineering experience. Accumulating years of actual shipped code directly increases practical capability and employment opportunities.
               </p>
             </div>
           </GlowCard>
@@ -80,36 +80,44 @@ export default function ManifestoPage() {
             <div className="grid lg:grid-cols-2 gap-6 md:gap-8 items-stretch">
               <div className="space-y-4 text-sm sm:text-base md:text-lg leading-relaxed font-light text-muted-foreground">
                 <p>
-                  My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI software to prepare for AI residency selection.
+                  My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI software to prepare for residency selection.
                 </p>
                 <p>
-                  Official programs like the <strong>OpenAI Residency</strong> and <strong>Google AI Student Research Opportunities</strong> evaluate candidates based on raw talent, open-source code, and research potential—without requiring a traditional Computer Science degree.
+                  Current technology hiring is shifting away from degree-only requirements toward <strong>outlier potential, early builders, and raw shipped work</strong>. The proof is in official industry programs designed specifically to evaluate candidates on practical building capability rather than traditional credentials.
                 </p>
+                <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 italic text-xs sm:text-sm">
+                  "I am choosing this route. It is risky, but it will be worth it."
+                </div>
               </div>
 
               <div className="bg-black/40 p-5 md:p-6 rounded-2xl border border-emerald-500/20 space-y-4 flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center gap-2 mb-2 text-emerald-400 font-bold text-xs uppercase tracking-wider">
+                  <div className="flex items-center gap-2 mb-3 text-emerald-400 font-bold text-xs uppercase tracking-wider">
                     <TrendingUp className="w-4 h-4" />
-                    Official Program Pages
+                    Official Program Listings
                   </div>
-                  <ul className="space-y-2 text-xs md:text-sm text-muted-foreground">
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      <strong>OpenAI Residency:</strong> Evaluates self-taught engineering talent & project portfolios.
+                  <ul className="space-y-3 text-xs md:text-sm text-muted-foreground">
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 shrink-0" />
+                      <div>
+                        <strong className="text-white">OpenAI Residency:</strong> 6-month research & engineering program for self-taught talent.
+                      </div>
                     </li>
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      <strong>Google Research Programs:</strong> Open to researchers from non-traditional academic tracks.
+                    <li className="flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 shrink-0" />
+                      <div>
+                        <strong className="text-white">Claude Corps:</strong> Early builder program evaluating hands-on AI implementation.
+                      </div>
                     </li>
                   </ul>
                 </div>
-                <div className="pt-3 border-t border-white/5 flex flex-wrap gap-4 text-[10px] md:text-xs font-code text-primary">
-                  <a href="https://openai.com/careers" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                    OpenAI Careers Portal <ExternalLink className="w-3 h-3" />
+
+                <div className="pt-4 border-t border-white/5 flex flex-col sm:flex-row gap-3 text-[10px] md:text-xs font-code text-primary">
+                  <a href="https://openai.com/residency/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:underline bg-white/5 px-3 py-2 rounded-lg border border-white/10">
+                    OpenAI Residency Page <ExternalLink className="w-3 h-3" />
                   </a>
-                  <a href="https://deepmind.google/about/student-researcher-program/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                    Google DeepMind Research Portal <ExternalLink className="w-3 h-3" />
+                  <a href="https://job-boards.greenhouse.io/claudecorps/jobs/4250200009" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:underline bg-white/5 px-3 py-2 rounded-lg border border-white/10">
+                    Claude Corps Listing <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
               </div>
@@ -139,7 +147,7 @@ export default function ManifestoPage() {
           <Link href="/connect" className="w-full sm:w-auto group flex justify-center">
             <Button size="lg" className="w-full sm:w-auto h-12 sm:h-16 px-6 sm:px-12 bg-primary/10 hover:bg-primary text-white hover:text-black border border-primary/30 rounded-full transition-all duration-300 flex items-center justify-between sm:justify-center gap-4 md:gap-8">
               <div className="text-left">
-                <p className="text-[7px] md:text-[9px] font-code tracking-[0.3em] opacity-70 mb-0.5 uppercase">Node 05</p>
+                <p className="text-[7px] md:text-[9px] font-code tracking-[0.3em] opacity-70 mb-0.5 uppercase">Section 05</p>
                 <p className="text-base sm:text-xl md:text-2xl font-display font-bold tracking-tighter uppercase">Connect</p>
               </div>
               <div className="w-7 h-7 sm:w-10 sm:h-10 bg-primary/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-primary">
