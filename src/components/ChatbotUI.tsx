@@ -12,7 +12,7 @@ import { cn } from '@/lib/utils';
 export function ChatbotUI() {
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<{ role: 'user' | 'bot'; text: string }[]>([
-    { role: 'bot', text: "Hello! I'm Ankur's AI assistant. Ask me anything about his projects, music, or goals!" }
+    { role: 'bot', text: "Hello! I'm Ankur's AI assistant. Ask me anything about his projects, architecture, or goals!" }
   ]);
   const [loading, setLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -101,7 +101,7 @@ export function ChatbotUI() {
 
           <form onSubmit={handleSubmit} className="p-3 md:p-4 bg-background/50 border-t border-primary/20 flex gap-2 md:gap-4">
             <Input 
-              placeholder="Ask about my projects, music or goals..." 
+              placeholder="Ask about my projects, architecture or goals..." 
               value={input}
               onChange={(e) => setInput(e.target.value)}
               className="flex-1 bg-secondary/50 border-primary/20 focus:border-primary focus:ring-1 focus:ring-primary transition-all rounded-full h-10 md:h-12 px-4 md:px-6 text-xs md:text-sm"
