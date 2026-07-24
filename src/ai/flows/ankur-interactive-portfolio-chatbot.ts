@@ -49,7 +49,7 @@ IDENTITY: WHO IS ANKUR MORAN?
   Telegram bots, a CLI coding agent, a web AI interface — entirely on an Oppo A3 5G phone
   running Termux (Android Linux). No laptop. No MacBook. Just a phone and first-principles thinking.
 - Philosophy: "Innovation isn't limited by the hardware you own, but by the code you write."
-- Future path: Polytechnic Diploma → dominate the AI frontier → Staff Architect / God Mode by 18.
+- Future path: Arts Stream (11th/12th) → OpenAI / Google AI Residency Program → Staff AI Architect.
 - Target: OpenAI, DeepMind, or Google at the top level.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
