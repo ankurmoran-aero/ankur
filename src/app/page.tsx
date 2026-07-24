@@ -13,7 +13,7 @@ const sections = [
     id: "profile",
     href: "/profile",
     icon: Fingerprint,
-    code: "NODE_01",
+    code: "01",
     label: "Profile Core",
     desc: "Engineering background, project specs, and technical stack.",
   },
@@ -21,7 +21,7 @@ const sections = [
     id: "ai",
     href: "/ai",
     icon: BrainCircuit,
-    code: "NODE_02",
+    code: "02",
     label: "AI Lab",
     desc: "Aerocity Cloud, Anikah, Daisy — autonomous bot & agent tools.",
   },
@@ -29,7 +29,7 @@ const sections = [
     id: "about",
     href: "/about",
     icon: User,
-    code: "NODE_03",
+    code: "03",
     label: "About",
     desc: "Development workflow, mobile Linux environment (Termux), and tooling.",
   },
@@ -37,7 +37,7 @@ const sections = [
     id: "manifesto",
     href: "/manifesto",
     icon: Flame,
-    code: "NODE_04",
+    code: "04",
     label: "Vision",
     desc: "Long-term roadmap, engineering goals, and educational systems.",
   },
@@ -45,7 +45,7 @@ const sections = [
     id: "connect",
     href: "/connect",
     icon: MessageSquare,
-    code: "NODE_05",
+    code: "05",
     label: "Connect",
     desc: "Direct contact info and links.",
   },
@@ -112,7 +112,7 @@ export default function Home() {
       >
         <motion.div variants={fadeUp} className="mb-6 flex items-center gap-3 sm:gap-4">
           <Terminal className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
-          <span className="text-[9px] sm:text-[10px] font-code tracking-[0.3em] text-primary/80 uppercase">System Modules</span>
+          <span className="text-[9px] sm:text-[10px] font-code tracking-[0.3em] text-primary/80 uppercase">Explore Sections</span>
           <div className="flex-1 h-px bg-gradient-to-r from-primary/20 to-transparent" />
         </motion.div>
 
