@@ -1,6 +1,6 @@
 "use client";
 
-import { Calendar, Rocket, Target, Cpu, GraduationCap, BrainCircuit, Music } from "lucide-react";
+import { Calendar, Rocket, Target, Cpu, GraduationCap, BrainCircuit } from "lucide-react";
 import RadialOrbitalTimeline from "@/components/ui/radial-orbital-timeline";
 import { motion } from "framer-motion";
 
@@ -9,7 +9,7 @@ const timelineData = [
     id: 1,
     title: "Origins",
     date: "2011",
-    content: "The start of the journey. Early interest in digital orchestration and vocal performance.",
+    content: "The start of the journey. Early interest in software engineering and digital orchestration.",
     category: "Origins",
     icon: Calendar,
     relatedIds: [2],
