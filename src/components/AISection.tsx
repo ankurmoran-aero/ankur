@@ -127,11 +127,11 @@ export function AISection() {
       desc: "Advanced Telegram manager featuring real-time web search, mini-games, and group management with neural logic.",
       features: ["Real-time Search", "Mini Games", "Group Management", "Neural Chat"],
       image: "/banner.jpg",
-      command: "daisy --monitor-group 'Empire Core'",
+      command: "daisy --monitor-group 'System Core'",
       simulatedLogs: [
         "[daisy] Activating group watcher daemon...",
         "[db] Cache reload: users.json loaded (142 nodes).",
-        "[tg] Joined event queue for 'Empire Core'.",
+        "[tg] Joined event queue for 'System Core'.",
         "[monitor] Scanning messages for spam vectors... [SAFE]",
         "[tg] Executed mini-game handler: Tic-Tac-Toe #90",
         "[success] Operational stability 100%. Listening..."
