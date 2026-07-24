@@ -20,7 +20,7 @@ const cards = [
   {
     icon: GraduationCap,
     title: "Applied Experience",
-    desc: "By the time I finish my diploma, I'll have 4+ years of GitHub builds. Experience isn't just time — it's what you build with the tools you have.",
+    desc: "By the time I finish my Arts Track, I'll have 4+ years of GitHub builds. Experience isn't just time — it's what you build with the tools you have.",
     tag: "Education",
   },
   {
@@ -82,7 +82,7 @@ export function AboutSection() {
               <div className="w-px h-10 bg-white/10" />
               <div className="space-y-1">
                 <p className="text-[9px] font-code uppercase text-primary/60 tracking-widest">Next Node</p>
-                <p className="text-xl sm:text-2xl font-display font-bold uppercase text-primary">Diploma</p>
+                <p className="text-xl sm:text-2xl font-display font-bold uppercase text-primary">Arts Track</p>
               </div>
               <div className="w-px h-10 bg-white/10" />
               <div className="space-y-1">
