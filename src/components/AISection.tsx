@@ -9,7 +9,6 @@ import {
   Terminal, 
   Sparkles, 
   ListChecks, 
-  Music,
   ShieldAlert,
   Bot,
   MessageSquare,
