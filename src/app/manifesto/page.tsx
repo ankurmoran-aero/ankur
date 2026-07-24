@@ -3,7 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { GlowCard } from '@/components/ui/glow-card';
-import { Zap, Briefcase, TrendingUp, ShieldCheck, Terminal, MessageSquare, ExternalLink } from 'lucide-react';
+import { Zap, Briefcase, TrendingUp, ShieldCheck, MessageSquare, ExternalLink } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 
@@ -29,7 +29,7 @@ export default function ManifestoPage() {
           Manifesto
         </h1>
         <p className="text-muted-foreground text-xs md:text-base max-w-xl mx-auto font-light">
-          A practical plan for gaining engineering experience and qualifying for AI research programs.
+          A clear plan focused on building software experience and qualifying for AI research roles.
         </p>
       </motion.div>
 
@@ -52,10 +52,10 @@ export default function ManifestoPage() {
             </div>
             <div className="space-y-4 text-muted-foreground leading-relaxed text-sm sm:text-base md:text-lg font-light">
               <p>
-                I started building AI tools at age 15 and currently have <strong>1 year of hands-on software development experience</strong>. 
+                I started building software tools at age 15 and currently have <strong>1 year of active development experience</strong>. 
               </p>
               <p>
-                By age 18 (after finishing 12th Arts), I will have <strong>3 full years of experience</strong> shipping backend code and autonomous agents. By age 25, that accumulates to <strong>10+ years</strong> of production engineering experience. Consistent building directly increases practical skill and job opportunities over time.
+                By age 18 (after finishing 12th Arts), I will have <strong>3 full years of hands-on experience</strong> shipping software projects. By age 25, that accumulates to <strong>10+ years</strong> of production engineering experience. More years of actual shipped code directly increases practical capability and employment opportunities.
               </p>
             </div>
           </GlowCard>
@@ -80,10 +80,10 @@ export default function ManifestoPage() {
             <div className="grid lg:grid-cols-2 gap-6 md:gap-8 items-stretch">
               <div className="space-y-4 text-sm sm:text-base md:text-lg leading-relaxed font-light text-muted-foreground">
                 <p>
-                  My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI infrastructure to apply for top research programs.
+                  My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI software to prepare for AI residency selection.
                 </p>
                 <p>
-                  Official programs like the <strong>OpenAI Residency</strong> and <strong>Google AI Residency</strong> are specifically structured to evaluate candidates based on raw talent, technical projects, and research potential—without requiring a traditional CS degree.
+                  Official programs like the <strong>OpenAI Residency</strong> and <strong>Google AI Student Research Opportunities</strong> evaluate candidates based on raw talent, open-source code, and research potential—without requiring a traditional Computer Science degree.
                 </p>
               </div>
 
@@ -91,25 +91,25 @@ export default function ManifestoPage() {
                 <div>
                   <div className="flex items-center gap-2 mb-2 text-emerald-400 font-bold text-xs uppercase tracking-wider">
                     <TrendingUp className="w-4 h-4" />
-                    Target Residency Programs
+                    Official Program Pages
                   </div>
                   <ul className="space-y-2 text-xs md:text-sm text-muted-foreground">
                     <li className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      <strong>OpenAI Residency:</strong> Evaluates self-taught engineering talent & open-source work.
+                      <strong>OpenAI Residency:</strong> Evaluates self-taught engineering talent & project portfolios.
                     </li>
                     <li className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      <strong>Google AI Residency:</strong> Open to developers from non-traditional academic backgrounds.
+                      <strong>Google Research Programs:</strong> Open to researchers from non-traditional academic tracks.
                     </li>
                   </ul>
                 </div>
-                <div className="pt-2 border-t border-white/5 flex gap-4 text-[10px] md:text-xs font-code text-primary">
-                  <a href="https://openai.com/careers/residency/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                    OpenAI Residency Docs <ExternalLink className="w-3 h-3" />
+                <div className="pt-3 border-t border-white/5 flex flex-wrap gap-4 text-[10px] md:text-xs font-code text-primary">
+                  <a href="https://openai.com/careers" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                    OpenAI Careers Portal <ExternalLink className="w-3 h-3" />
                   </a>
-                  <a href="https://research.google/careers/residency/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                    Google AI Residency Docs <ExternalLink className="w-3 h-3" />
+                  <a href="https://research.google/outreach/student-research-opportunities/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                    Google Research Portal <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
               </div>
@@ -125,7 +125,7 @@ export default function ManifestoPage() {
           className="py-4 md:py-8 text-center"
         >
           <p className="text-lg sm:text-2xl md:text-4xl font-display font-bold text-primary italic px-2 leading-snug tracking-tighter">
-            "Experience is built by shipping code and solving real problems."
+            "Practical capability comes from shipping real software."
           </p>
         </motion.div>
 
