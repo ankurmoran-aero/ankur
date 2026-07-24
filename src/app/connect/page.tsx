@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from 'react';
@@ -34,7 +33,7 @@ export default function ConnectPage() {
       href: "https://t.me/ankurmigga",
       icon: Globe,
       color: "from-blue-500/20 to-sky-500/20",
-      desc: "Personal builds, tactical dev updates, and early access projects."
+      desc: "Personal builds, dev updates, and early access projects."
     },
     {
       name: "Personal Telegram",
@@ -42,7 +41,7 @@ export default function ConnectPage() {
       href: "https://t.me/ankurslys",
       icon: Send,
       color: "from-cyan-500/20 to-blue-500/20",
-      desc: "Direct tactical messaging for collaboration or inquiries."
+      desc: "Direct messaging for collaboration or inquiries."
     },
     {
       name: "WhatsApp",
@@ -66,7 +65,7 @@ export default function ConnectPage() {
       href: "https://instagram.com/ankrdgaf",
       icon: Instagram,
       color: "from-pink-500/20 to-purple-500/20",
-      desc: "Behind the scenes of mobile-first AI engineering."
+      desc: "Development updates and mobile-first AI engineering."
     },
     {
       name: "Email",
@@ -74,7 +73,7 @@ export default function ConnectPage() {
       href: "mailto:ankurmoran96@gmail.com",
       icon: Mail,
       color: "from-white/5 to-white/10",
-      desc: "Formal inquiries and industrial networking."
+      desc: "Inquiries and technical networking."
     }
   ];
 
@@ -85,8 +84,6 @@ export default function ConnectPage() {
 
   return (
     <div className="max-w-6xl mx-auto py-12 md:py-24 px-4 md:px-6 space-y-12 md:space-y-24 overflow-x-hidden">
-      <div className="scanline" />
-      
       <motion.div 
         initial="hidden"
         animate="visible"
@@ -95,13 +92,13 @@ export default function ConnectPage() {
       >
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-[8px] md:text-[10px] font-code uppercase tracking-[0.4em]">
           <ShieldCheck className="w-3 h-3 md:w-4 md:h-4" />
-          Neural Link Established
+          Contact Links
         </div>
-        <h1 className="text-3xl md:text-9xl font-display font-bold tracking-tighter uppercase leading-none">
+        <h1 className="text-3xl md:text-8xl font-display font-bold tracking-tighter uppercase leading-none text-white">
           Connect <br /><span className="text-primary/60">With Me.</span>
         </h1>
-        <p className="text-muted-foreground font-light text-xs md:text-xl max-w-2xl mx-auto italic leading-relaxed">
-          "Reach out via any of the tactical channels below to collaborate on the future of AI."
+        <p className="text-muted-foreground font-light text-xs md:text-lg max-w-2xl mx-auto italic leading-relaxed">
+          Reach out via any of the channels below to collaborate.
         </p>
       </motion.div>
 
@@ -117,12 +114,12 @@ export default function ConnectPage() {
               visible: { 
                 opacity: 1, 
                 scale: 1, 
-                transition: { delay: idx * 0.1, duration: 0.5 } 
+                transition: { delay: idx * 0.05, duration: 0.4 } 
               }
             }}
           >
             <a href={method.href} target="_blank" rel="noopener noreferrer" className="block h-full group">
-              <GlowCard className={`h-full border-white/5 bg-gradient-to-br ${method.color} p-5 md:p-8 space-y-4 md:space-y-6 hover:border-primary/40 transition-all duration-500`}>
+              <GlowCard className={}>
                 <div className="flex justify-between items-start">
                   <div className="w-10 h-10 md:w-12 md:h-12 bg-black/40 border border-white/10 rounded-xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
                     <method.icon className="w-5 h-5 md:w-6 md:h-6" />
@@ -131,7 +128,7 @@ export default function ConnectPage() {
                 </div>
                 <div className="space-y-1 md:space-y-2">
                   <h3 className="text-[8px] md:text-[10px] font-code text-primary uppercase tracking-[0.3em] font-bold">{method.name}</h3>
-                  <p className="text-sm md:text-2xl font-display font-bold tracking-tight truncate">{method.value}</p>
+                  <p className="text-sm md:text-xl font-display font-bold tracking-tight truncate text-white">{method.value}</p>
                   <p className="text-[10px] md:text-sm text-muted-foreground font-light leading-relaxed">
                     {method.desc}
                   </p>
@@ -147,23 +144,12 @@ export default function ConnectPage() {
         whileInView="visible"
         viewport={{ once: true }}
         variants={fadeUp}
-        className="pt-12 md:pt-24 flex flex-col items-center space-y-8 md:space-y-12"
+        className="pt-8 md:pt-16 flex flex-col items-center space-y-8"
       >
-        <div className="w-full flex items-center gap-4 md:gap-8">
-          <div className="h-px flex-1 bg-gradient-to-r from-transparent to-primary/20" />
-          <span className="text-[8px] md:text-[10px] font-code text-primary tracking-[0.4em] uppercase">Status: Tactical</span>
-          <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
-        </div>
-        
         <Link href="/" className="group">
-          <Button size="lg" className="h-14 md:h-24 px-6 md:px-16 glass-card bg-primary/5 hover:bg-primary hover:text-background border-primary/20 rounded-full transition-all duration-700 flex items-center gap-4 md:gap-8 group">
-            <div className="text-left">
-              <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-60 mb-1 uppercase">Node 00</p>
-              <p className="text-lg md:text-4xl font-display font-bold tracking-tighter uppercase">Empire Core</p>
-            </div>
-            <div className="w-8 h-8 md:w-14 md:h-14 bg-primary/10 rounded-full flex items-center justify-center transition-all group-hover:bg-background group-hover:text-primary">
-              <Zap className="w-4 h-4 md:w-6 md:h-6 group-hover:rotate-12 transition-transform" />
-            </div>
+          <Button size="lg" className="h-12 md:h-16 px-6 md:px-10 bg-primary/10 hover:bg-primary text-white border border-primary/30 rounded-full transition-all flex items-center gap-4">
+            <span className="text-sm md:text-lg font-display font-bold uppercase tracking-tight">Return to Home</span>
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Button>
         </Link>
       </motion.div>
