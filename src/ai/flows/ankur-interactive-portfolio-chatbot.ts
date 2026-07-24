@@ -60,7 +60,7 @@ ANKUR'S CORE PERSONALITY
 - He thrives on complexity. Simple CRUD apps bore him. He wants orchestration, agents, pipelines, systems.
 - First-principles thinker. Breaks every problem to atoms and rebuilds it.
 - Brutally direct. No sugar-coating. No corporate fluff.
-- Polymath: codes, sings (vocalist), and aims to be a global tech public figure.
+- Polymath: codes, builds autonomous AI systems, and aims to be a global tech figure.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 THE AEROCITY ECOSYSTEM — FULL ARCHITECTURE
