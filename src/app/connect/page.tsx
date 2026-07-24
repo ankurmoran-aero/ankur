@@ -24,7 +24,6 @@ export default function ConnectPage() {
       value: "@AerocityAI",
       href: "https://t.me/AerocityAI",
       icon: Zap,
-      color: "from-primary/20 to-primary/40",
       desc: "Official Aerocity AI ecosystem updates and deployment logs."
     },
     {
@@ -32,7 +31,6 @@ export default function ConnectPage() {
       value: "@ankurmigga",
       href: "https://t.me/ankurmigga",
       icon: Globe,
-      color: "from-blue-500/20 to-sky-500/20",
       desc: "Personal builds, dev updates, and early access projects."
     },
     {
@@ -40,7 +38,6 @@ export default function ConnectPage() {
       value: "@ankurslys",
       href: "https://t.me/ankurslys",
       icon: Send,
-      color: "from-cyan-500/20 to-blue-500/20",
       desc: "Direct messaging for collaboration or inquiries."
     },
     {
@@ -48,7 +45,6 @@ export default function ConnectPage() {
       value: "+91 9387116776",
       href: "https://wa.me/919387116776",
       icon: Phone,
-      color: "from-green-500/20 to-emerald-500/20",
       desc: "Primary communication node for direct technical contact."
     },
     {
@@ -56,7 +52,6 @@ export default function ConnectPage() {
       value: "@ankurmoran-aero",
       href: "https://github.com/ankurmoran-aero",
       icon: Github,
-      color: "from-gray-500/20 to-gray-700/20",
       desc: "Check my latest AI repositories and contributions."
     },
     {
@@ -64,7 +59,6 @@ export default function ConnectPage() {
       value: "@ankrdgaf",
       href: "https://instagram.com/ankrdgaf",
       icon: Instagram,
-      color: "from-pink-500/20 to-purple-500/20",
       desc: "Development updates and mobile-first AI engineering."
     },
     {
@@ -72,7 +66,6 @@ export default function ConnectPage() {
       value: "ankurmoran96@gmail.com",
       href: "mailto:ankurmoran96@gmail.com",
       icon: Mail,
-      color: "from-white/5 to-white/10",
       desc: "Inquiries and technical networking."
     }
   ];
@@ -119,7 +112,7 @@ export default function ConnectPage() {
             }}
           >
             <a href={method.href} target="_blank" rel="noopener noreferrer" className="block h-full group">
-              <GlowCard className={}>
+              <GlowCard className="h-full border-white/5 bg-gradient-to-br from-primary/10 via-black/40 to-transparent p-5 md:p-8 space-y-4 md:space-y-6 hover:border-primary/40 transition-all duration-300">
                 <div className="flex justify-between items-start">
                   <div className="w-10 h-10 md:w-12 md:h-12 bg-black/40 border border-white/10 rounded-xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
                     <method.icon className="w-5 h-5 md:w-6 md:h-6" />
