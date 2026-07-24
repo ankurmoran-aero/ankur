@@ -71,7 +71,7 @@ export function AISection() {
       badge: "SELF-HEALING AI",
       icon: Github,
       desc: "Autonomous repository architect that uses LLMs to analyze code via PAT token and automatically self-heals bugs.",
-      features: ["PAT Authentication", "Auto-Fixing Bugs", "Neural Analysis", "Self-Healing Code"],
+      features: ["PAT Authentication", "Auto-Fixing Bugs", "Code Analysis", "Automated Bug Fixes"],
       image: "/banner.jpg",
       github: "https://github.com/ankurmoran-aero/GitPushBot",
       command: "gitpushbot --sync",
@@ -122,10 +122,10 @@ export function AISection() {
     },
     {
       title: "Daisy (AI TG Manager)",
-      badge: "NEURAL MANAGER",
+      badge: "TELEGRAM BOT",
       icon: MessageSquare,
       desc: "Advanced Telegram manager featuring real-time web search, mini-games, and group management with neural logic.",
-      features: ["Real-time Search", "Mini Games", "Group Management", "Neural Chat"],
+      features: ["Real-time Search", "Mini Games", "Group Management", "AI Chat"],
       image: "/banner.jpg",
       command: "daisy --monitor-group 'System Core'",
       simulatedLogs: [
@@ -218,7 +218,7 @@ export function AISection() {
             Aerocity AI Ecosystem
           </div>
           <h2 className="text-4xl md:text-8xl font-display font-bold tracking-tighter uppercase leading-none">AI <span className="text-primary/60">Lab</span></h2>
-          <p className="text-muted-foreground font-code text-[8px] md:text-xs tracking-[0.4em] uppercase">V4.6_TACTICAL_DEPLOYMENT</p>
+          <p className="text-muted-foreground font-code text-[8px] md:text-xs tracking-[0.4em] uppercase">SOFTWARE PROJECTS</p>
         </motion.div>
 
         <div className="space-y-12 md:space-y-32">
@@ -248,7 +248,7 @@ export function AISection() {
                           <div className="flex justify-between items-center border-b border-white/5 pb-2 mb-3 text-muted-foreground text-[10px]">
                             <span className="flex items-center gap-1.5 font-bold uppercase tracking-wider text-primary">
                               <span className="w-2 h-2 rounded-full bg-primary animate-pulse inline-block" />
-                              Simulated Node Console
+                              Terminal Preview
                             </span>
                             <div className="flex items-center gap-2">
                               <button 
@@ -322,7 +322,7 @@ export function AISection() {
                           </div>
                           <div>
                             <p className="text-[9px] font-code text-primary tracking-[0.4em] uppercase">Status: Inactive</p>
-                            <p className="text-xs text-muted-foreground/60 font-light mt-1 max-w-xs">Console engine compiled. Run simulator to test virtual orchestration.</p>
+                            <p className="text-xs text-muted-foreground/60 font-light mt-1 max-w-xs">Terminal preview loaded. Select a project above to inspect sample CLI commands.</p>
                           </div>
                           <Button
                             onClick={() => handleRunTerminal(idx)}
@@ -375,7 +375,7 @@ export function AISection() {
                        <a href={project.github} target="_blank" rel="noopener noreferrer">
                          <Button variant="outline" className="h-10 px-5 border-white/10 bg-white/5 hover:border-primary/40 hover:bg-primary/5 text-foreground hover:text-primary font-code text-[9px] uppercase tracking-widest transition-all flex items-center gap-2 rounded-xl">
                            <ExternalLink className="w-3.5 h-3.5" />
-                           Inspect Node
+                           View Details
                          </Button>
                        </a>
                     )}
@@ -404,7 +404,7 @@ export function AISection() {
         >
           <div className="w-full flex items-center gap-8">
             <div className="h-px flex-1 bg-gradient-to-r from-transparent to-primary/20" />
-            <span className="text-[10px] font-code text-primary tracking-[0.6em] uppercase">Connect Node</span>
+            <span className="text-[10px] font-code text-primary tracking-[0.6em] uppercase">Next Steps</span>
             <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/20" />
           </div>
           
@@ -413,7 +413,7 @@ export function AISection() {
               <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
                 <Button size="lg" className="w-full sm:w-auto h-12 sm:h-16 px-6 sm:px-10 bg-amber-500/10 hover:bg-amber-500 text-white hover:text-black border border-amber-500/30 rounded-full transition-all flex items-center justify-between sm:justify-center gap-4 sm:gap-6 shadow-lg">
                   <div className="text-left">
-                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 04</p>
+                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Section 04</p>
                     <p className="text-base sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">Manifesto</p>
                   </div>
                   <div className="w-8 h-8 sm:w-10 sm:h-10 bg-amber-500/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-amber-400">
@@ -427,7 +427,7 @@ export function AISection() {
               <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
                 <Button size="lg" className="w-full sm:w-auto h-12 sm:h-16 px-6 sm:px-10 bg-primary/10 hover:bg-primary text-white hover:text-black border border-primary/30 rounded-full transition-all flex items-center justify-between sm:justify-center gap-4 sm:gap-6 shadow-lg">
                   <div className="text-left">
-                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Node 05</p>
+                    <p className="text-[7px] md:text-[9px] font-code tracking-[0.4em] opacity-70 mb-0.5 uppercase">Section 05</p>
                     <p className="text-base sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">Connect</p>
                   </div>
                   <div className="w-8 h-8 sm:w-10 sm:h-10 bg-primary/20 rounded-full flex items-center justify-center transition-all group-hover:bg-black group-hover:text-primary">
