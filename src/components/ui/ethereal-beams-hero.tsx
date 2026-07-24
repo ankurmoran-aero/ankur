@@ -494,7 +494,7 @@ export default function EtherealBeamsHero() {
             {/* Badge */}
             <div className="mb-6 md:mb-8 inline-flex items-center gap-2 rounded-full bg-white/5 backdrop-blur-xl border border-white/10 px-4 py-2 text-[10px] md:text-sm font-code uppercase tracking-wider text-primary">
               <Star className="h-4 w-4 text-primary fill-primary animate-pulse" />
-              SYSTEM PORTAL ONLINE // AEROCITY AI
+              SOFTWARE PORTAL // ANKUR MORAN
             </div>
 
             {/* Main Heading */}
@@ -507,14 +507,14 @@ export default function EtherealBeamsHero() {
 
             {/* Subtitle */}
             <p className="mb-8 md:mb-12 text-sm leading-relaxed text-muted-foreground sm:text-lg lg:text-xl max-w-3xl mx-auto font-light italic">
-              "Building secure Docker-based cloud environments, multi-agent frameworks, and self-healing systems directly from a mobile console."
+              "Building backend software tools, Telegram bots, and Docker scripts in a mobile Linux environment."
             </p>
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16 max-w-md mx-auto">
               <Link href="/profile" className="w-full sm:w-auto">
                 <LocalButton size="lg" className="w-full btn-primary-gradient border-0 text-white font-bold text-sm tracking-widest uppercase flex items-center justify-center gap-2">
-                  System Core
+                  View Profile
                   <ArrowRight className="h-4 w-4" />
                 </LocalButton>
               </Link>
