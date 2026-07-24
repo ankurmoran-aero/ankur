@@ -297,7 +297,7 @@ CONTACT & HANDLES
 GitHub: https://github.com/ankurmoran-aero
 Telegram (personal): @Ankxrrrr
 Telegram (channel/community): @aerocityai
-Instagram: @_ankurmoran_
+Instagram: @ankurluvscoding
 Location: Assam, India
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
