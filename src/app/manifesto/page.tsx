@@ -66,12 +66,12 @@ export default function ManifestoPage() {
               <div className="p-3 md:p-4 rounded-xl md:rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
                 <Briefcase className="w-6 h-6 md:w-8 md:h-8" />
               </div>
-              <h3 className="text-xl sm:text-2xl md:text-4xl font-headline font-bold uppercase tracking-tight text-white">Polytechnic Strategy</h3>
+              <h3 className="text-xl sm:text-2xl md:text-4xl font-headline font-bold uppercase tracking-tight text-white">Arts & AI Residency Strategy</h3>
             </div>
             <div className="grid lg:grid-cols-2 gap-6 md:gap-10 items-center">
               <div className="space-y-4 md:space-y-6 text-sm sm:text-base md:text-lg leading-relaxed font-light text-muted-foreground">
                 <p>
-                  My next node is a <strong className="text-primary font-semibold">Diploma in Polytechnic</strong>. This will provide the technical certification I need to bridge my self-taught AI expertise with industry standards.
+                  My next node is taking <strong className="text-primary font-semibold">Arts in High School</strong> while building high-impact AI infrastructure to qualify for top-tier research programs like the <strong className="text-primary font-semibold">OpenAI or Google AI Residency</strong> without a traditional CS degree.
                 </p>
                 <div className="p-4 md:p-6 rounded-xl md:rounded-2xl bg-black/40 border border-emerald-500/20 flex flex-col sm:flex-row items-start gap-4 hover:border-emerald-500/40 transition-colors">
                   <TrendingUp className="w-6 h-6 md:w-8 md:h-8 text-emerald-400 mt-1 shrink-0" />
