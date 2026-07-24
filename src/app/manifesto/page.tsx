@@ -108,8 +108,8 @@ export default function ManifestoPage() {
                   <a href="https://openai.com/careers" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
                     OpenAI Careers Portal <ExternalLink className="w-3 h-3" />
                   </a>
-                  <a href="https://research.google/outreach/student-research-opportunities/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                    Google Research Portal <ExternalLink className="w-3 h-3" />
+                  <a href="https://deepmind.google/about/student-researcher-program/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                    Google DeepMind Research Portal <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>
               </div>
