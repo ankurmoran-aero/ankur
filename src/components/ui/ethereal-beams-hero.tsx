@@ -533,7 +533,7 @@ export default function EtherealBeamsHero() {
                 <div className="text-muted-foreground text-[8px] md:text-xs font-code uppercase tracking-wider mt-1">Age</div>
               </div>
               <div className="text-center">
-                <div className="text-xl md:text-3xl font-display font-bold text-primary">4+ Yrs</div>
+                <div className="text-xl md:text-3xl font-display font-bold text-primary">1 Yr</div>
                 <div className="text-muted-foreground text-[8px] md:text-xs font-code uppercase tracking-wider mt-1">Building</div>
               </div>
               <div className="text-center">
