@@ -56,8 +56,8 @@ export default function ConnectPage() {
     },
     {
       name: "Instagram",
-      value: "@ankrdgaf",
-      href: "https://instagram.com/ankrdgaf",
+      value: "@ankurluvscoding",
+      href: "https://instagram.com/ankurluvscoding",
       icon: Instagram,
       desc: "Development updates and mobile-first AI engineering."
     },
