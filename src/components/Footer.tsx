@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 const socials = [
   { icon: Github, href: 'https://github.com/ankurmoran-aero', label: 'GitHub' },
-  { icon: Instagram, href: 'https://instagram.com/ankrdgaf', label: 'Instagram' },
+  { icon: Instagram, href: 'https://instagram.com/ankurluvscoding', label: 'Instagram' },
   { icon: Send, href: 'https://t.me/ankurslys', label: 'Telegram' },
   { icon: Mail, href: 'mailto:ankurmoran96@gmail.com', label: 'Email' },
 ];
