@@ -16,8 +16,6 @@ const sections = [
     code: "NODE_01",
     label: "Profile Core",
     desc: "Engineering background, project specs, and technical stack.",
-    accent: "from-primary/20 to-primary/5",
-    border: "hover:border-primary/50",
   },
   {
     id: "ai",
@@ -26,8 +24,6 @@ const sections = [
     code: "NODE_02",
     label: "AI Lab",
     desc: "Aerocity Cloud, Anikah, Daisy — autonomous bot & agent tools.",
-    accent: "from-orange-500/15 to-transparent",
-    border: "hover:border-orange-500/40",
   },
   {
     id: "about",
@@ -36,8 +32,6 @@ const sections = [
     code: "NODE_03",
     label: "About",
     desc: "Development workflow, mobile Linux environment (Termux), and tooling.",
-    accent: "from-blue-500/15 to-transparent",
-    border: "hover:border-blue-500/40",
   },
   {
     id: "manifesto",
@@ -46,8 +40,6 @@ const sections = [
     code: "NODE_04",
     label: "Vision",
     desc: "Long-term roadmap, engineering goals, and educational systems.",
-    accent: "from-amber-500/15 to-transparent",
-    border: "hover:border-amber-500/40",
   },
   {
     id: "connect",
@@ -56,8 +48,6 @@ const sections = [
     code: "NODE_05",
     label: "Connect",
     desc: "Direct contact info and links.",
-    accent: "from-emerald-500/15 to-transparent",
-    border: "hover:border-emerald-500/40",
   },
 ];
 
@@ -132,7 +122,7 @@ export default function Home() {
               <Link href={sec.href} className="group block h-full">
                 <div
                   style={{ willChange: "transform" }}
-                  className={}
+                  className="relative h-full min-h-[130px] sm:min-h-[170px] rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-white/10 bg-gradient-to-br from-primary/10 via-black/40 to-transparent backdrop-blur-md hover:border-primary/50 transition-all duration-200 overflow-hidden hover:shadow-[0_8px_30px_rgba(255,59,59,0.12)] active:scale-[0.98] sm:hover:-translate-y-1"
                 >
                   <div className="relative z-10 flex flex-col h-full justify-between gap-3 sm:gap-4">
                     <div className="flex items-center justify-between">
