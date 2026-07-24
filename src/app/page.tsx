@@ -1,4 +1,5 @@
 "use client";
+
 import EtherealBeamsHero from "@/components/ui/ethereal-beams-hero";
 import { motion } from "framer-motion";
 import Link from "next/link";
