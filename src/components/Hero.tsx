@@ -11,7 +11,7 @@ import {
   MapPin,
   GraduationCap,
   Calendar,
-  Mic2,
+  Terminal,
   Code2,
   Zap,
   Cpu,
@@ -42,9 +42,9 @@ export function Hero() {
 
   const passions = [
     {
-      icon: Mic2,
-      title: "Vocalist",
-      desc: "Consistently mastering harmonies and vocal expression.",
+      icon: Terminal,
+      title: "System Architect",
+      desc: "Designing multi-agent LLM systems and Linux server infrastructure.",
       color: "from-rose-500/10 to-transparent"
     },
     {
