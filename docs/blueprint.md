@@ -3,7 +3,7 @@
 ## Core Features:
 
 - AI/ML Showcase: Display Ankur's AI/ML projects, including the Termux CLI AI agent (code, description, and potential demo).
-- Vocal Journey: Showcase Ankur's musical practice journey, favorite songs, and influences (A.R. Rahman, Zubeen Garg, JB, The Weeknd, Arctic Monkeys).
+- Engineering & AI Journey: Showcase Ankur's AI development journey, core projects, and technical milestones.
 - About Me: A dedicated section detailing Ankur's background, age, interests, and aspirations. Include the AI/ML career goals.
 - Interactive Chatbot: Allow site visitors to chat with a personalized AI Chatbot highlighting the ability to write/read/analyze/plan/orchestrate files. Use it to showcase your chatbot building expertise.
 
