@@ -392,7 +392,7 @@ const Beams: FC<BeamsProps> = ({
         },
         material: { fog: true },
         uniforms: {
-          diffuse: new THREE.Color(...hexToNormalizedRGB("#120202")),
+          diffuse: new THREE.Color(...hexToNormalizedRGB("#130F04")),
           time: { shared: true, mixed: true, linked: true, value: 0 },
           roughness: 0.3,
           metalness: 0.3,
@@ -477,7 +477,7 @@ export default function EtherealBeamsHero() {
               beamWidth={isMobile ? 1.8 : 2.5}
               beamHeight={isMobile ? 14 : 18}
               beamNumber={isMobile ? 8 : 12}
-              lightColor="#ff3b3b"
+              lightColor="#C49A3C"
               speed={isMobile ? 1.2 : 2}
               noiseIntensity={isMobile ? 1.2 : 1.6}
               scale={isMobile ? 0.11 : 0.15}
