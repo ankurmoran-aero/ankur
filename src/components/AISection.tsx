@@ -48,7 +48,7 @@ export function AISection() {
   const projects: Project[] = [
     {
       title: "Aerocity Cloud PaaS",
-      badge: "CLOUD ORCHESTRATOR",
+      badge: "CLOUD TOOL",
       icon: Cloud,
       desc: "Multi-agent layer orchestration using LLMs to manage Docker environments and perform deep security malware audits.",
       features: ["Multi-Agent Ops", "Docker Automation", "Malware Analysis", "Security Auditing"],
@@ -68,7 +68,7 @@ export function AISection() {
     },
     {
       title: "Aerocity GitHub Manager",
-      badge: "SELF-HEALING AI",
+      badge: "GITHUB BOT",
       icon: Github,
       desc: "Autonomous repository architect that uses LLMs to analyze code via PAT token and automatically self-heals bugs.",
       features: ["PAT Authentication", "Auto-Fixing Bugs", "Code Analysis", "Automated Bug Fixes"],
@@ -87,7 +87,7 @@ export function AISection() {
     },
     {
       title: "Aerocity CLI",
-      badge: "AUTONOMOUS CODING AGENT",
+      badge: "CLI AGENT",
       icon: Terminal,
       desc: "An autonomous agent built for Linux CLI that handles logic and file operations directly.",
       features: ["Writes Code", "Fixes Errors", "Plans Tasks", "CLI Linux"],
@@ -96,7 +96,7 @@ export function AISection() {
       command: "aerocity --agent --goal 'add validation'",
       simulatedLogs: [
         "[cli] Spawning local Linux agent cycle...",
-        "[cli] Detected environment: Android/arm64 Linux.",
+        "[cli] Detected environment: Linux/arm64.",
         "[agent] Goal received: Implement validation_tool.py",
         "[agent] Writing file: tools/validation_tool.py... [DONE]",
         "[compiler] Executing Python test suite...",
@@ -106,7 +106,7 @@ export function AISection() {
     },
     {
       title: "Anikah (AI Chatbot)",
-      badge: "GEN Z AI",
+      badge: "AI CHATBOT",
       icon: Bot,
       desc: "Humorous Gen Z chatbot with real-time web search capabilities for deeply relevant and funny interactions.",
       features: ["Humor Mode", "Web Search", "Gen Z Slang", "Context Awareness"],
@@ -124,14 +124,14 @@ export function AISection() {
       title: "Daisy (AI TG Manager)",
       badge: "TELEGRAM BOT",
       icon: MessageSquare,
-      desc: "Advanced Telegram manager featuring real-time web search, mini-games, and group management with neural logic.",
+      desc: "Telegram management bot with real-time web search, mini-games, and group moderation.",
       features: ["Real-time Search", "Mini Games", "Group Management", "AI Chat"],
       image: "/banner.jpg",
-      command: "daisy --monitor-group 'System Core'",
+      command: "daisy --monitor-group dev-chat",
       simulatedLogs: [
         "[daisy] Activating group watcher daemon...",
         "[db] Cache reload: users.json loaded (142 nodes).",
-        "[tg] Joined event queue for 'System Core'.",
+        "[tg] Joined event queue for dev-chat.",
         "[monitor] Scanning messages for spam vectors... [SAFE]",
         "[tg] Executed mini-game handler: Tic-Tac-Toe #90",
         "[success] Operational stability 100%. Listening..."
@@ -139,7 +139,7 @@ export function AISection() {
     },
     {
       title: "Minecraft AI Player",
-      badge: "INTELLIGENT ENTITY",
+      badge: "GAME BOT",
       icon: Code,
       desc: "Intelligent bot that joins servers and interacts with real players using human-like behaviors and chat logic.",
       features: ["Real Chat", "Server Access", "Smart Behavior"],
@@ -215,7 +215,7 @@ export function AISection() {
         >
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-[10px] font-code uppercase tracking-[0.4em]">
             <Sparkles className="w-3 h-3" />
-            Aerocity AI Ecosystem
+            Projects
           </div>
           <h2 className="text-4xl md:text-8xl font-display font-bold tracking-tighter uppercase leading-none">AI <span className="text-primary/60">Lab</span></h2>
           <p className="text-muted-foreground font-code text-[8px] md:text-xs tracking-[0.4em] uppercase">SOFTWARE PROJECTS</p>
@@ -321,7 +321,7 @@ export function AISection() {
                             <project.icon className="w-8 h-8 md:w-12 md:h-12" />
                           </div>
                           <div>
-                            <p className="text-[9px] font-code text-primary tracking-[0.4em] uppercase">Status: Inactive</p>
+                            <p className="text-[9px] font-code text-primary tracking-[0.4em] uppercase">Click run to preview</p>
                             <p className="text-xs text-muted-foreground/60 font-light mt-1 max-w-xs">Terminal preview loaded. Select a project above to inspect sample CLI commands.</p>
                           </div>
                           <Button
