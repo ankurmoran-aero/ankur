@@ -24,49 +24,49 @@ export default function ConnectPage() {
       value: "@AerocityAI",
       href: "https://t.me/AerocityAI",
       icon: Zap,
-      desc: "Official Aerocity AI ecosystem updates and deployment logs."
+      desc: "Updates and announcements for Aerocity AI projects."
     },
     {
       name: "Portfolio Channel",
       value: "@ankurmigga",
       href: "https://t.me/ankurmigga",
       icon: Globe,
-      desc: "Personal builds, dev updates, and early access projects."
+      desc: "My personal channel — project updates and things I'm working on."
     },
     {
       name: "Personal Telegram",
       value: "@ankurslys",
       href: "https://t.me/ankurslys",
       icon: Send,
-      desc: "Direct messaging for collaboration or inquiries."
+      desc: "Best way to reach me directly."
     },
     {
       name: "WhatsApp",
       value: "+91 9387116776",
       href: "https://wa.me/919387116776",
       icon: Phone,
-      desc: "Primary communication node for direct technical contact."
+      desc: "Available on WhatsApp if you prefer."
     },
     {
       name: "GitHub",
       value: "@ankurmoran-aero",
       href: "https://github.com/ankurmoran-aero",
       icon: Github,
-      desc: "Check my latest AI repositories and contributions."
+      desc: "Where all my code lives. Most of it is public."
     },
     {
       name: "Instagram",
       value: "@ankurluvscoding",
       href: "https://instagram.com/ankurluvscoding",
       icon: Instagram,
-      desc: "Development updates and mobile-first AI engineering."
+      desc: "Occasional posts about things I'm building."
     },
     {
       name: "Email",
       value: "ankurmoran96@gmail.com",
       href: "mailto:ankurmoran96@gmail.com",
       icon: Mail,
-      desc: "Inquiries and technical networking."
+      desc: "Works too, just a bit slower."
     }
   ];
 
@@ -91,7 +91,7 @@ export default function ConnectPage() {
           Connect <br /><span className="text-primary/60">With Me.</span>
         </h1>
         <p className="text-muted-foreground font-light text-xs md:text-lg max-w-2xl mx-auto italic leading-relaxed">
-          Reach out via any of the channels below to collaborate.
+          Pick whichever works for you. I'm usually fastest on Telegram.
         </p>
       </motion.div>
 
