@@ -50,7 +50,7 @@ export function Hero() {
     {
       icon: Code2,
       title: "AI Builder",
-      desc: "High-quality AI orchestration engineered directly from a mobile device.",
+      desc: "High-quality AI orchestration engineered for production environments.",
       color: "from-orange-500/10 to-transparent"
     },
   ];
