@@ -1,6 +1,7 @@
 "use client";
 
 import EtherealBeamsHero from "@/components/ui/ethereal-beams-hero";
+import { GitActivity } from "@/components/GitActivity";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import {
@@ -154,6 +155,8 @@ export default function Home() {
           ))}
         </div>
       </motion.section>
+
+      <GitActivity />
 
       <motion.section
         initial="hidden"
