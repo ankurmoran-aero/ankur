@@ -89,13 +89,13 @@ export function AISection() {
       title: "Aerocity CLI",
       badge: "AUTONOMOUS CODING AGENT",
       icon: Terminal,
-      desc: "A mobile-first autonomous agent built for Termux that handles logic and file operations directly via CLI.",
-      features: ["Writes Code", "Fixes Errors", "Plans Tasks", "Mobile Linux"],
+      desc: "An autonomous agent built for Linux CLI that handles logic and file operations directly.",
+      features: ["Writes Code", "Fixes Errors", "Plans Tasks", "CLI Linux"],
       image: "/banner.jpg",
       github: "https://github.com/ankurmoran-aero/aerocity",
       command: "aerocity --agent --goal 'add validation'",
       simulatedLogs: [
-        "[cli] Spawning local Termux agent cycle...",
+        "[cli] Spawning local Linux agent cycle...",
         "[cli] Detected environment: Android/arm64 Linux.",
         "[agent] Goal received: Implement validation_tool.py",
         "[agent] Writing file: tools/validation_tool.py... [DONE]",
@@ -112,12 +112,12 @@ export function AISection() {
       features: ["Humor Mode", "Web Search", "Gen Z Slang", "Context Awareness"],
       image: "/banner.jpg",
       github: "https://github.com/ankurmoran-aero/Anikah",
-      command: "anikah --chat 'why oppo?'",
+      command: "anikah --chat 'why linux?'",
       simulatedLogs: [
         "[anikah] Synthesis node activated.",
-        "[search] Query: 'Oppo A3 5G coding feats'...",
-        "[anikah] USER: 'why oppo?'",
-        "[anikah] BOT: 'Bro, because if you can engineer a complete Docker-based PaaS and multi-agent pipeline on a low-end Oppo A3 5G, you can do anything. It is called hard mode, no cap. Laptop developers have it too easy. 💀🔥'"
+        "[search] Query: 'Linux AI engineering'...",
+        "[anikah] USER: 'why linux?'",
+        "[anikah] BOT: 'Building Docker-based PaaS and multi-agent pipelines from raw Linux environments gives deep first-principles mastery of system architecture.'"
       ]
     },
     {
