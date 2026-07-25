@@ -43,14 +43,14 @@ export function Hero() {
   const passions = [
     {
       icon: Terminal,
-      title: "System Architect",
-      desc: "Designing multi-agent LLM systems and Linux server infrastructure.",
+      title: "Backend Engineering",
+      desc: "Backend systems, Docker deployments, and server-side tooling.",
       color: "from-rose-500/10 to-transparent"
     },
     {
       icon: Code2,
       title: "AI Builder",
-      desc: "High-quality AI orchestration engineered for production environments.",
+      desc: "AI agents, LLM integrations, and automation tools.",
       color: "from-orange-500/10 to-transparent"
     },
   ];
@@ -61,7 +61,7 @@ export function Hero() {
   ];
 
   const stats = [
-    { value: "4+", label: "Years Building" },
+    { value: "1", label: "Year Building" },
     { value: "3+", label: "Live Projects" },
     { value: "15", label: "Age" },
     { value: "∞", label: "Ambition" },
@@ -70,7 +70,7 @@ export function Hero() {
   return (
     <section className="w-full flex flex-col items-center relative overflow-hidden bg-transparent">
       <HeroGeometric
-        badge="Founder of Aerocity AI | V4.5"
+        badge="Developer · Assam, India"
         title1="ANKUR"
         title2="MORAN"
       />
@@ -128,7 +128,7 @@ export function Hero() {
           >
             <motion.h3 variants={fadeUp} className="text-base sm:text-xl lg:text-2xl font-display font-bold uppercase tracking-tight flex items-center gap-3">
               <Zap className="text-primary w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0" />
-              My Passion
+              What I Build
             </motion.h3>
             <div className="grid gap-4">
               {passions.map((p, i) => (
@@ -177,10 +177,10 @@ export function Hero() {
               <BrainCircuit className="absolute -bottom-4 -right-4 w-24 h-24 sm:w-32 sm:h-32 text-primary/5 group-hover:text-primary/10 transition-all duration-700" />
               <div className="flex items-center gap-2 mb-3">
                 <Rocket className="w-4 h-4 text-primary" />
-                <h4 className="text-sm sm:text-base font-headline font-bold uppercase text-primary leading-none">Aerocity AI Mission</h4>
+                <h4 className="text-sm sm:text-base font-headline font-bold uppercase text-primary leading-none">What I Work On</h4>
               </div>
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed italic">
-                Architecting the future of neural orchestration through autonomous agents and relentless mobile innovation.
+                Building AI tools, bots, and cloud infrastructure with Python, TypeScript, and Docker.
               </p>
             </motion.div>
           </motion.div>
@@ -210,7 +210,7 @@ export function Hero() {
                   className="w-full h-16 sm:h-20 px-5 sm:px-6 btn-primary-gradient rounded-2xl flex items-center justify-between gap-3 border-0"
                 >
                   <div className="text-left">
-                    <p className="text-[9px] font-code tracking-[0.3em] opacity-75 mb-1 uppercase">Node 01</p>
+                    <p className="text-[9px] font-code tracking-[0.3em] opacity-75 mb-1 uppercase">Projects</p>
                     <p className="text-lg sm:text-xl font-display font-bold tracking-tighter uppercase leading-none">AI Lab</p>
                   </div>
                   <div className="w-9 h-9 bg-white/15 rounded-xl flex items-center justify-center group-hover:bg-white/25 transition-all">
