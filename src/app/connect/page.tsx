@@ -91,7 +91,7 @@ export default function ConnectPage() {
           Connect <br /><span className="text-primary/60">With Me.</span>
         </h1>
         <p className="text-muted-foreground font-light text-xs md:text-lg max-w-2xl mx-auto italic leading-relaxed">
-          Pick whichever works for you. I'm usually fastest on Telegram.
+          Pick one. Telegram is fastest.
         </p>
       </motion.div>
 
