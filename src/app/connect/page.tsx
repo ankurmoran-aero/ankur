@@ -45,7 +45,7 @@ export default function ConnectPage() {
       value: "+91 9387116776",
       href: "https://wa.me/919387116776",
       icon: Phone,
-      desc: "Available on WhatsApp if you prefer."
+      desc: "WhatsApp works too."
     },
     {
       name: "GitHub",
