@@ -20,19 +20,19 @@ const cards = [
   {
     icon: GraduationCap,
     title: "Applied Experience",
-    desc: "By the time I finish my Arts Track, I'll have 4+ years of GitHub builds. Experience isn't just time — it's what you build with the tools you have.",
+    desc: "I'll have around 3 years of real builds by the time I finish 12th. Code that runs in production teaches you more than any classroom.",
     tag: "Education",
   },
   {
     icon: Cpu,
     title: "Linux Environment",
-    desc: "Developing backend tools and running Docker container scripts in Linux environments.",
+    desc: "Comfortable with Docker, Python scripting, and setting up server environments from the ground up.",
     tag: "Engineering",
   },
   {
     icon: Brain,
     title: "Backend & API Tooling",
-    desc: "Writing Python and TypeScript automation scripts, API integrations, and Telegram bots.",
+    desc: "Most of what I build is backend — API wrappers, bots, automation tools. TypeScript and Python are my main languages.",
     tag: "AI/ML",
   },
 ];
@@ -63,7 +63,7 @@ export function AboutSection() {
               </h2>
 
               <blockquote className="text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed font-light border-l-2 border-primary/25 pl-5 italic">
-                "15-year-old developer from Assam, India (Class 10). Passionate about open-source software and backend systems."
+                I'm a 15-year-old developer from Assam, India. I've been writing code seriously for about a year now — building Telegram bots, cloud deployments, and backend tools. Currently in Class 10.
               </blockquote>
 
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed">
@@ -137,9 +137,9 @@ export function AboutSection() {
           className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 border-t border-white/5 pt-10 sm:pt-14"
         >
           {[
-            { icon: Zap, title: "Self-Taught", desc: "Zero formal training. 100% first-principles thinking from age 13." },
+            { icon: Zap, title: "Self-Taught", desc: "Started from scratch with no courses or bootcamps. Just broke things, fixed them, and repeated." },
             { icon: Shield, title: "Backend Automation", desc: "Building reliable Telegram bots and server utilities." },
-            { icon: Globe, title: "Future Goals", desc: "Gaining 3 years of building experience by age 18 and qualifying for OpenAI or Google Research programs." },
+            { icon: Globe, title: "Future Goals", desc: "The goal is to have a solid body of work by 18. OpenAI and Google have programs that look at what you've built, not where you studied." },
           ].map((h, i) => (
             <motion.div
               key={i}
