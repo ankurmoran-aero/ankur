@@ -20,19 +20,19 @@ const cards = [
   {
     icon: GraduationCap,
     title: "Applied Experience",
-    desc: "I'll have around 3 years of real builds by the time I finish 12th. Code that runs in production teaches you more than any classroom.",
+    desc: "By the time I finish 12th, I'll have a few years of actual builds. That's the whole plan.",
     tag: "Education",
   },
   {
     icon: Cpu,
     title: "Linux Environment",
-    desc: "Comfortable with Docker, Python scripting, and setting up server environments from the ground up.",
+    desc: "Docker, Python, server setup. Gets the job done.",
     tag: "Engineering",
   },
   {
     icon: Brain,
     title: "Backend & API Tooling",
-    desc: "Most of what I build is backend — API wrappers, bots, automation tools. TypeScript and Python are my main languages.",
+    desc: "Mostly backend. API integrations, automation, bots. Python and TypeScript.",
     tag: "AI/ML",
   },
 ];
@@ -63,7 +63,7 @@ export function AboutSection() {
               </h2>
 
               <blockquote className="text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed font-light border-l-2 border-primary/25 pl-5 italic">
-                I'm a 15-year-old developer from Assam, India. I've been writing code seriously for about a year now — building Telegram bots, cloud deployments, and backend tools. Currently in Class 10.
+                I'm Ankur Moran. I live in Assam, India. I build software — bots, cloud tools, backend scripts. That's the short version.
               </blockquote>
 
               <p className="text-sm sm:text-base text-muted-foreground font-light leading-relaxed">
@@ -137,9 +137,9 @@ export function AboutSection() {
           className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 border-t border-white/5 pt-10 sm:pt-14"
         >
           {[
-            { icon: Zap, title: "Self-Taught", desc: "Started from scratch with no courses or bootcamps. Just broke things, fixed them, and repeated." },
+            { icon: Zap, title: "Self-Taught", desc: "No courses, no bootcamps. Broke things repeatedly until they worked." },
             { icon: Shield, title: "Backend Automation", desc: "Building reliable Telegram bots and server utilities." },
-            { icon: Globe, title: "Future Goals", desc: "The goal is to have a solid body of work by 18. OpenAI and Google have programs that look at what you've built, not where you studied." },
+            { icon: Globe, title: "Future Goals", desc: "There are programs at OpenAI and Google that evaluate what you've shipped, not where you went to school. That's the target." },
           ].map((h, i) => (
             <motion.div
               key={i}
