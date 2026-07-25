@@ -7,13 +7,13 @@ import { Footer } from '@/components/Footer';
 import { FloatingChatbot } from '@/components/FloatingChatbot';
 
 export const metadata: Metadata = {
-  title: "Ankur Moran | AI Architect & Builder",
-  description: "Portfolio of Ankur Moran — AI Infrastructure Architect, founder of Aerocity AI. Building autonomous intelligence systems from Assam, India.",
-  keywords: ["Ankur Moran", "AI Architect", "Aerocity AI", "AI Engineering", "Portfolio", "India"],
+  title: "Ankur Moran | Developer",
+  description: "Ankur Moran — developer from Assam, India. Building backend tools, bots, and AI infrastructure.",
+  keywords: ["Ankur Moran", "Aerocity AI", "developer", "backend", "bots", "Python", "Docker", "India"],
   authors: [{ name: "Ankur Moran" }],
   openGraph: {
-    title: "Ankur Moran | AI Architect",
-    description: "Building the future of AI orchestration.",
+    title: "Ankur Moran | Developer",
+    description: "Developer from Assam, India. Backend tools, bots, AI projects.",
     type: "website",
   },
 };
