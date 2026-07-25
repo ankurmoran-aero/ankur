@@ -3,7 +3,7 @@
   "placeholderImages": [
     {
       "id": "ai-agent-demo",
-      "description": "Termux CLI AI agent dashboard",
+      "description": "Linux CLI AI agent dashboard",
       "imageUrl": "https://picsum.photos/seed/ai-agent/800/600",
       "imageHint": "coding terminal"
     },
