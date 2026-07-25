@@ -15,8 +15,8 @@ const sections = [
     href: "/profile",
     icon: Fingerprint,
     code: "01",
-    label: "Profile Core",
-    desc: "Engineering background, project specs, and technical stack.",
+    label: "Profile",
+    desc: "Who I am, what I build, and how I work.",
   },
   {
     id: "ai",
@@ -40,7 +40,7 @@ const sections = [
     icon: Flame,
     code: "04",
     label: "Vision",
-    desc: "Long-term roadmap, engineering goals, and educational systems.",
+    desc: "My plan for the next few years and why.",
   },
   {
     id: "connect",
@@ -69,9 +69,9 @@ export default function Home() {
       <div className="relative z-10 w-full border-y border-white/5 bg-black/40 backdrop-blur-xl py-3 overflow-hidden">
         <div className="flex gap-8 md:gap-12 items-center animate-scroll-x whitespace-nowrap select-none px-4 md:px-8">
           {[
-            "◈ AEROCITY AI ECOSYSTEM", "◈ AUTONOMOUS AGENTS", "◈ MULTI-AGENT PIPELINES",
+            "◈ AEROCITY AI", "◈ TELEGRAM BOTS", "◈ DOCKER INFRASTRUCTURE",
             "◈ DOCKER PaaS", "◈ LINUX SYSTEMS", "◈ CLASS 10 // ASSAM, INDIA",
-            "◈ AEROCITY AI ECOSYSTEM", "◈ AUTONOMOUS AGENTS", "◈ MULTI-AGENT PIPELINES",
+            "◈ AEROCITY AI", "◈ TELEGRAM BOTS", "◈ DOCKER INFRASTRUCTURE",
             "◈ DOCKER PaaS", "◈ LINUX SYSTEMS", "◈ CLASS 10 // ASSAM, INDIA",
           ].map((t, i) => (
             <span key={i} className="text-[9px] md:text-[11px] font-code tracking-[0.25em] text-primary/70 uppercase">
@@ -90,7 +90,7 @@ export default function Home() {
       >
         <motion.div variants={fadeUp} className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/5 border border-white/10 px-3 py-1 text-[9px] sm:text-[10px] font-code uppercase tracking-widest text-primary">
           <Zap className="w-3 h-3 animate-pulse" />
-          DEVELOPMENT & INFRASTRUCTURE
+          SOFTWARE & AI
         </motion.div>
         <motion.h2 variants={fadeUp} className="text-3xl sm:text-5xl md:text-6xl font-display font-bold tracking-tighter uppercase leading-[0.95] text-white mb-4 md:mb-6">
           Ankur Moran<br />
@@ -99,8 +99,7 @@ export default function Home() {
           </span>
         </motion.h2>
         <motion.p variants={fadeUp} className="max-w-2xl text-muted-foreground text-sm sm:text-base md:text-lg leading-relaxed font-light">
-          15-year-old developer from Assam, India. Building backend tooling, Telegram bots, and AI infrastructure 
-          (Aerocity Cloud, GitPushBot, Anikah) primarily using Python, TypeScript, and Linux environments.
+          Developer from Assam, India. I build backend tools, Telegram bots, and AI infrastructure — Aerocity Cloud, GitPushBot, Anikah.
         </motion.p>
       </motion.section>
 
@@ -145,7 +144,7 @@ export default function Home() {
                     </div>
 
                     <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-code text-primary/70 uppercase tracking-wider">
-                      <span>View module</span>
+                      <span>Open</span>
                       <ChevronRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
                     </div>
                   </div>
