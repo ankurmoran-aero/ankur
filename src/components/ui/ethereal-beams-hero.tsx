@@ -468,7 +468,7 @@ export default function EtherealBeamsHero() {
   }, []);
 
   return (
-    <div className="relative h-[calc(100vh-4rem)] min-h-[600px] w-full overflow-hidden bg-black flex items-center">
+    <div className="relative min-h-screen w-full overflow-hidden bg-black flex items-center pt-16 md:pt-20">
       {/* Beams Background — WebGL on desktop, CSS gradient on mobile */}
       <div className="absolute inset-0 z-0">
         {mounted && (
@@ -507,7 +507,7 @@ export default function EtherealBeamsHero() {
 
             {/* Subtitle */}
             <p className="mb-8 md:mb-12 text-sm leading-relaxed text-muted-foreground sm:text-lg lg:text-xl max-w-3xl mx-auto font-light italic">
-              "Building backend software tools, Telegram bots, and Docker scripts in a mobile Linux environment."
+              "Building backend software tools, Telegram bots, and Docker automation scripts."
             </p>
 
             {/* CTA Buttons */}
@@ -546,7 +546,7 @@ export default function EtherealBeamsHero() {
       </div>
 
       {/* Gradient Overlay for better text readability */}
-      <div className="absolute inset-0 z-0 bg-gradient-to-t from-black via-transparent to-black/30 pointer-events-none" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-b from-black via-transparent to-black pointer-events-none" /><div className="absolute inset-0 z-10 bg-gradient-to-r from-black/60 via-transparent to-black/60 pointer-events-none" />
     </div>
   )
 }
