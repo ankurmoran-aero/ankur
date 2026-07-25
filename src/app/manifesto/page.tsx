@@ -29,7 +29,7 @@ export default function ManifestoPage() {
           Manifesto
         </h1>
         <p className="text-muted-foreground text-xs md:text-base max-w-xl mx-auto font-light">
-          A focused plan centered on building software experience and qualifying for AI research programs.
+          This is how I think about the next few years — where I am, what I'm building toward, and why.
         </p>
       </motion.div>
 
@@ -52,10 +52,10 @@ export default function ManifestoPage() {
             </div>
             <div className="space-y-4 text-muted-foreground leading-relaxed text-sm sm:text-base md:text-lg font-light">
               <p>
-                I started building software tools at age 15 and currently have <strong>1 year of active development experience</strong>. 
+                I started building at 15. Right now I have about a year of actual development experience — not tutorials, not courses, but real projects that run. 
               </p>
               <p>
-                By age 18 (after finishing 12th Arts), I will have <strong>3 full years of hands-on experience</strong> shipping software projects. By age 25, that accumulates to <strong>10+ years</strong> of production engineering experience. Accumulating years of actual shipped code directly increases practical capability and employment opportunities.
+                By the time I finish 12th, I'll have around 3 years of that. By 25, considerably more. The more you ship, the better you get — that's the whole logic behind this.
               </p>
             </div>
           </GlowCard>
@@ -83,10 +83,10 @@ export default function ManifestoPage() {
                   My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI software to prepare for residency selection.
                 </p>
                 <p>
-                  Current technology hiring is shifting away from degree-only requirements toward <strong>outlier potential, early builders, and raw shipped work</strong>. The proof is in official industry programs designed specifically to evaluate candidates on practical building capability rather than traditional credentials.
+                  The tech industry has been quietly changing how it evaluates talent. More programs now actively look for people who've built things — regardless of where they studied or how old they are. The proof isn't a blog post. It's the programs themselves.
                 </p>
                 <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 italic text-xs sm:text-sm">
-                  "I am choosing this route. It is risky, but it will be worth it."
+                  "This route is unconventional and it has real risk. I'm choosing it anyway because I think the work I'm putting in now will matter more than the degree I don't have."
                 </div>
               </div>
 
@@ -106,7 +106,7 @@ export default function ManifestoPage() {
                     <li className="flex items-start gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 shrink-0" />
                       <div>
-                        <strong className="text-white">Claude Corps:</strong> Early builder program evaluating hands-on AI implementation.
+                        <strong className="text-white">Claude Corps:</strong> Anthropic's early program looking for people who've actually shipped AI tools, not just studied them.
                       </div>
                     </li>
                   </ul>
@@ -133,7 +133,7 @@ export default function ManifestoPage() {
           className="py-4 md:py-8 text-center"
         >
           <p className="text-lg sm:text-2xl md:text-4xl font-display font-bold text-primary italic px-2 leading-snug tracking-tighter">
-            "Practical capability comes from shipping real software."
+            "The only way to get good at this is to keep building."
           </p>
         </motion.div>
 
