@@ -29,7 +29,7 @@ export default function ManifestoPage() {
           Manifesto
         </h1>
         <p className="text-muted-foreground text-xs md:text-base max-w-xl mx-auto font-light">
-          This is how I think about the next few years — where I am, what I'm building toward, and why.
+          This is the plan. Not the polished version — the real one.
         </p>
       </motion.div>
 
@@ -52,10 +52,10 @@ export default function ManifestoPage() {
             </div>
             <div className="space-y-4 text-muted-foreground leading-relaxed text-sm sm:text-base md:text-lg font-light">
               <p>
-                I started building at 15. Right now I have about a year of actual development experience — not tutorials, not courses, but real projects that run. 
+                I have about a year of real development experience. Not tutorials. Not courses. Projects that actually run. 
               </p>
               <p>
-                By the time I finish 12th, I'll have around 3 years of that. By 25, considerably more. The more you ship, the better you get — that's the whole logic behind this.
+                By the time I finish 12th, that number will be around 3 years. The logic is simple: the more you ship, the better you get. A degree doesn't change that equation.
               </p>
             </div>
           </GlowCard>
@@ -83,10 +83,10 @@ export default function ManifestoPage() {
                   My educational plan is taking <strong>Arts in High School (Class 11 & 12)</strong> while building open-source AI software to prepare for residency selection.
                 </p>
                 <p>
-                  The tech industry has been quietly changing how it evaluates talent. More programs now actively look for people who've built things — regardless of where they studied or how old they are. The proof isn't a blog post. It's the programs themselves.
+                  The industry spent decades gatekeeping on degrees. Some places are starting to be honest that a resume isn't a portfolio and a GPA isn't a codebase. The programs below exist specifically because of that shift.
                 </p>
                 <div className="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 italic text-xs sm:text-sm">
-                  "This route is unconventional and it has real risk. I'm choosing it anyway because I think the work I'm putting in now will matter more than the degree I don't have."
+                  "You can't fake a working codebase."
                 </div>
               </div>
 
@@ -106,7 +106,7 @@ export default function ManifestoPage() {
                     <li className="flex items-start gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-1.5 shrink-0" />
                       <div>
-                        <strong className="text-white">Claude Corps:</strong> Anthropic's early program looking for people who've actually shipped AI tools, not just studied them.
+                        <strong className="text-white">Claude Corps:</strong> Anthropic's early-talent program. Ships over degrees.
                       </div>
                     </li>
                   </ul>
@@ -133,7 +133,7 @@ export default function ManifestoPage() {
           className="py-4 md:py-8 text-center"
         >
           <p className="text-lg sm:text-2xl md:text-4xl font-display font-bold text-primary italic px-2 leading-snug tracking-tighter">
-            "The only way to get good at this is to keep building."
+            "You can't fake a working codebase."
           </p>
         </motion.div>
 
