@@ -31,7 +31,7 @@ const sections = [
     icon: User,
     code: "03",
     label: "About",
-    desc: "Development workflow, mobile Linux environment (Termux), and tooling.",
+    desc: "Development workflow, Linux systems, and software tooling.",
   },
   {
     id: "manifesto",
@@ -69,9 +69,9 @@ export default function Home() {
         <div className="flex gap-8 md:gap-12 items-center animate-scroll-x whitespace-nowrap select-none px-4 md:px-8">
           {[
             "◈ AEROCITY AI ECOSYSTEM", "◈ AUTONOMOUS AGENTS", "◈ MULTI-AGENT PIPELINES",
-            "◈ DOCKER PaaS", "◈ MOBILE LINUX (TERMUX)", "◈ CLASS 10 // ASSAM, INDIA",
+            "◈ DOCKER PaaS", "◈ LINUX SYSTEMS", "◈ CLASS 10 // ASSAM, INDIA",
             "◈ AEROCITY AI ECOSYSTEM", "◈ AUTONOMOUS AGENTS", "◈ MULTI-AGENT PIPELINES",
-            "◈ DOCKER PaaS", "◈ MOBILE LINUX (TERMUX)", "◈ CLASS 10 // ASSAM, INDIA",
+            "◈ DOCKER PaaS", "◈ LINUX SYSTEMS", "◈ CLASS 10 // ASSAM, INDIA",
           ].map((t, i) => (
             <span key={i} className="text-[9px] md:text-[11px] font-code tracking-[0.25em] text-primary/70 uppercase">
               {t}
@@ -99,7 +99,7 @@ export default function Home() {
         </motion.h2>
         <motion.p variants={fadeUp} className="max-w-2xl text-muted-foreground text-sm sm:text-base md:text-lg leading-relaxed font-light">
           15-year-old developer from Assam, India. Building backend tooling, Telegram bots, and AI infrastructure 
-          (Aerocity Cloud, GitPushBot, Anikah) primarily using Python, TypeScript, and Termux Linux environments.
+          (Aerocity Cloud, GitPushBot, Anikah) primarily using Python, TypeScript, and Linux environments.
         </motion.p>
       </motion.section>
 
