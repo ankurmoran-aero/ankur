@@ -25,8 +25,8 @@ const cards = [
   },
   {
     icon: Cpu,
-    title: "Mobile Linux Environment",
-    desc: "Developing backend tools and running Docker container scripts using Termux Linux on a mobile device.",
+    title: "Linux Environment",
+    desc: "Developing backend tools and running Docker container scripts in Linux environments.",
     tag: "Engineering",
   },
   {
