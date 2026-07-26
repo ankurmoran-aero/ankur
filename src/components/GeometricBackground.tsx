@@ -4,6 +4,7 @@
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { useEffect, useState, useRef, useCallback } from "react";
+import { usePathname } from "next/navigation";
 
 function ElegantShape({
     className,
@@ -55,6 +56,8 @@ function ElegantShape({
 
 export function GeometricBackground() {
     const [mounted, setMounted] = useState(false);
+    const pathname = usePathname();
+    const isHomePage = pathname === '/';
     const [isMobile, setIsMobile] = useState(false);
     const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
     const rafRef = useRef<number | null>(null);
@@ -91,6 +94,25 @@ export function GeometricBackground() {
 
     return (
         <div className="fixed inset-0 -z-20 overflow-hidden bg-[#0E0E12]" style={{ contain: 'layout style' }}>
+            {/* Background image — shown on all pages except home */}
+            {!isHomePage && (
+                <div
+                    className="absolute inset-0 z-0 pointer-events-none"
+                    style={{
+                        backgroundImage: 'url(/background.jpg)',
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center',
+                        backgroundRepeat: 'no-repeat',
+                        opacity: 0.08,
+                        willChange: 'transform',
+                        transform: 'translateZ(0)',
+                    }}
+                />
+            )}
+            {/* Dark overlay to keep text readable over the bg */}
+            {!isHomePage && (
+                <div className="absolute inset-0 z-0 pointer-events-none bg-[#0E0E12]/80" />
+            )}
             {/* Subtle ambient gradient — pure CSS, zero cost */}
             <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.025] via-transparent to-primary/[0.015] opacity-50 pointer-events-none" />
 
