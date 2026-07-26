@@ -103,7 +103,7 @@ export function GeometricBackground() {
                         backgroundSize: 'cover',
                         backgroundPosition: 'center',
                         backgroundRepeat: 'no-repeat',
-                        opacity: 0.08,
+                        opacity: 0.3,
                         willChange: 'transform',
                         transform: 'translateZ(0)',
                     }}
@@ -111,7 +111,7 @@ export function GeometricBackground() {
             )}
             {/* Dark overlay to keep text readable over the bg */}
             {!isHomePage && (
-                <div className="absolute inset-0 z-0 pointer-events-none bg-[#0E0E12]/80" />
+                <div className="absolute inset-0 z-0 pointer-events-none bg-[#0E0E12]/60" />
             )}
             {/* Subtle ambient gradient — pure CSS, zero cost */}
             <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.025] via-transparent to-primary/[0.015] opacity-50 pointer-events-none" />
