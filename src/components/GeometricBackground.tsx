@@ -44,8 +44,8 @@ function ElegantShape({
                         "absolute inset-0 rounded-full",
                         "bg-gradient-to-r to-transparent",
                         gradient,
-                        "border border-primary/[0.08]",
-                        !isMobile && "shadow-[0_8px_32px_0_rgba(255,59,59,0.04)]"
+                        "border border-primary/[0.07]",
+                        !isMobile && "shadow-[0_8px_32px_0_rgba(10,189,227,0.04)]"
                     )}
                 />
             </motion.div>
@@ -92,7 +92,7 @@ export function GeometricBackground() {
     return (
         <div className="fixed inset-0 -z-20 overflow-hidden bg-[#0E0E12]" style={{ contain: 'layout style' }}>
             {/* Subtle ambient gradient — pure CSS, zero cost */}
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.03] via-transparent to-primary/[0.02] opacity-60 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.025] via-transparent to-primary/[0.015] opacity-50 pointer-events-none" />
 
             {mounted && (
                 <div className="absolute inset-0 overflow-hidden pointer-events-none select-none">
@@ -144,7 +144,7 @@ export function GeometricBackground() {
                 </div>
             )}
 
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0E12] via-transparent to-[#0E0E12]/80 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0E12] via-transparent to-[#0E0E12]/70 pointer-events-none" />
         </div>
     );
 }

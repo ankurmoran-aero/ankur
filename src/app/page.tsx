@@ -155,6 +155,41 @@ export default function Home() {
         </div>
       </motion.section>
 
+      {/* Full Profile CTA Banner */}
+      <motion.section
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-40px" }}
+        variants={fadeUp}
+        className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 md:pb-14"
+      >
+        <div className="rounded-2xl border border-primary/25 bg-gradient-to-br from-primary/10 via-black/50 to-transparent p-8 sm:p-12 flex flex-col sm:flex-row items-center justify-between gap-6 backdrop-blur-xl overflow-hidden relative">
+          {/* glow blob */}
+          <div className="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-primary/10 blur-3xl pointer-events-none" />
+          <div className="relative z-10">
+            <div className="flex items-center gap-2 mb-2">
+              <div className="pulse-dot" />
+              <span className="text-[10px] font-code tracking-widest text-primary uppercase">My Story</span>
+            </div>
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold uppercase tracking-tight text-white leading-tight">
+              View My Full<br /><span className="gradient-text">Profile</span>
+            </h3>
+            <p className="text-sm text-muted-foreground mt-2 font-light max-w-sm">
+              Skills, stack, projects, and what I'm building next.
+            </p>
+          </div>
+          <div className="relative z-10 shrink-0">
+            <Link href="/profile">
+              <button className="group flex items-center gap-3 rounded-2xl px-8 py-4 text-sm font-bold uppercase tracking-widest text-white btn-primary-gradient shadow-[0_0_30px_hsl(199_100%_55%/0.3)] transition-all">
+                <User className="w-5 h-5" />
+                View Full Profile
+                <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </button>
+            </Link>
+          </div>
+        </div>
+      </motion.section>
+
       <GitActivity />
 
       <motion.section

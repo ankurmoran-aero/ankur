@@ -5,33 +5,33 @@
 /* ─── Design Tokens ──────────────────────────────────────── */
 @layer base {
   :root {
-    /* Vintage Dark Palette */
-    --background:   35 12% 6%;       /* #0F0E0C  deep warm charcoal      */
-    --foreground:   38 30% 89%;      /* #EDE6D8  old cream                */
-    --card:         35 10% 10%;      /* #1A1815  lifted card              */
-    --card-foreground: 38 30% 89%;
-    --popover:      35 10% 10%;
-    --popover-foreground: 38 30% 89%;
-    --primary:      42 62% 50%;      /* #C49A3C  antique amber            */
-    --primary-foreground: 35 12% 6%;
-    --secondary:    35 8% 16%;
-    --secondary-foreground: 38 20% 80%;
-    --muted:        35 8% 14%;
-    --muted-foreground: 35 15% 48%; /* #7A6E5F  warm taupe               */
-    --accent:       42 35% 18%;
-    --accent-foreground: 42 62% 60%;
-    --destructive:  0 65% 45%;
-    --destructive-foreground: 38 30% 89%;
-    --border:       35 12% 16%;     /* #2A2520  dark warm border          */
-    --input:        35 12% 16%;
-    --ring:         42 62% 50%;
-    --radius:       0.65rem;
+    /* Dark Void Palette — matches the actual #0E0E12 bg */
+    --background:   240 6% 7%;       /* #0E0E12  deep void              */
+    --foreground:   210 20% 92%;     /* #E4EAF0  cool off-white          */
+    --card:         240 5% 11%;      /* #191921  lifted card             */
+    --card-foreground: 210 20% 92%;
+    --popover:      240 5% 11%;
+    --popover-foreground: 210 20% 92%;
+    --primary:      199 100% 55%;    /* #0ABDE3  electric cyan-blue      */
+    --primary-foreground: 240 6% 7%;
+    --secondary:    240 4% 15%;
+    --secondary-foreground: 210 15% 75%;
+    --muted:        240 4% 13%;
+    --muted-foreground: 215 12% 50%; /* #6D7D8E  cool slate              */
+    --accent:       199 60% 15%;
+    --accent-foreground: 199 100% 65%;
+    --destructive:  0 72% 51%;
+    --destructive-foreground: 210 20% 92%;
+    --border:       240 6% 14%;     /* #1E1E28  subtle void border       */
+    --input:        240 6% 14%;
+    --ring:         199 100% 55%;
+    --radius:       0.6rem;
 
     /* Font families */
-    --font-display: 'Playfair Display', Georgia, serif;
-    --font-body:    'Lora', 'Georgia', serif;
-    --font-headline:'Playfair Display', Georgia, serif;
-    --font-code:    'IBM Plex Mono', 'Courier New', monospace;
+    --font-display: 'Inter', system-ui, sans-serif;
+    --font-body:    'Inter', system-ui, sans-serif;
+    --font-headline:'Inter', system-ui, sans-serif;
+    --font-code:    'IBM Plex Mono', 'JetBrains Mono', 'Courier New', monospace;
   }
 }
 
@@ -52,12 +52,14 @@
     @apply bg-background text-foreground;
     font-family: var(--font-body);
     font-size: 16px;
-    line-height: 1.7;
+    line-height: 1.65;
+    background-color: #0E0E12;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
+    color: #FFFFFF;
   }
 
   .font-display  { font-family: var(--font-display); }
@@ -66,7 +68,7 @@
   .font-code     { font-family: var(--font-code); }
 
   ::selection {
-    background: hsl(var(--primary) / 0.25);
+    background: hsl(var(--primary) / 0.22);
     color: hsl(var(--primary));
   }
 
@@ -94,42 +96,45 @@
 
 /* ─── Glass Card ─────────────────────────────────────────── */
 .glass-card {
-  @apply bg-card/50 border border-white/[0.06] transition-all duration-300;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.03);
+  @apply bg-card/60 border border-white/[0.07] transition-all duration-300;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.04);
+  will-change: transform;
+  transform: translateZ(0);
 }
 .glass-card:hover {
-  @apply bg-card/70 border-primary/25;
-  transform: translateY(-2px);
-  box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 0 1px hsl(var(--primary)/0.1), inset 0 1px 0 rgba(255,255,255,0.04);
+  @apply bg-card/80 border-primary/30;
+  transform: translateY(-2px) translateZ(0);
+  box-shadow: 0 20px 48px rgba(0,0,0,0.6), 0 0 0 1px hsl(var(--primary)/0.15), inset 0 1px 0 rgba(255,255,255,0.05);
 }
 
-/* ─── Neon / Glow — warm amber version ───────────────────── */
+/* ─── Neon / Glow — electric cyan ────────────────────────── */
 .neon-text {
-  text-shadow: 0 0 18px rgba(196,154,60,0.5), 0 0 40px rgba(196,154,60,0.18);
+  text-shadow: 0 0 20px hsl(var(--primary)/0.6), 0 0 50px hsl(var(--primary)/0.2);
 }
 .glow-border {
-  box-shadow: 0 0 0 1px hsl(var(--primary)/0.3), 0 0 24px hsl(var(--primary)/0.1);
+  box-shadow: 0 0 0 1px hsl(var(--primary)/0.35), 0 0 28px hsl(var(--primary)/0.12);
 }
 
-/* Scanline — very subtle warm tint */
+/* Scanline — very subtle */
 .scanline {
   width: 100%;
   height: 1px;
-  background: linear-gradient(to bottom, transparent, rgba(196,154,60,0.03), transparent);
+  background: linear-gradient(to bottom, transparent, hsl(var(--primary)/0.02), transparent);
   position: fixed;
   top: 0; left: 0;
   pointer-events: none;
   z-index: 50;
-  animation: scanline 14s linear infinite;
+  animation: scanline 16s linear infinite;
+  will-change: transform;
 }
 @keyframes scanline {
-  0%   { transform: translateY(0); }
-  100% { transform: translateY(100vh); }
+  0%   { transform: translateY(0) translateZ(0); }
+  100% { transform: translateY(100vh) translateZ(0); }
 }
 
 /* ─── Gradient text ───────────────────────────────────────── */
 .gradient-text {
-  background: linear-gradient(135deg, hsl(var(--foreground)) 20%, hsl(var(--primary)/0.9) 100%);
+  background: linear-gradient(135deg, #FFFFFF 20%, hsl(var(--primary)) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -148,22 +153,23 @@ button, a, [role="button"] {
 /* ─── Star background ─────────────────────────────────────── */
 .star {
   position: absolute;
-  background-color: rgba(237,230,216,0.5);
+  background-color: rgba(255, 255, 255, 0.6);
   border-radius: 50%;
   pointer-events: none;
   animation: twinkle var(--duration, 6s) infinite ease-in-out;
   transform: translateZ(0);
+  will-change: opacity;
 }
 @keyframes twinkle {
-  0%, 100% { opacity: 0.08; }
-  50%       { opacity: 0.6; }
+  0%, 100% { opacity: 0.06; }
+  50%       { opacity: 0.55; }
 }
 
 /* ─── Scrollbar ───────────────────────────────────────────── */
 ::-webkit-scrollbar        { width: 3px; }
 ::-webkit-scrollbar-track  { background: transparent; }
-::-webkit-scrollbar-thumb  { background: hsl(var(--primary)/0.3); border-radius: 99px; }
-::-webkit-scrollbar-thumb:hover { background: hsl(var(--primary)/0.55); }
+::-webkit-scrollbar-thumb  { background: hsl(var(--primary)/0.25); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(var(--primary)/0.5); }
 
 .custom-scrollbar::-webkit-scrollbar       { width: 2px; }
 .custom-scrollbar::-webkit-scrollbar-track { @apply bg-transparent; }
@@ -177,7 +183,7 @@ button, a, [role="button"] {
 .section-divider::after {
   content: '';
   @apply flex-1 h-px;
-  background: linear-gradient(to right, transparent, hsl(var(--primary)/0.2), transparent);
+  background: linear-gradient(to right, transparent, hsl(var(--primary)/0.18), transparent);
 }
 
 /* ─── Stat card ───────────────────────────────────────────── */
@@ -206,20 +212,22 @@ button, a, [role="button"] {
 
 /* ─── Gradient button ─────────────────────────────────────── */
 .btn-primary-gradient {
-  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(38 70% 38%) 100%);
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(220 100% 55%) 100%);
   @apply text-white shadow-lg;
-  box-shadow: 0 4px 24px hsl(var(--primary)/0.3);
-  transition: all 0.3s ease;
+  box-shadow: 0 4px 24px hsl(var(--primary)/0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  will-change: transform;
+  transform: translateZ(0);
 }
 .btn-primary-gradient:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 32px hsl(var(--primary)/0.4);
+  transform: translateY(-2px) translateZ(0);
+  box-shadow: 0 10px 36px hsl(var(--primary)/0.45);
 }
-.btn-primary-gradient:active { transform: translateY(0); }
+.btn-primary-gradient:active { transform: translateY(0) translateZ(0); }
 
 /* ─── Tag badge ───────────────────────────────────────────── */
 .tag-badge {
-  @apply inline-flex items-center px-2.5 py-1 rounded-md border border-primary/20 bg-primary/8 text-primary;
+  @apply inline-flex items-center px-2.5 py-1 rounded-md border border-primary/20 bg-primary/10 text-primary;
   font-size: clamp(0.6rem, 1.8vw, 0.7rem);
   @apply font-code uppercase tracking-wider;
   transition: all 0.2s ease;
@@ -230,11 +238,12 @@ button, a, [role="button"] {
 
 /* ─── Smooth page entrance ────────────────────────────────── */
 @keyframes fade-up {
-  from { opacity: 0; transform: translateY(20px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(16px) translateZ(0); }
+  to   { opacity: 1; transform: translateY(0) translateZ(0); }
 }
 .animate-fade-up {
-  animation: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
 }
 
 /* ─── Noise overlay ───────────────────────────────────────── */
@@ -245,23 +254,24 @@ button, a, [role="button"] {
 
 /* ─── Scroll ticker ───────────────────────────────────────── */
 @keyframes scroll-x {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0%   { transform: translateX(0) translateZ(0); }
+  100% { transform: translateX(-50%) translateZ(0); }
 }
 .animate-scroll-x {
   animation: scroll-x 28s linear infinite;
   display: inline-flex;
   gap: 3rem;
+  will-change: transform;
 }
 
-/* ─── Vintage grain overlay ───────────────────────────────── */
+/* ─── Subtle grid overlay (replaces vintage grain) ────────── */
 body::after {
   content: '';
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 9998;
-  opacity: 0.018;
+  opacity: 0.012;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23grain)'/%3E%3C/svg%3E");
   background-repeat: repeat;
 }
