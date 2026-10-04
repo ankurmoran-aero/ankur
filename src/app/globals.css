@@ -275,3 +275,37 @@ body::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23grain)'/%3E%3C/svg%3E");
   background-repeat: repeat;
 }
+
+/* ===== Redesign 2026 ===== */
+:root { --accent: #d4ff3a; }
+body.site {
+  background: #0b0b0c !important;
+  color: #ededed;
+  font-family: "Inter", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+body.site ::selection { background: var(--accent); color: #0b0b0c; }
+.font-serif { font-family: "Instrument Serif", Georgia, serif !important; font-weight: 400; }
+.font-mono { font-family: "JetBrains Mono", ui-monospace, monospace !important; }
+.grain {
+  pointer-events: none; position: fixed; inset: 0; z-index: 1; opacity: .06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.glow {
+  pointer-events: none; position: fixed; z-index: 0; top: -20vh; right: -20vw;
+  width: 70vw; height: 70vw; max-width: 900px; max-height: 900px; border-radius: 9999px;
+  background: radial-gradient(circle, rgba(212,255,58,.10), transparent 60%);
+  filter: blur(40px);
+}
+.btn-primary, .btn-ghost {
+  display: inline-flex; align-items: center; gap: .5rem; border-radius: 9999px;
+  padding: .8rem 1.4rem; font-size: .9rem; font-weight: 500; transition: all .25s ease;
+}
+.btn-primary { background: var(--accent); color: #0b0b0c; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px var(--accent); }
+.btn-ghost { border: 1px solid rgba(255,255,255,.15); color: #ededed; }
+.btn-ghost:hover { border-color: rgba(255,255,255,.4); background: rgba(255,255,255,.04); }
+.chip {
+  font-family: "JetBrains Mono", monospace; font-size: 11px; padding: .3rem .65rem;
+  border-radius: 9999px; border: 1px solid rgba(255,255,255,.1); color: rgba(255,255,255,.6);
+}

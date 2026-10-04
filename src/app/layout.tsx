@@ -1,59 +1,46 @@
-import type { Metadata } from 'next';
-import './globals.css';
-import { GeometricBackground } from '@/components/GeometricBackground';
-import { StarBackground } from '@/components/StarBackground';
-import { Navigation } from '@/components/Navigation';
-import { Footer } from '@/components/Footer';
-import { FloatingChatbot } from '@/components/FloatingChatbot';
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import { Navigation } from "@/components/Navigation";
+import { Footer } from "@/components/Footer";
+import { FloatingChatbot } from "@/components/FloatingChatbot";
 
 export const metadata: Metadata = {
-  title: "Ankur Moran | Developer",
-  description: "Ankur Moran — developer from Assam, India. Building backend tools, bots, and AI infrastructure.",
-  keywords: ["Ankur Moran", "Aerocity AI", "developer", "backend", "bots", "Python", "Docker", "India"],
+  title: "Ankur Moran — Developer & Founder of Aerocity AI",
+  description: "Ankur Moran — developer from Assam, India. Backend infrastructure, autonomous agents and Telegram bots.",
+  keywords: ["Ankur Moran", "Aerocity AI", "developer", "backend", "AI agents", "Telegram bots", "India"],
   authors: [{ name: "Ankur Moran" }],
   openGraph: {
-    title: "Ankur Moran | Developer",
-    description: "Developer from Assam, India. Backend tools, bots, AI projects.",
+    title: "Ankur Moran — Developer",
+    description: "Backend infrastructure, autonomous agents and Telegram bots.",
     type: "website",
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#0b0b0c",
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className="scroll-smooth">
       <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
           rel="stylesheet"
-          // @ts-ignore
-          fetchpriority="high"
         />
       </head>
-      <body className="font-body antialiased min-h-screen">
-        {/* Skip to content */}
-        <a href="#main-content" className="skip-link">Skip to content</a>
-
-        <GeometricBackground />
-        <StarBackground />
+      <body className="site antialiased min-h-screen">
+        <div className="grain" aria-hidden />
+        <div className="glow" aria-hidden />
         <Navigation />
-        <FloatingChatbot />
-
-        {/* Extra top padding on mobile for bottom nav */}
-        <main
-          id="main-content"
-          className="relative z-10 min-h-screen pt-16 sm:pt-20 pb-20 md:pb-0"
-        >
-          {children}
-        </main>
-
+        <main id="main-content" className="relative z-10">{children}</main>
         <Footer />
+        <FloatingChatbot />
       </body>
     </html>
   );
