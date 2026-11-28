@@ -11,8 +11,8 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Space Grotesk', 'sans-serif'],
-        display: ['Syncopate', 'sans-serif'],
+        headline: ['Stylish', 'Inter', 'sans-serif'],
+        display: ['Stylish', 'Inter', 'sans-serif'],
         code: ['JetBrains Mono', 'monospace'],
       },
       colors: {

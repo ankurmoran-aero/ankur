@@ -22,7 +22,7 @@ export function Navigation() {
         >
           <Link
             href="/"
-            className="flex items-center gap-2.5 text-[16px] font-medium tracking-[-0.01em] text-[#f2f2f5] transition-colors duration-150 hover:text-white"
+            className="flex items-center gap-2.5 text-[16px] font-medium tracking-[-0.01em] text-[#f5f5f5] transition-colors duration-150 hover:text-white"
           >
             <svg
               width="18"
@@ -30,7 +30,7 @@ export function Navigation() {
               viewBox="0 0 18 18"
               fill="none"
               aria-hidden="true"
-              className="text-[#f2f2f5]"
+              className="text-[#f5f5f5]"
             >
               <rect
                 x="1.5"
@@ -50,7 +50,7 @@ export function Navigation() {
               />
               <path
                 d="M9.5 11.5H12.5"
-                stroke="#38bdf8"
+                stroke="currentColor"
                 strokeWidth="1.5"
                 strokeLinecap="round"
               />
@@ -63,7 +63,7 @@ export function Navigation() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="flex h-9 items-center rounded-lg px-3 text-[14px] font-normal text-[#9a9aa6] transition-[color,background-color] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-white/[0.05] hover:text-[#f2f2f5]"
+                className="flex h-9 items-center rounded-lg px-3 text-[14px] font-normal text-[#a3a3a3] transition-[color,background-color] duration-150 ease-out hover:bg-white/[0.05] hover:text-[#f5f5f5]"
               >
                 {l.name}
               </Link>
@@ -73,9 +73,9 @@ export function Navigation() {
           <div className="flex items-center gap-2">
             <a
               href="mailto:ankurmoran96@gmail.com"
-              className="hidden h-9 items-center gap-2 rounded-lg border border-white/[0.09] bg-white/[0.04] px-3.5 text-[13px] font-medium text-[#f2f2f5] transition-[background-color,border-color,transform] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-white/[0.18] hover:bg-white/[0.08] active:scale-[0.98] sm:inline-flex"
+              className="hidden h-9 items-center gap-2 rounded-lg border border-white/[0.09] bg-white/[0.04] px-3.5 text-[13px] font-medium text-[#f5f5f5] transition-[background-color,border-color,transform] duration-150 ease-out hover:border-white/[0.18] hover:bg-white/[0.08] active:scale-[0.98] sm:inline-flex"
             >
-              <Mail className="h-4 w-4 text-[#9a9aa6]" strokeWidth={1.5} />
+              <Mail className="h-4 w-4 text-[#a3a3a3]" strokeWidth={1.5} />
               <span>Email</span>
             </a>
 
@@ -84,7 +84,7 @@ export function Navigation() {
               onClick={() => setMenuOpen((prev) => !prev)}
               aria-expanded={menuOpen}
               aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-              className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/[0.09] bg-white/[0.04] text-[#f2f2f5] transition-[background-color,border-color] duration-150 hover:bg-white/[0.08] sm:hidden"
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/[0.09] bg-white/[0.04] text-[#f5f5f5] transition-[background-color,border-color] duration-150 hover:bg-white/[0.08] sm:hidden"
             >
               {menuOpen ? (
                 <X className="h-4 w-4" strokeWidth={1.5} />
@@ -103,7 +103,7 @@ export function Navigation() {
                   key={l.href}
                   href={l.href}
                   onClick={() => setMenuOpen(false)}
-                  className="flex h-10 items-center rounded-lg px-3 text-[14px] text-[#9a9aa6] transition-[color,background-color] duration-150 hover:bg-white/[0.05] hover:text-[#f2f2f5]"
+                  className="flex h-10 items-center rounded-lg px-3 text-[14px] text-[#a3a3a3] transition-[color,background-color] duration-150 hover:bg-white/[0.05] hover:text-[#f5f5f5]"
                 >
                   {l.name}
                 </Link>
@@ -111,9 +111,9 @@ export function Navigation() {
               <a
                 href="mailto:ankurmoran96@gmail.com"
                 onClick={() => setMenuOpen(false)}
-                className="mt-1 flex h-10 items-center gap-2 rounded-lg border border-white/[0.08] bg-white/[0.04] px-3 text-[14px] font-medium text-[#f2f2f5]"
+                className="mt-1 flex h-10 items-center gap-2 rounded-lg border border-white/[0.08] bg-white/[0.04] px-3 text-[14px] font-medium text-[#f5f5f5]"
               >
-                <Mail className="h-4 w-4 text-[#9a9aa6]" strokeWidth={1.5} />
+                <Mail className="h-4 w-4 text-[#a3a3a3]" strokeWidth={1.5} />
                 <span>ankurmoran96@gmail.com</span>
               </a>
             </div>

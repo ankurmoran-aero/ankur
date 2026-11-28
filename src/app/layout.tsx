@@ -46,11 +46,11 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Stylish&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-screen bg-black text-[#f2f2f5] antialiased">
+      <body className="min-h-screen bg-black text-[#f5f5f5] antialiased">
         <div className="pitch-grid" aria-hidden="true" />
         <Navigation />
         <main id="main-content" className="relative z-10">
