@@ -1,31 +1,31 @@
 "use client";
 
-import React, { useState, useRef, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Bot, X, Send, Loader2, User } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ankurInteractivePortfolioChatbot } from '@/ai/flows/ankur-interactive-portfolio-chatbot';
-import { cn } from '@/lib/utils';
+import React, { useState, useRef, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { Bot, X, Send, User } from "lucide-react";
+import { ankurInteractivePortfolioChatbot } from "@/ai/flows/ankur-interactive-portfolio-chatbot";
+import { cn } from "@/lib/utils";
 
-// ─── Lightweight markdown renderer (no external deps) ──────
 function MarkdownMessage({ text }: { text: string }) {
-  const lines = text.split('\n');
+  const lines = text.split("\n");
 
   const renderInline = (str: string): React.ReactNode => {
-    // Bold: **text** or __text__
-    // Inline code: `code`
-    // Split on those patterns
     const parts = str.split(/(\*\*[^*]+\*\*|__[^_]+__|`[^`]+`)/g);
     return parts.map((part, i) => {
       if (/^\*\*(.+)\*\*$/.test(part) || /^__(.+)__$/.test(part)) {
-        const inner = part.replace(/^\*\*|\*\*$|^__|__$/g, '');
-        return <strong key={i} className="font-bold text-white">{inner}</strong>;
+        const inner = part.replace(/^\*\*|\*\*$|^__|__$/g, "");
+        return (
+          <strong key={i} className="font-medium text-[#f2f2f5]">
+            {inner}
+          </strong>
+        );
       }
       if (/^`(.+)`$/.test(part)) {
         return (
-          <code key={i} className="bg-white/10 text-primary px-1 py-0.5 rounded text-[10px] font-mono">
+          <code
+            key={i}
+            className="rounded bg-white/[0.08] px-1.5 py-0.5 font-mono text-[12px] text-[#f2f2f5]"
+          >
             {part.slice(1, -1)}
           </code>
         );
@@ -39,18 +39,20 @@ function MarkdownMessage({ text }: { text: string }) {
   while (i < lines.length) {
     const line = lines[i];
 
-    // Code block
-    if (line.trim().startsWith('```')) {
+    if (line.trim().startsWith("```")) {
       const codeLines: string[] = [];
       i++;
-      while (i < lines.length && !lines[i].trim().startsWith('```')) {
+      while (i < lines.length && !lines[i].trim().startsWith("```")) {
         codeLines.push(lines[i]);
         i++;
       }
       elements.push(
-        <pre key={i} className="bg-black/40 border border-white/10 rounded-lg p-2 my-1.5 overflow-x-auto">
-          <code className="text-[10px] font-mono text-green-400 whitespace-pre">
-            {codeLines.join('\n')}
+        <pre
+          key={i}
+          className="my-2 overflow-x-auto rounded-lg border border-white/[0.08] bg-black/70 p-2.5"
+        >
+          <code className="whitespace-pre font-mono text-[12px] text-[#f2f2f5]">
+            {codeLines.join("\n")}
           </code>
         </pre>
       );
@@ -58,33 +60,29 @@ function MarkdownMessage({ text }: { text: string }) {
       continue;
     }
 
-    // Heading: # ## ###
     const headingMatch = line.match(/^(#{1,3})\s+(.+)/);
     if (headingMatch) {
-      const level = headingMatch[1].length;
       const content = headingMatch[2];
-      const cls = level === 1
-        ? 'text-sm font-bold text-primary mt-2 mb-1'
-        : level === 2
-        ? 'text-xs font-bold text-white/90 mt-1.5 mb-0.5 uppercase tracking-wide'
-        : 'text-xs font-semibold text-white/70 mt-1';
-      elements.push(<p key={i} className={cls}>{renderInline(content)}</p>);
+      elements.push(
+        <p key={i} className="mt-2 mb-1 text-[13px] font-medium text-[#f2f2f5]">
+          {renderInline(content)}
+        </p>
+      );
       i++;
       continue;
     }
 
-    // Bullet: - or * or •
     if (/^[-*•]\s+/.test(line.trim())) {
       const bulletLines: string[] = [];
       while (i < lines.length && /^[-*•]\s+/.test(lines[i].trim())) {
-        bulletLines.push(lines[i].trim().replace(/^[-*•]\s+/, ''));
+        bulletLines.push(lines[i].trim().replace(/^[-*•]\s+/, ""));
         i++;
       }
       elements.push(
-        <ul key={i} className="my-1 space-y-0.5 pl-3">
+        <ul key={i} className="my-1.5 space-y-1 pl-1">
           {bulletLines.map((b, bi) => (
-            <li key={bi} className="flex gap-1.5 items-start">
-              <span className="text-primary mt-0.5 text-[8px]">◈</span>
+            <li key={bi} className="flex items-start gap-2">
+              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#6c6c78]" />
               <span>{renderInline(b)}</span>
             </li>
           ))}
@@ -93,37 +91,39 @@ function MarkdownMessage({ text }: { text: string }) {
       continue;
     }
 
-    // Horizontal rule
     if (/^[-─]{3,}$/.test(line.trim())) {
-      elements.push(<hr key={i} className="border-white/10 my-1.5" />);
+      elements.push(<hr key={i} className="my-2 border-white/[0.08]" />);
       i++;
       continue;
     }
 
-    // Empty line → spacing
-    if (line.trim() === '') {
-      elements.push(<div key={i} className="h-1" />);
+    if (line.trim() === "") {
+      elements.push(<div key={i} className="h-1.5" />);
       i++;
       continue;
     }
 
-    // Regular paragraph
     elements.push(
-      <p key={i} className="leading-relaxed">{renderInline(line)}</p>
+      <p key={i} className="leading-relaxed">
+        {renderInline(line)}
+      </p>
     );
     i++;
   }
 
-  return <div className="space-y-0.5 text-xs not-italic font-normal">{elements}</div>;
+  return <div className="space-y-1 text-[13px] text-[#9a9aa6]">{elements}</div>;
 }
-
-// ───────────────────────────────────────────────────────────
 
 export function FloatingChatbot() {
   const [isOpen, setIsOpen] = useState(false);
-  const [input, setInput] = useState('');
-  const [messages, setMessages] = useState<{ role: 'user' | 'bot'; text: string }[]>([
-    { role: 'bot', text: "Hey! I'm **AEON** — Ankur's AI assistant.\n\nI know everything about his projects, architecture, and vision. Ask me anything about **Ankur Moran** or the **Aerocity ecosystem**!" }
+  const [input, setInput] = useState("");
+  const [messages, setMessages] = useState<
+    { role: "user" | "bot"; text: string }[]
+  >([
+    {
+      role: "bot",
+      text: "I am **AEON**, Ankur's assistant. Ask about **Aerocity Cloud**, **Aerocity CLI**, **GitPushBot**, or his engineering stack.",
+    },
   ]);
   const [loading, setLoading] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -139,145 +139,164 @@ export function FloatingChatbot() {
     if (!input.trim() || loading) return;
 
     const userMessage = input.trim();
-    setInput('');
-    setMessages(prev => [...prev, { role: 'user', text: userMessage }]);
+    setInput("");
+    setMessages((prev) => [...prev, { role: "user", text: userMessage }]);
     setLoading(true);
 
     try {
-      const result = await ankurInteractivePortfolioChatbot({ question: userMessage });
-      setMessages(prev => [...prev, { role: 'bot', text: result.answer }]);
+      const result = await ankurInteractivePortfolioChatbot({
+        question: userMessage,
+      });
+      setMessages((prev) => [...prev, { role: "bot", text: result.answer }]);
     } catch {
-      setMessages(prev => [...prev, { role: 'bot', text: "Connection dropped. Try again in a moment." }]);
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: "bot",
+          text: "Connection dropped. Try again in a moment.",
+        },
+      ]);
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="fixed z-[999] bottom-20 md:bottom-6 right-4 md:right-6">
-      {/* Floating Action Button */}
-      <motion.button
-        onClick={() => setIsOpen(!isOpen)}
-        whileHover={{ scale: 1.08 }}
-        whileTap={{ scale: 0.95 }}
-        className={cn(
-          "w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center relative shadow-[0_0_20px_rgba(255,59,59,0.3)] transition-all duration-300 border focus:outline-none focus:ring-2 focus:ring-primary/40",
-          isOpen
-            ? "bg-black/90 border-white/20 text-white"
-            : "bg-primary text-white border-primary/30 hover:shadow-[0_0_30px_rgba(255,59,59,0.5)]"
-        )}
-        aria-label="Toggle AI assistant"
-      >
-        <span className="absolute inset-0 rounded-full bg-primary/20 animate-ping opacity-75 pointer-events-none" />
-        {isOpen ? <X className="w-5 h-5 md:w-6 md:h-6" /> : <Bot className="w-5 h-5 md:w-6 md:h-6" />}
-      </motion.button>
-
-      {/* Chat Window Panel */}
+    <div className="fixed right-4 bottom-4 z-[999] sm:right-6 sm:bottom-6">
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, scale: 0.9, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.9, y: 20 }}
-            transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-            className="absolute bottom-16 md:bottom-20 right-0 w-[calc(100vw-2rem)] sm:w-[380px] md:w-[420px] max-h-[500px] md:max-h-[600px] flex flex-col"
+            initial={{ opacity: 0, y: 10, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 8, scale: 0.98 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="glass-window absolute right-0 bottom-16 flex h-[480px] w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-2xl sm:w-[392px]"
           >
-            <Card className="glass-card border-primary/20 overflow-hidden flex flex-col h-[460px] md:h-[540px] shadow-[0_0_40px_rgba(255,59,59,0.15)] rounded-2xl bg-[#0A0A0E]/97 backdrop-blur-2xl">
-              {/* Header */}
-              <CardHeader className="bg-primary/5 border-b border-white/5 flex flex-row items-center justify-between p-4 shrink-0">
-                <CardTitle className="flex items-center gap-2.5 text-sm font-headline font-bold uppercase tracking-tight text-primary">
-                  <div className="p-1.5 rounded-lg bg-primary/10 text-primary">
-                    <Bot className="w-4 h-4" />
-                  </div>
-                  AEON — Ankur's Assistant
-                </CardTitle>
-                <div className="flex items-center gap-2">
-                  <span className="flex h-2 w-2 relative">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
-                  </span>
-                  <span className="text-[9px] font-code tracking-widest text-primary uppercase">LIVE</span>
+            {/* Window header */}
+            <div className="glass-window-bar flex h-12 shrink-0 items-center justify-between px-4">
+              <div className="flex items-center gap-2.5">
+                <div className="flex h-7 w-7 items-center justify-center rounded-md border border-white/[0.08] bg-white/[0.04] text-[#f2f2f5]">
+                  <Bot className="h-4 w-4" strokeWidth={1.5} />
                 </div>
-              </CardHeader>
+                <div>
+                  <p className="text-[13px] font-medium leading-none text-[#f2f2f5]">
+                    AEON Assistant
+                  </p>
+                </div>
+              </div>
 
-              {/* Messages */}
-              <CardContent
-                className="flex-1 overflow-y-auto p-4 space-y-3.5 custom-scrollbar"
-                ref={scrollRef}
-              >
-                {messages.map((msg, i) => (
+              <div className="flex items-center gap-3">
+                <div className="flex items-center gap-1.5 font-mono text-[12px] text-[#9a9aa6]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#38bdf8]" />
+                  <span>Online</span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsOpen(false)}
+                  aria-label="Close AI assistant"
+                  className="flex h-7 w-7 items-center justify-center rounded-md text-[#9a9aa6] transition-[background-color,color] duration-150 hover:bg-white/[0.06] hover:text-[#f2f2f5]"
+                >
+                  <X className="h-4 w-4" strokeWidth={1.5} />
+                </button>
+              </div>
+            </div>
+
+            {/* Messages */}
+            <div
+              ref={scrollRef}
+              className="flex-1 space-y-3 overflow-y-auto p-4"
+            >
+              {messages.map((msg, i) => (
+                <div
+                  key={i}
+                  className={cn(
+                    "flex w-full gap-2.5",
+                    msg.role === "user" ? "flex-row-reverse" : "flex-row"
+                  )}
+                >
                   <div
-                    key={i}
                     className={cn(
-                      "flex w-full gap-2.5 animate-in fade-in slide-in-from-bottom-2 duration-300",
-                      msg.role === 'user' ? "flex-row-reverse" : "flex-row"
+                      "mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-white/[0.08]",
+                      msg.role === "user"
+                        ? "bg-white/[0.06] text-[#f2f2f5]"
+                        : "bg-white/[0.03] text-[#9a9aa6]"
                     )}
                   >
-                    {/* Avatar */}
-                    <div className={cn(
-                      "w-7 h-7 rounded-lg flex items-center justify-center shrink-0 border border-white/5 mt-0.5",
-                      msg.role === 'user' ? "bg-white/5 text-muted-foreground" : "bg-primary/10 text-primary"
-                    )}>
-                      {msg.role === 'user' ? <User className="w-3.5 h-3.5" /> : <Bot className="w-3.5 h-3.5" />}
-                    </div>
-
-                    {/* Bubble */}
-                    <div className={cn(
-                      "max-w-[82%] p-3 rounded-xl",
-                      msg.role === 'user'
-                        ? "bg-white/[0.04] border border-white/5 text-foreground text-xs rounded-tr-none"
-                        : "bg-primary/[0.04] border border-primary/10 text-foreground/90 rounded-tl-none"
-                    )}>
-                      {msg.role === 'bot'
-                        ? <MarkdownMessage text={msg.text} />
-                        : <p className="text-xs leading-relaxed">{msg.text}</p>
-                      }
-                    </div>
+                    {msg.role === "user" ? (
+                      <User className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    ) : (
+                      <Bot className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    )}
                   </div>
-                ))}
 
-                {/* Loading indicator */}
-                {loading && (
-                  <div className="flex gap-2.5">
-                    <div className="w-7 h-7 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                      <Bot className="w-3.5 h-3.5" />
-                    </div>
-                    <div className="bg-primary/[0.03] border border-primary/10 p-3 rounded-xl rounded-tl-none flex items-center gap-2">
-                      <span className="flex gap-1">
-                        {[0, 1, 2].map(d => (
-                          <span
-                            key={d}
-                            className="w-1.5 h-1.5 rounded-full bg-primary/60 animate-bounce"
-                            style={{ animationDelay: `${d * 0.15}s` }}
-                          />
-                        ))}
-                      </span>
-                      <span className="text-[10px] text-muted-foreground font-code">Processing...</span>
-                    </div>
+                  <div
+                    className={cn(
+                      "max-w-[82%] rounded-[10px] border p-3",
+                      msg.role === "user"
+                        ? "border-white/[0.10] bg-white/[0.06] text-[13px] text-[#f2f2f5]"
+                        : "border-white/[0.06] bg-white/[0.025] text-[#9a9aa6]"
+                    )}
+                  >
+                    {msg.role === "bot" ? (
+                      <MarkdownMessage text={msg.text} />
+                    ) : (
+                      <p className="leading-relaxed">{msg.text}</p>
+                    )}
                   </div>
-                )}
-              </CardContent>
+                </div>
+              ))}
 
-              {/* Input */}
-              <form onSubmit={handleSubmit} className="p-3 bg-black/30 border-t border-white/5 flex gap-2 shrink-0">
-                <Input
-                  placeholder="Ask about Ankur's projects..."
-                  value={input}
-                  onChange={(e) => setInput(e.target.value)}
-                  className="flex-1 bg-white/[0.02] border-white/10 focus:border-primary/40 focus:ring-1 focus:ring-primary/20 transition-all rounded-xl h-10 px-3.5 text-xs placeholder:text-muted-foreground/40"
-                />
-                <Button
-                  type="submit"
-                  disabled={loading}
-                  className="rounded-xl w-10 h-10 p-0 bg-primary hover:bg-primary/90 text-white font-bold transition-all shrink-0 disabled:opacity-40"
-                >
-                  <Send className="w-3.5 h-3.5" />
-                </Button>
-              </form>
-            </Card>
+              {loading && (
+                <div className="flex gap-2.5">
+                  <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-white/[0.08] bg-white/[0.03] text-[#9a9aa6]">
+                    <Bot className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  </div>
+                  <div className="rounded-[10px] border border-white/[0.06] bg-white/[0.025] px-3 py-2.5 font-mono text-[12px] text-[#9a9aa6]">
+                    Thinking
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Input */}
+            <form
+              onSubmit={handleSubmit}
+              className="flex shrink-0 gap-2 border-t border-white/[0.07] bg-white/[0.015] p-3"
+            >
+              <input
+                type="text"
+                placeholder="Ask about projects or stack"
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                className="h-10 flex-1 rounded-lg border border-white/[0.09] bg-black/50 px-3 text-[13px] text-[#f2f2f5] placeholder:text-[#6c6c78] transition-[border-color,background-color] duration-150 focus:border-[#38bdf8]/60 focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={loading || !input.trim()}
+                aria-label="Send message"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#f2f2f5] text-[#050507] transition-[background-color,opacity,transform] duration-150 hover:bg-white active:scale-[0.97] disabled:opacity-40"
+              >
+                <Send className="h-4 w-4" strokeWidth={1.5} />
+              </button>
+            </form>
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Trigger button */}
+      <button
+        type="button"
+        onClick={() => setIsOpen((prev) => !prev)}
+        aria-label="Toggle AI assistant"
+        aria-expanded={isOpen}
+        className="glass-bar flex h-12 w-12 items-center justify-center rounded-xl text-[#f2f2f5] transition-[background-color,border-color,transform] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-white/[0.18] hover:bg-[#14141a]/90 active:scale-[0.97]"
+      >
+        {isOpen ? (
+          <X className="h-5 w-5" strokeWidth={1.5} />
+        ) : (
+          <Bot className="h-5 w-5" strokeWidth={1.5} />
+        )}
+      </button>
     </div>
   );
 }

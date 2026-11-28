@@ -1,180 +1,360 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowUpRight, Github, Mail, Send } from "lucide-react";
+import { useState } from "react";
+import { ArrowUpRight, Check, Copy, Github, Mail, Send } from "lucide-react";
+import { EcosystemWindow } from "@/components/EcosystemWindow";
 
 const EMAIL = "ankurmoran96@gmail.com";
 const GH = "https://github.com/ankurmoran-aero";
 
-const projects = [
+type Project = {
+  n: string;
+  name: string;
+  category: string;
+  desc: string;
+  stack: string[];
+  href: string;
+  span: string;
+  highlights?: string[];
+};
+
+const projects: Project[] = [
   {
     n: "01",
     name: "Aerocity Cloud",
-    tag: "AI-native PaaS",
-    desc: "Deploys Telegram bots, APIs and web apps straight from a GitHub URL or ZIP. Docker isolation, encrypted tokens, push-to-deploy webhooks, live build logs in chat.",
+    category: "AI-native PaaS",
+    desc: "Deploys Telegram bots, APIs, and web apps straight from a GitHub URL or ZIP file. Runs container isolation, Fernet token encryption, GitHub push webhooks, and live build logs in chat.",
     stack: ["Python", "Docker SDK", "FastAPI", "Telegram API"],
     href: `${GH}/aerocitycloud`,
+    span: "lg:col-span-7",
+    highlights: ["Scout", "Audit", "Build", "Deploy"],
   },
   {
     n: "02",
     name: "Aerocity CLI",
-    tag: "Autonomous coding agent",
-    desc: "A terminal agent that plans, writes and runs code inside a sandboxed workspace. One command: aerocity.",
+    category: "Autonomous coding agent",
+    desc: "A terminal agent built around Thinker, Coder, and Watchdog loops inside a sandboxed Workspace directory.",
     stack: ["Python", "LLM agents", "CLI"],
-    href: `${GH}/aerocity`,
+    href: `${GH}/aerion-x`,
+    span: "lg:col-span-5",
   },
   {
     n: "03",
     name: "GitPushBot",
-    tag: "Git from your phone",
-    desc: "Turns a Telegram chat into a Git workstation — browse, edit, push and pull any repo through inline menus.",
+    category: "Git from Telegram",
+    desc: "Turns a Telegram chat into a Git workstation to browse, edit, fix, and open pull requests through inline menus.",
     stack: ["python-telegram-bot", "PyGithub", "OpenAI"],
     href: `${GH}/GitPushBot`,
+    span: "lg:col-span-5",
   },
   {
     n: "04",
     name: "Anikah",
-    tag: "Live · Telegram",
-    desc: "A sarcastic Gen-Z AI search bot with real personality instead of corporate politeness.",
-    stack: ["pyTeleBot", "LLMs", "Search"],
+    category: "Telegram search bot",
+    desc: "A Gen-Z AI web synthesis bot with persistent conversation state, live article fetching, and multilingual responses across English, Hinglish, and Assamese-English.",
+    stack: ["pyTeleBot", "LLMs", "Web search"],
     href: "https://t.me/aerocityai",
+    span: "lg:col-span-7",
   },
 ];
 
-const stack = ["Python", "TypeScript", "FastAPI", "Docker", "Linux", "Next.js", "Telegram Bots", "LLM Agents", "Git"];
+const stack = [
+  "Python",
+  "TypeScript",
+  "FastAPI",
+  "Docker",
+  "Linux",
+  "Next.js",
+  "Telegram Bots",
+  "LLM Agents",
+  "Git",
+];
 
-const up = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] } },
-};
-
-function Label({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex items-center gap-3 mb-10 sm:mb-14">
-      <span className="font-mono text-[11px] tracking-[0.3em] uppercase text-[var(--accent)]">{children}</span>
-      <span className="h-px flex-1 bg-white/10" />
-    </div>
-  );
-}
+const profileSpecs = [
+  { label: "Based in", value: "Assam, India" },
+  { label: "Studying", value: "Class 10" },
+  { label: "Organization", value: "Aerocity AI" },
+  { label: "Status", value: "Open to collaborate" },
+];
 
 export default function Home() {
+  const [copied, setCopied] = useState(false);
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      window.location.href = `mailto:${EMAIL}`;
+    }
+  };
+
   return (
-    <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-      {/* HERO */}
-      <section className="min-h-[88svh] flex flex-col justify-center py-16">
-        <motion.div initial="hidden" animate="show" transition={{ staggerChildren: 0.12 }}>
-          <motion.p variants={up} className="font-mono text-xs sm:text-sm text-white/50 mb-6 flex items-center gap-2">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-[var(--accent)] opacity-60 animate-ping" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--accent)]" />
-            </span>
-            Building from Assam, India
-          </motion.p>
-          <motion.h1
-            variants={up}
-            className="font-serif text-[15vw] sm:text-[11vw] lg:text-[9.5rem] leading-[0.88] tracking-[-0.03em] text-white"
-          >
-            Ankur <em className="text-[var(--accent)]">Moran</em>
-          </motion.h1>
-          <motion.p variants={up} className="mt-8 max-w-xl text-base sm:text-lg text-white/60 leading-relaxed">
-            15-year-old developer and founder of <span className="text-white">Aerocity AI</span>. I build backend
-            infrastructure, autonomous agents and Telegram bots that people actually use.
-          </motion.p>
-          <motion.div variants={up} className="mt-10 flex flex-wrap gap-3">
-            <a href="#work" className="btn-primary">See my work <ArrowUpRight className="h-4 w-4" /></a>
-            <a href={`mailto:${EMAIL}`} className="btn-ghost"><Mail className="h-4 w-4" /> Email me</a>
-          </motion.div>
-        </motion.div>
+    <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      {/* Hero */}
+      <section className="flex min-h-[calc(100svh-5rem)] items-center py-12 sm:py-16 lg:py-20">
+        <div className="grid w-full grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="animate-enter space-y-6 lg:col-span-6">
+            <div className="inline-flex items-center gap-2 rounded-md border border-white/[0.08] bg-white/[0.03] px-3 py-1.5 font-mono text-[12px] text-[#9a9aa6]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#38bdf8]" />
+              <span>Building from Assam, India</span>
+            </div>
+
+            <div className="space-y-4">
+              <h1 className="text-[44px] font-medium leading-[1.04] tracking-[-0.03em] text-[#f2f2f5] sm:text-[56px] lg:text-[64px]">
+                Ankur Moran
+              </h1>
+              <p className="max-w-lg text-[17px] leading-[1.6] text-[#9a9aa6] sm:text-[18px]">
+                15-year-old developer and founder of{" "}
+                <span className="text-[#f2f2f5]">Aerocity AI</span>. I build
+                backend infrastructure, autonomous coding agents, and Telegram
+                automation systems.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#work" className="btn-primary">
+                <span>See work</span>
+                <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />
+              </a>
+              <a href={`mailto:${EMAIL}`} className="btn-glass">
+                <Mail className="h-4 w-4 text-[#9a9aa6]" strokeWidth={1.5} />
+                <span>Email me</span>
+              </a>
+            </div>
+          </div>
+
+          <div className="animate-enter-delay-1 lg:col-span-6">
+            <EcosystemWindow />
+          </div>
+        </div>
       </section>
 
-      {/* WORK */}
-      <section id="work" className="py-20 sm:py-28 scroll-mt-20">
-        <Label>Selected work</Label>
-        <div className="divide-y divide-white/10 border-y border-white/10">
+      {/* Selected work */}
+      <section id="work" className="scroll-mt-24 py-16 sm:py-24">
+        <div className="mb-8 flex items-end justify-between gap-4 border-b border-white/[0.07] pb-5">
+          <div>
+            <p className="font-mono text-[12px] text-[#6c6c78]">Portfolio</p>
+            <h2 className="mt-1 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#f2f2f5] sm:text-[32px]">
+              Selected work
+            </h2>
+          </div>
+          <span className="font-mono text-[12px] text-[#6c6c78] tabular-nums">
+            04 projects
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-12">
           {projects.map((p) => (
-            <motion.a
+            <a
               key={p.n}
               href={p.href}
               target="_blank"
               rel="noreferrer"
-              initial="hidden"
-              whileInView="show"
-              viewport={{ once: true, margin: "-60px" }}
-              variants={up}
-              className="group grid grid-cols-12 gap-4 py-8 sm:py-10 transition-colors hover:bg-white/[0.02]"
+              className={`glass-window glass-window-interactive group flex flex-col overflow-hidden rounded-2xl ${p.span}`}
             >
-              <span className="col-span-2 sm:col-span-1 font-mono text-xs text-white/40 pt-2">{p.n}</span>
-              <div className="col-span-10 sm:col-span-5">
-                <h3 className="font-serif text-3xl sm:text-5xl text-white group-hover:text-[var(--accent)] transition-colors flex items-start gap-2">
-                  {p.name}
-                  <ArrowUpRight className="h-5 w-5 mt-2 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
-                </h3>
-                <p className="font-mono text-xs uppercase tracking-widest text-white/40 mt-2">{p.tag}</p>
+              {/* Window chrome header */}
+              <div className="glass-window-bar flex h-11 items-center justify-between px-5">
+                <div className="flex items-center gap-3">
+                  <span className="font-mono text-[12px] text-[#38bdf8] tabular-nums">
+                    {p.n}
+                  </span>
+                  <span className="text-[13px] text-[#9a9aa6]">
+                    {p.category}
+                  </span>
+                </div>
+                <ArrowUpRight
+                  className="h-4 w-4 text-[#6c6c78] transition-[color,transform] duration-150 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#f2f2f5]"
+                  strokeWidth={1.5}
+                />
               </div>
-              <div className="col-span-12 sm:col-span-6 sm:pt-2 col-start-3 sm:col-start-auto">
-                <p className="text-white/60 leading-relaxed">{p.desc}</p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {p.stack.map((s) => (
-                    <span key={s} className="chip">{s}</span>
+
+              {/* Window body */}
+              <div className="flex flex-1 flex-col justify-between gap-6 p-6">
+                <div className="space-y-3">
+                  <h3 className="text-[22px] font-medium tracking-[-0.02em] text-[#f2f2f5] transition-colors duration-150 group-hover:text-white">
+                    {p.name}
+                  </h3>
+                  <p className="text-[14px] leading-[1.6] text-[#9a9aa6]">
+                    {p.desc}
+                  </p>
+
+                  {p.highlights && (
+                    <div className="grid grid-cols-2 gap-2 pt-2 sm:grid-cols-4">
+                      {p.highlights.map((stage, idx) => (
+                        <div
+                          key={stage}
+                          className="glass-pane flex items-center justify-between rounded-lg px-2.5 py-2"
+                        >
+                          <span className="text-[12px] text-[#f2f2f5]">
+                            {stage}
+                          </span>
+                          <span className="font-mono text-[12px] text-[#6c6c78] tabular-nums">
+                            {idx + 1}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  {p.stack.map((item) => (
+                    <span key={item} className="meta-tag">
+                      {item}
+                    </span>
                   ))}
                 </div>
               </div>
-            </motion.a>
+            </a>
           ))}
         </div>
       </section>
 
-      {/* ABOUT */}
-      <section id="about" className="py-20 sm:py-28 scroll-mt-20">
-        <Label>About</Label>
-        <div className="grid lg:grid-cols-12 gap-10">
-          <motion.p
-            initial="hidden" whileInView="show" viewport={{ once: true }} variants={up}
-            className="lg:col-span-7 font-serif text-3xl sm:text-4xl leading-[1.2] text-white/90"
-          >
-            I started building a year ago and never stopped. I like systems that run on their own —
-            <span className="text-white/40"> deployment pipelines, agents, bots — and making powerful tools feel simple.</span>
-          </motion.p>
-          <motion.div
-            initial="hidden" whileInView="show" viewport={{ once: true }} variants={up}
-            className="lg:col-span-5 space-y-8"
-          >
-            <dl className="grid grid-cols-2 gap-6 font-mono text-sm">
-              {[["Based in", "Assam, India"], ["Studying", "Class 10"], ["Running", "Aerocity AI"], ["Status", "Open to collab"]].map(([k, v]) => (
-                <div key={k}>
-                  <dt className="text-white/40 text-xs uppercase tracking-widest">{k}</dt>
-                  <dd className="text-white mt-1">{v}</dd>
+      {/* About */}
+      <section id="about" className="scroll-mt-24 py-16 sm:py-24">
+        <div className="mb-8 flex items-end justify-between gap-4 border-b border-white/[0.07] pb-5">
+          <div>
+            <p className="font-mono text-[12px] text-[#6c6c78]">Profile</p>
+            <h2 className="mt-1 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#f2f2f5] sm:text-[32px]">
+              About
+            </h2>
+          </div>
+          <span className="font-mono text-[12px] text-[#6c6c78]">
+            Aerocity AI
+          </span>
+        </div>
+
+        <div className="glass-window overflow-hidden rounded-2xl">
+          <div className="glass-window-bar flex h-11 items-center justify-between px-5">
+            <span className="font-mono text-[12px] text-[#9a9aa6]">
+              profile.json
+            </span>
+            <span className="font-mono text-[12px] text-[#6c6c78]">
+              Assam, India
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 gap-8 p-6 sm:p-8 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-7">
+              <p className="text-[22px] font-medium leading-[1.35] tracking-[-0.02em] text-[#f2f2f5] sm:text-[26px]">
+                I started building a year ago and never stopped.
+              </p>
+              <p className="text-[15px] leading-[1.65] text-[#9a9aa6]">
+                I focus on systems that run on their own — deployment
+                pipelines, autonomous agents, and Telegram developer tooling. My
+                goal is to make infrastructure and agent workflows feel direct
+                and dependable from any environment.
+              </p>
+            </div>
+
+            <div className="space-y-6 lg:col-span-5">
+              <dl className="grid grid-cols-2 gap-3">
+                {profileSpecs.map((spec) => (
+                  <div
+                    key={spec.label}
+                    className="glass-pane rounded-[10px] p-3.5"
+                  >
+                    <dt className="font-mono text-[12px] text-[#6c6c78]">
+                      {spec.label}
+                    </dt>
+                    <dd className="mt-1 text-[14px] font-medium text-[#f2f2f5]">
+                      {spec.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+
+              <div>
+                <p className="mb-2.5 font-mono text-[12px] text-[#6c6c78]">
+                  Toolkit
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {stack.map((s) => (
+                    <span key={s} className="meta-tag">
+                      {s}
+                    </span>
+                  ))}
                 </div>
-              ))}
-            </dl>
-            <div>
-              <p className="text-white/40 text-xs uppercase tracking-widest font-mono mb-3">Toolkit</p>
-              <div className="flex flex-wrap gap-2">
-                {stack.map((s) => <span key={s} className="chip">{s}</span>)}
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
-      {/* CONTACT */}
-      <section id="contact" className="py-24 sm:py-36 scroll-mt-20">
-        <Label>Contact</Label>
-        <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={up}>
-          <h2 className="font-serif text-5xl sm:text-7xl lg:text-8xl leading-[0.95] tracking-tight text-white">
-            Have an idea?<br /><em className="text-white/40">Let&apos;s build it.</em>
-          </h2>
-          <a
-            href={`mailto:${EMAIL}`}
-            className="mt-10 inline-block font-mono text-base sm:text-2xl text-[var(--accent)] underline decoration-white/20 underline-offset-8 hover:decoration-[var(--accent)] transition break-all"
-          >
-            {EMAIL}
-          </a>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <a href={GH} target="_blank" rel="noreferrer" className="btn-ghost"><Github className="h-4 w-4" /> GitHub</a>
-            <a href="https://t.me/ankurslys" target="_blank" rel="noreferrer" className="btn-ghost"><Send className="h-4 w-4" /> Telegram</a>
+      {/* Contact */}
+      <section id="contact" className="scroll-mt-24 py-16 sm:py-24">
+        <div className="glass-window overflow-hidden rounded-2xl">
+          <div className="glass-window-bar flex h-11 items-center justify-between px-5">
+            <span className="font-mono text-[12px] text-[#9a9aa6]">
+              contact.sh
+            </span>
+            <span className="font-mono text-[12px] text-[#6c6c78]">
+              Direct channels
+            </span>
           </div>
-        </motion.div>
+
+          <div className="flex flex-col justify-between gap-8 p-6 sm:p-10 lg:flex-row lg:items-end">
+            <div className="space-y-4">
+              <h2 className="text-[32px] font-medium leading-[1.1] tracking-[-0.02em] text-[#f2f2f5] sm:text-[44px]">
+                Have an idea?
+                <span className="block text-[#6c6c78]">
+                  Let&apos;s build it
+                </span>
+              </h2>
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="font-mono text-[15px] text-[#f2f2f5] underline decoration-white/25 underline-offset-4 transition-colors duration-150 hover:decoration-[#38bdf8] sm:text-[17px]"
+                >
+                  {EMAIL}
+                </a>
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  className="inline-flex h-8 items-center gap-1.5 rounded-md border border-white/[0.08] bg-white/[0.04] px-2.5 font-mono text-[12px] text-[#9a9aa6] transition-[background-color,color,border-color] duration-150 hover:border-white/[0.16] hover:bg-white/[0.08] hover:text-[#f2f2f5]"
+                >
+                  {copied ? (
+                    <>
+                      <Check
+                        className="h-3.5 w-3.5 text-[#38bdf8]"
+                        strokeWidth={1.5}
+                      />
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" strokeWidth={1.5} />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </button>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={GH}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-glass"
+              >
+                <Github className="h-4 w-4 text-[#9a9aa6]" strokeWidth={1.5} />
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://t.me/ankurslys"
+                target="_blank"
+                rel="noreferrer"
+                className="btn-glass"
+              >
+                <Send className="h-4 w-4 text-[#9a9aa6]" strokeWidth={1.5} />
+                <span>Telegram</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
   );
